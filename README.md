@@ -1,6 +1,6 @@
 # Vector search under stored permission lists: programs and raw results
 
-This package accompanies the paper *Where should the codes live? Vector search under stored permission lists in PostgreSQL*. It holds every program, every raw result row and the script that makes every table. The extension it measures is in its own repository, [`vectorlists`](https://github.com/vectorlists/vectorlists).
+This package accompanies the paper *Where should the codes live? Vector search under stored permission lists in PostgreSQL* ([doi.org/10.5281/zenodo.25686149](https://doi.org/10.5281/zenodo.25686149)). It holds every program, every raw result row and the script that makes every table. The extension it measures is in its own repository, [`vectorlists`](https://github.com/vectorlists/vectorlists).
 
 ## Make the paper's tables from the stored results (a minute)
 

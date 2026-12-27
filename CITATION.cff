@@ -3,6 +3,15 @@ message: Please cite this work as below.
 title: "Vector search under stored permission lists: programs and raw results"
 type: software
 authors:
-  - name: "Ahmad Shah"
+  - family-names: "Shah"
+    given-names: "Ahmad"
 license: PostgreSQL
 repository-code: "https://github.com/vectorlists/vectorlists-benchmark"
+preferred-citation:
+  type: article
+  title: "Where should the codes live? Vector search under stored permission lists in PostgreSQL"
+  authors:
+    - family-names: "Shah"
+      given-names: "Ahmad"
+  year: 2026
+  doi: 10.5281/zenodo.25686149
