@@ -1,0 +1,10 @@
+574 questions, 10 answers; share of the exact answers found, by share of the rows in the list
+                                               0-1%  1-10% 10-30% 30-100%  all
+ours:8000:200:112:fAE2V:c:arxiv16ks           1.000  0.984  0.992  0.977  0.985  lowest list 0.950   development
+                                              1.000  0.980  0.979  0.962  0.977  lowest list 0.910   public
+ours:12000:200:112:fAE2V:c:arxiv16ks          1.000  0.989  0.993  0.981  0.989  lowest list 0.960   development
+                                              1.000  0.986  0.988  0.972  0.984  lowest list 0.920   public
+ours:16000:300:112:fAE3V:c:arxiv16ks          1.000  0.994  0.999  0.991  0.995  lowest list 0.970   development
+                                              1.000  0.993  0.994  0.981  0.991  lowest list 0.940   public
+ours:24000:300:112:fAE3V:c:arxiv16ks          1.000  0.996  1.000  0.992  0.996  lowest list 0.975   development
+                                              1.000  0.995  0.998  0.984  0.993  lowest list 0.950   public

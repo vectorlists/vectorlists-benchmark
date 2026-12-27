@@ -1,0 +1,4 @@
+reviews, codes once per parent, rerank 100, 411 questions
+  same ten rows in the same order: 411 of 411
+  candidates shared: 0.9966 on average, all shared on 0.701 of the questions
+  average time: prototype 33.63 ms, new extension 41.34 ms (median 9.84 and 13.95)

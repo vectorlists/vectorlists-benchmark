@@ -1,0 +1,11 @@
+model name	: Intel(R) Xeon(R) Processor @ 2.30GHz
+4
+Mem:           16087        6073        4370          17        5970       10013
+PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+qdrant 1.21.0
+HugePages_Total:    2750
+HugePages_Free:      125
+HugePages_Rsvd:        4
+HugePages_Surp:        0
+[always] madvise never
+3.13.18 2.5.5 3.3.11

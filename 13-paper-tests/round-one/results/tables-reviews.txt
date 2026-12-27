@@ -1,0 +1,85 @@
+PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+extensions: cellmap 0.2, coderuns 0.3, idcode 0.1, longcode 0.1, pg_prewarm 1.2, plpgsql 1.0, vchord 1.1.1, vector 1.0.0
+settings that are not defaults: DateStyle = ISO, MDY, autovacuum = off, default_text_search_config = pg_catalog.english, dynamic_shared_memory_type = posix, fsync = off, full_page_writes = off, listen_addresses = , maintenance_work_mem = 5242880kB, max_connections = 100, max_parallel_maintenance_workers = 3, max_wal_size = 2048MB, min_wal_size = 80MB, port = 5544, shared_buffers = 10485768kB, shared_preload_libraries = vchord, ssl_ciphers = !kDHE:HIGH:MEDIUM:+3DES:!aNULL, synchronous_commit = off
+
+acl_bit: 4940439 rows, 697794560 bytes, indexes 688422912 bytes, fingerprint e13f862432cdfd1
+    principal integer, doc_id integer, code bit(768)
+    UNIQUE INDEX acl_bit_key ON acl_bit USING btree (principal, doc_id) INCLUDE (code)  [688422912 bytes]
+acl_code: 4940439 rows, 257785856 bytes, indexes 200663040 bytes, fingerprint 8cad98668d57d05
+    principal integer, doc_id integer, code uuid
+    INDEX acl_code_key ON acl_code USING btree (principal, code) INCLUDE (doc_id)  [200663040 bytes]
+acl_code24: 4940439 rows, 337641472 bytes, indexes 291373056 bytes, fingerprint f2b79763cdc2c7c
+    principal integer, doc_id integer, code bytea
+    INDEX acl_code24_key ON acl_code24 USING btree (principal, code) INCLUDE (doc_id)  [291373056 bytes]
+acl_code32: 4940439 rows, 378535936 bytes, indexes 334815232 bytes, fingerprint 2ecdb1852fdfca2
+    principal integer, doc_id integer, code bytea
+    INDEX acl_code32_key ON acl_code32 USING btree (principal, code) INCLUDE (doc_id)  [334815232 bytes]
+acl_int: 4940439 rows, 179085312 bytes, indexes 110993408 bytes, fingerprint a4aed83f332989e
+    principal integer NOT NULL, doc_id integer NOT NULL
+    UNIQUE INDEX acl_int_pkey ON acl_int USING btree (principal, doc_id)  [110993408 bytes]
+acl_r3: 66774 rows, 546955264 bytes, indexes 1515520 bytes, fingerprint 426776c7898c7e8
+    principal integer NOT NULL, chunk integer NOT NULL, n integer NOT NULL, ids bytea NOT NULL PLAIN, codes bytea NOT NULL PLAIN, corr bytea NOT NULL PLAIN
+    UNIQUE INDEX acl_r3_pkey ON acl_r3 USING btree (principal, chunk)  [1515520 bytes]
+acl_runs: 61764 rows, 505946112 bytes, indexes 1400832 bytes, fingerprint b14a96b5ef050f3
+    principal integer NOT NULL, chunk integer NOT NULL, n integer NOT NULL, ids bytea NOT NULL PLAIN, codes bytea NOT NULL PLAIN
+    UNIQUE INDEX acl_runs_pkey ON acl_runs USING btree (principal, chunk)  [1400832 bytes]
+acl_uid: 4940439 rows, 257785856 bytes, indexes 200663040 bytes, fingerprint 2616a18d771bcc5
+    principal integer NOT NULL, doc_id uuid NOT NULL
+    UNIQUE INDEX acl_uid_pkey ON acl_uid USING btree (principal, doc_id)  [200663040 bytes]
+bitcodes: 1496493 rows, 235757568 bytes, indexes 0 bytes, fingerprint 7c7170c770c6a9e, unlogged
+    id integer, movie integer, uid uuid, b bit(768)
+centre: 1 rows, 8192 bytes, indexes 0 bytes, fingerprint f637bff1dcc3139
+    c vector(768)
+child_bit: 1496493 rows, 211369984 bytes, indexes 208543744 bytes, fingerprint 887dab7334e0480
+    movie integer, id integer, code bit(768)
+    UNIQUE INDEX child_bit_key ON child_bit USING btree (movie, id) INCLUDE (code)  [208543744 bytes]
+list_sizes: 23 rows, 8192 bytes, indexes 16384 bytes, fingerprint 42d726a21172f21
+    principal integer NOT NULL, n integer
+    UNIQUE INDEX list_sizes_pkey ON list_sizes USING btree (principal)  [16384 bytes]
+lists: 330149 rows, 11968512 bytes, indexes 7446528 bytes, fingerprint 50a267aaad74e00
+    principal integer NOT NULL, movie integer NOT NULL
+    UNIQUE INDEX lists_pkey ON lists USING btree (principal, movie)  [7446528 bytes]
+movie_r3: 94535 rows, 193273856 bytes, indexes 2138112 bytes, fingerprint fd903f46bbbc64c
+    pmovie integer NOT NULL, chunk integer NOT NULL, n integer NOT NULL, ids bytea NOT NULL PLAIN, codes bytea NOT NULL PLAIN, corr bytea NOT NULL PLAIN
+    UNIQUE INDEX movie_r3_pkey ON movie_r3 USING btree (pmovie, chunk)  [2138112 bytes]
+movie_runs: 94535 rows, 162258944 bytes, indexes 2138112 bytes, fingerprint 15f8a06d15a750a
+    movie integer NOT NULL, n integer NOT NULL, ids bytea NOT NULL PLAIN, codes bytea NOT NULL PLAIN
+    UNIQUE INDEX movie_runs_pkey ON movie_runs USING btree (movie)  [2138112 bytes]
+movies: 99560 rows, 5349376 bytes, indexes 12230656 bytes, fingerprint 11d31f457d6bcf2
+    movie integer NOT NULL, genre text, year real, rating real, votes real
+    INDEX movies_genre_year_idx ON movies USING btree (genre, year)  [3170304 bytes]
+    INDEX movies_rating_idx ON movies USING btree (rating)  [2269184 bytes]
+    INDEX movies_votes_idx ON movies USING btree (votes)  [2269184 bytes]
+    INDEX movies_year_idx ON movies USING btree (year)  [2269184 bytes]
+    UNIQUE INDEX movies_pkey ON movies USING btree (movie)  [2252800 bytes]
+rcode: 1496493 rows, 78086144 bytes, indexes 121331712 bytes, fingerprint 77a5eece5882754
+    id integer, code uuid
+    UNIQUE INDEX rcode_by_cluster ON rcode USING btree (code) INCLUDE (id)  [60710912 bytes]
+    UNIQUE INDEX rcode_by_row ON rcode USING btree (id) INCLUDE (code)  [60620800 bytes]
+reviews: 1496493 rows, 2451857408 bytes, indexes 3344343040 bytes, fingerprint aceb320062f99bc
+    id integer NOT NULL, movie integer NOT NULL, votes integer, uid uuid NOT NULL, emb halfvec(768) NOT NULL
+    INDEX reviews_cellmap ON reviews USING cellmap (emb halfvec_cosine_ops)  [187465728 bytes]
+    INDEX reviews_hnsw ON reviews USING hnsw (emb halfvec_cosine_ops)  [3063652352 bytes]
+    INDEX reviews_movie ON reviews USING btree (movie)  [12361728 bytes]
+    UNIQUE INDEX reviews_pkey ON reviews USING btree (id)  [33636352 bytes]
+    UNIQUE INDEX reviews_uid ON reviews USING btree (uid)  [47226880 bytes]
+reviews_cells: 2446 rows, 147456 bytes, indexes 73728 bytes, fingerprint 11f9d8c4c1c9326
+    cell integer NOT NULL, centre vector(768), n integer
+    UNIQUE INDEX reviews_cells_pkey ON reviews_cells USING btree (cell)  [73728 bytes]
+reviews_fv: 1496493 rows, 2452094976 bytes, indexes 2762211328 bytes, fingerprint 9e8530f56afa51f
+    id integer, v halfvec(792)
+    INDEX reviews_fv_v ON reviews_fv USING vchordrq (v halfvec_l2_ops) WITH (options=' residual_quantization = true
+[build.internal]
+lists = [2400]
+build_threads = 4 ')  [2761515008 bytes]
+reviews_kit: 4940439 rows, 736100352 bytes, indexes 739524608 bytes, fingerprint d2058753fbb8268
+    id integer, principal text, cell integer, b bit(768)
+    INDEX reviews_kit_key ON reviews_kit USING btree (principal, cell) INCLUDE (id, b)  [739524608 bytes]
+reviews_kit_n: 34328 rows, 1794048 bytes, indexes 2850816 bytes, fingerprint f87afce7468239d
+    col text, val text, cell integer, n integer
+    INDEX reviews_kit_n_c ON reviews_kit_n USING btree (col, cell) INCLUDE (val, n)  [1425408 bytes]
+    INDEX reviews_kit_n_i ON reviews_kit_n USING btree (col, val) INCLUDE (cell, n)  [1425408 bytes]
+reviews_sample256: 256 rows, 425984 bytes, indexes 0 bytes, fingerprint 0895b8cbae20a95
+    id integer, emb halfvec(768)
+
+23 tables, 17867 MB with their indexes

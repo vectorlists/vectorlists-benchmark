@@ -1,0 +1,88 @@
+PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+extensions: cellmap 0.2, coderuns 0.3, idcode 0.1, longcode 0.1, pg_prewarm 1.2, pg_visibility 1.2, plpgsql 1.0, vchord 1.1.1, vector 1.0.0
+settings that are not defaults: DateStyle = ISO, MDY, autovacuum = off, default_text_search_config = pg_catalog.english, dynamic_shared_memory_type = posix, fsync = off, full_page_writes = off, listen_addresses = , maintenance_work_mem = 5242880kB, max_connections = 100, max_parallel_maintenance_workers = 3, max_wal_size = 2048MB, min_wal_size = 80MB, port = 5544, shared_buffers = 10485768kB, shared_preload_libraries = vchord, ssl_ciphers = !kDHE:HIGH:MEDIUM:+3DES:!aNULL, synchronous_commit = off
+
+acl: 5064613 rows, 264331264 bytes, indexes 205692928 bytes, fingerprint 329e97148eafcf8
+    principal integer NOT NULL, doc_id uuid NOT NULL
+    UNIQUE INDEX acl_pkey ON acl USING btree (principal, doc_id)  [205692928 bytes]
+acl_bit: 5064613 rows, 471859200 bytes, indexes 433725440 bytes, fingerprint 4b6f553682c3101
+    principal integer, doc_id integer, code bit(384)
+    UNIQUE INDEX acl_bit_key ON acl_bit USING btree (principal, doc_id) INCLUDE (code)  [433725440 bytes]
+acl_code: 5064613 rows, 264331264 bytes, indexes 205692928 bytes, fingerprint 23facade7c49f38
+    principal integer, doc_id integer, code uuid
+    INDEX acl_code_key ON acl_code USING btree (principal, code) INCLUDE (doc_id)  [205692928 bytes]
+acl_code24: 5064613 rows, 346030080 bytes, indexes 298696704 bytes, fingerprint 847ab5c318a3d14
+    principal integer, doc_id integer, code bytea
+    INDEX acl_code24_key ON acl_code24 USING btree (principal, code) INCLUDE (doc_id)  [298696704 bytes]
+acl_code32: 5064613 rows, 387973120 bytes, indexes 343228416 bytes, fingerprint e96b14d421e68f0
+    principal integer, doc_id integer, code bytea
+    INDEX acl_code32_key ON acl_code32 USING btree (principal, code) INCLUDE (doc_id)  [343228416 bytes]
+acl_int: 5064613 rows, 183713792 bytes, indexes 113778688 bytes, fingerprint 5a4f3255a74f92c
+    principal integer NOT NULL, doc_id integer NOT NULL
+    UNIQUE INDEX acl_int_pkey ON acl_int USING btree (principal, doc_id)  [113778688 bytes]
+acl_r3: 38381 rows, 314376192 bytes, indexes 876544 bytes, fingerprint 9daab8fa214530f
+    principal integer NOT NULL, chunk integer NOT NULL, n integer NOT NULL, ids bytea NOT NULL PLAIN, codes bytea NOT NULL PLAIN, corr bytea NOT NULL PLAIN
+    UNIQUE INDEX acl_r3_pkey ON acl_r3 USING btree (principal, chunk)  [876544 bytes]
+acl_runs: 39581 rows, 324157440 bytes, indexes 909312 bytes, fingerprint f092af531996c8c
+    principal integer NOT NULL, chunk integer NOT NULL, n integer NOT NULL, ids bytea NOT NULL PLAIN, codes bytea NOT NULL PLAIN
+    UNIQUE INDEX acl_runs_pkey ON acl_runs USING btree (principal, chunk)  [909312 bytes]
+arxiv: 1000000 rows, 2018467840 bytes, indexes 4393287680 bytes, fingerprint 742b6f43a33a36b
+    id integer, archive text, cat text, labels text[], ts integer, emb vector(384)
+    INDEX arxiv_archive_ts ON arxiv USING btree (archive, ts)  [8790016 bytes]
+    INDEX arxiv_cat ON arxiv USING btree (cat)  [7053312 bytes]
+    INDEX arxiv_cellmap ON arxiv USING cellmap (emb vector_cosine_ops)  [75546624 bytes]
+    INDEX arxiv_fv ON arxiv USING vchordrq (((fv_row(emb, 32, (1.5)::real, archive, cat))::vector(448)) vector_l2_ops) WITH (options=' residual_quantization = true
+[build.internal]
+lists = [2000]
+build_threads = 4 ')  [2219614208 bytes]
+    INDEX arxiv_hnsw ON arxiv USING hnsw (emb vector_cosine_ops)  [2046296064 bytes]
+    INDEX arxiv_labels ON arxiv USING gin (labels)  [5808128 bytes]
+    INDEX arxiv_ts ON arxiv USING btree (ts)  [7127040 bytes]
+    UNIQUE INDEX arxiv_id ON arxiv USING btree (id)  [22487040 bytes]
+arxiv_bits: 1000000 rows, 158859264 bytes, indexes 27287552 bytes, fingerprint 228e5b241dd70df
+    id integer, archive text, cat text, labels text[], ts integer, b bit(384)
+    INDEX arxiv_bits_archive_ts ON arxiv_bits USING btree (archive, ts)  [8790016 bytes]
+    INDEX arxiv_bits_cat ON arxiv_bits USING btree (cat)  [7053312 bytes]
+    INDEX arxiv_bits_labels ON arxiv_bits USING gin (labels)  [4317184 bytes]
+    INDEX arxiv_bits_ts ON arxiv_bits USING btree (ts)  [7127040 bytes]
+arxiv_cells: 2000 rows, 3276800 bytes, indexes 65536 bytes, fingerprint 58f32b29fd404c5
+    cell integer NOT NULL, centre vector(384), n integer
+    UNIQUE INDEX arxiv_cells_pkey ON arxiv_cells USING btree (cell)  [65536 bytes]
+arxiv_kit: 1000000 rows, 117964800 bytes, indexes 208764928 bytes, fingerprint 3501ca08cf3deed
+    id integer, archive text, cat text, ts integer, cell integer, b bit(384)
+    INDEX arxiv_kit_archive ON arxiv_kit USING btree (archive, cell) INCLUDE (id, ts, b)  [102662144 bytes]
+    INDEX arxiv_kit_cat ON arxiv_kit USING btree (cat, cell) INCLUDE (id, ts, b)  [106102784 bytes]
+arxiv_kit_n: 441963 rows, 21495808 bytes, indexes 32391168 bytes, fingerprint b89cea031777461
+    col text, val text, cell integer, n integer
+    INDEX arxiv_kit_n_c ON arxiv_kit_n USING btree (col, cell) INCLUDE (val, n)  [16252928 bytes]
+    INDEX arxiv_kit_n_i ON arxiv_kit_n USING btree (col, val) INCLUDE (cell, n)  [16138240 bytes]
+arxiv_kitl: 1673322 rows, 185597952 bytes, indexes 177438720 bytes, fingerprint 68ffadabeee5737
+    id integer, label text, ts integer, cell integer, b bit(384)
+    INDEX arxiv_kitl_key ON arxiv_kitl USING btree (label, cell) INCLUDE (id, ts, b)  [177438720 bytes]
+arxiv_kitt: 1000000 rows, 101187584 bytes, indexes 94617600 bytes, fingerprint 95f81793ccee2a2
+    id integer, tb text, ts integer, cell integer, b bit(384)
+    INDEX arxiv_kitt_key ON arxiv_kitt USING btree (tb, cell) INCLUDE (id, ts, b)  [94617600 bytes]
+arxiv_sample256: 256 rows, 425984 bytes, indexes 0 bytes, fingerprint e8ba848795b0d5a
+    id integer, emb vector(384)
+bitcodes: 1000000 rows, 93323264 bytes, indexes 0 bytes, fingerprint 07c09fe50572e4d, unlogged
+    id integer, b "bit"
+cat_lists: 1424 rows, 73728 bytes, indexes 81920 bytes, fingerprint 687684caf31c1a6
+    principal integer NOT NULL, cat text NOT NULL, lo integer
+    UNIQUE INDEX cat_lists_pkey ON cat_lists USING btree (principal, cat)  [81920 bytes]
+cat_r3: 8154 rows, 66174976 bytes, indexes 294912 bytes, fingerprint 0e694d05e3f55fb
+    pcat text NOT NULL, chunk integer NOT NULL, n integer NOT NULL, ids bytea NOT NULL PLAIN, codes bytea NOT NULL PLAIN, corr bytea NOT NULL PLAIN, tss bytea NOT NULL PLAIN
+    UNIQUE INDEX cat_r3_pkey ON cat_r3 USING btree (pcat, chunk)  [294912 bytes]
+centre: 1 rows, 8192 bytes, indexes 0 bytes, fingerprint e4a0ab44c20853d
+    c vector(384)
+docs: 1000000 rows, 1638400000 bytes, indexes 31563776 bytes, fingerprint b04e25a0ac036af
+    id uuid NOT NULL, old_id integer NOT NULL, emb vector(384) NOT NULL
+    UNIQUE INDEX docs_pkey ON docs USING btree (id)  [31563776 bytes]
+idmap: 1000000 rows, 52183040 bytes, indexes 81108992 bytes, fingerprint 49e5c7e38315a46
+    old_id integer, id uuid
+    UNIQUE INDEX idmap_by_cluster ON idmap USING btree (id) INCLUDE (old_id)  [40583168 bytes]
+    UNIQUE INDEX idmap_by_row ON idmap USING btree (old_id) INCLUDE (id)  [40525824 bytes]
+list_sizes: 29 rows, 8192 bytes, indexes 16384 bytes, fingerprint d20fca2f037622c
+    principal integer NOT NULL, n integer
+    UNIQUE INDEX list_sizes_pkey ON list_sizes USING btree (principal)  [16384 bytes]
+
+23 tables, 13031 MB with their indexes

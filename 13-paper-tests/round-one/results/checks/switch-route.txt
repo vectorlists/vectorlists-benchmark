@@ -1,0 +1,2 @@
+reviews {'up to 10%': {'exact': 32}, '10-50%': {'exact': 24}, 'above 50%': {'index': 6}}
+arxiv {'up to 10%': {'exact': 36}, '10-50%': {'exact': 42}, 'above 50%': {'index': 8}}

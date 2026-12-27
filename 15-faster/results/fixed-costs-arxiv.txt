@@ -1,0 +1,20 @@
+arXiv, one client
+  empty round trip                                               median 0.048 ms
+  send the question as text and parse it                         median 0.085 ms
+  send the question as raw bytes                                 median 0.052 ms
+  prepare: move by the centre, round, cut into planes            median 0.101 ms
+  fetch 20 random rows, true distance, best ten                  median 0.318 ms
+  the same with the check against the list                       median 0.415 ms
+  fetch 50 random rows, true distance, best ten                  median 0.537 ms
+  the same with the check against the list                       median 0.653 ms
+  fetch 100 random rows, true distance, best ten                 median 0.773 ms
+  the same with the check against the list                       median 1.078 ms
+  chunks per list: [(19, 4749), (25, 6165), (20, 6782)]
+  read 1 chunks, count only                                      median 0.056 ms
+  read 100 chunks, count only                                    median 0.089 ms
+  read 300 chunks, count only                                    median 0.142 ms
+  read 1000 chunks, count only                                   median 0.256 ms
+  read 1 chunks and scan the codes                               median 0.120 ms
+  read 100 chunks and scan the codes                             median 0.364 ms
+  read 300 chunks and scan the codes                             median 0.830 ms
+  read 1000 chunks and scan the codes                            median 2.027 ms

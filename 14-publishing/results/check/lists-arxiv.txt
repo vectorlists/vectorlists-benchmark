@@ -1,0 +1,34 @@
+arxiv: 2808 of 4000 questions never used before
+31 lists, 6608888 memberships; 93 s
+5000  category quant-ph                                       43603 rows   4.360%  inside 10 outside 10
+5001  category cs.CV                                          29446 rows   2.945%  inside 10 outside 10
+5002  category math.CO                                        17877 rows   1.788%  inside 10 outside 10
+5003  category cond-mat.mtrl-sci                              24515 rows   2.451%  inside 10 outside 10
+5004  category gr-qc                                          26481 rows   2.648%  inside 10 outside 10
+5005  category q-bio.NC                                        2315 rows   0.231%  inside  1 outside 19
+5006  archive cond-mat                                       133090 rows  13.309%  inside 10 outside 10
+5007  archive astro-ph                                       128171 rows  12.817%  inside 10 outside 10
+5008  archive eess                                            15153 rows   1.515%  inside 10 outside 10
+5009  updated between the 30th and 36th percentile            58439 rows   5.844%  inside  2 outside 18
+5010  updated between the 50th and 72th percentile           219983 rows  21.998%  inside 10 outside 10
+5011  updated between the 10th and 55th percentile           450596 rows  45.060%  inside 10 outside 10
+5012  updated between the 2th and 90th percentile            899442 rows  89.944%  inside 20 outside  0
+5013  4 random categories                                      4594 rows   0.459%  inside  1 outside 19
+5014  12 random categories                                    90424 rows   9.042%  inside 10 outside 10
+5015  30 random categories                                   160797 rows  16.080%  inside 10 outside 10
+5016  55 random categories                                   373351 rows  37.335%  inside 10 outside 10
+5017  90 random categories                                   525182 rows  52.518%  inside 10 outside 10
+5018  120 random categories                                  799026 rows  79.903%  inside 10 outside 10
+5019  access: scattered 0.2%                                   2050 rows   0.205%  inside  0 outside 20
+5020  access: scattered 2%                                    20097 rows   2.010%  inside  0 outside 20
+5021  access: scattered 20%                                  200192 rows  20.019%  inside 10 outside 10
+5022  access: scattered 60%                                  600326 rows  60.033%  inside 15 outside  5
+5023  access: one folder 0.4%                                  4000 rows   0.400%  inside  3 outside 17
+5024  access: one folder 3%                                   30000 rows   3.000%  inside 10 outside 10
+5025  access: one folder 15%                                 150000 rows  15.000%  inside 10 outside 10
+5026  access: eight folders of 0.5%                           39450 rows   3.945%  inside 10 outside 10
+5027  access: fifteen folders of 2%                          246607 rows  24.661%  inside 10 outside 10
+5028  access: twelve folders of 5%                           435067 rows  43.507%  inside 10 outside 10
+5029  access: three folders of 1% and 1% scattered            39339 rows   3.934%  inside 10 outside 10
+5030  access: all but two folders of 10%                     839275 rows  83.927%  inside 10 outside 10
+lists per band (0-1, 1-10, 10-30, 30-100%): [ 4 12  7  8]; 620 questions, 554 different; 133 s

@@ -1,0 +1,15 @@
+    0.0 s  SET maintenance_work_mem = '1GB'; SET work_mem = '1GB'; SET max_parallel_workers_per_gather = 0
+    0.6 s  CREATE INDEX arxiv_cat ON arxiv (cat)
+    0.6 s  CREATE INDEX arxiv_archive_ts ON arxiv (archive, ts)
+    0.5 s  CREATE INDEX arxiv_ts ON arxiv (ts)
+    0.8 s  CREATE INDEX arxiv_labels ON arxiv USING gin (labels)
+    1.5 s  CREATE TABLE list_sizes AS SELECT principal, count(*)::int AS n FROM acl_int GROUP BY 1
+    0.0 s  ALTER TABLE list_sizes ADD PRIMARY KEY (principal)
+    0.8 s  CREATE TABLE arxiv_sample256 AS SELECT id, emb FROM arxiv ORDER BY ((id::bigint * 2654435761) % 2147483647) LIMIT 256
+           switch.sql
+           guard.sql
+           cells.sql
+           filtervec.sql
+    0.0 s  CREATE EXTENSION IF NOT EXISTS cellmap
+   79.4 s  CREATE INDEX arxiv_cellmap ON arxiv USING cellmap (emb vector_cosine_ops)
+built arxiv keys cellmap

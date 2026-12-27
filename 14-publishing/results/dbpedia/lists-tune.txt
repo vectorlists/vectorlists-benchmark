@@ -1,0 +1,28 @@
+26 lists, 2428841 memberships; 192 s
+  1  random 0.1%                     500 rows   0.10%  inside  0 other 20
+  2  random 0.1%                     464 rows   0.09%  inside  0 other 20
+  3  random 1.0%                    4981 rows   1.00%  inside  0 other 20
+  4  random 1.0%                    4996 rows   1.00%  inside  0 other 20
+  5  random 10.0%                  49998 rows  10.00%  inside  6 other 14
+  6  random 10.0%                  50153 rows  10.03%  inside  2 other 18
+  7  random 50.0%                 249473 rows  49.89%  inside 17 other  3
+  8  random 50.0%                 249296 rows  49.86%  inside 12 other  8
+  9  one folder 0.1%                 500 rows   0.10%  inside  1 other 19
+ 10  one folder 0.1%                 500 rows   0.10%  inside  1 other 19
+ 11  one folder 1.0%                5000 rows   1.00%  inside 10 other 10
+ 12  one folder 1.0%                5000 rows   1.00%  inside 10 other 10
+ 13  one folder 5.0%               25000 rows   5.00%  inside 10 other 10
+ 14  one folder 5.0%               25000 rows   5.00%  inside 10 other 10
+ 15  one folder 20.0%             100000 rows  20.00%  inside 10 other 10
+ 16  one folder 20.0%             100000 rows  20.00%  inside 10 other 10
+ 17  ten folders 1.0%               4970 rows   0.99%  inside 10 other 10
+ 18  ten folders 1.0%               4997 rows   1.00%  inside  8 other 12
+ 19  ten folders 10.0%             46907 rows   9.38%  inside 10 other 10
+ 20  ten folders 10.0%             49402 rows   9.88%  inside 10 other 10
+ 21  ten folders 30.0%            123982 rows  24.80%  inside 10 other 10
+ 22  ten folders 30.0%            118981 rows  23.80%  inside 10 other 10
+ 23  ten folders 60.0%            186044 rows  37.21%  inside 10 other 10
+ 24  ten folders 60.0%            222697 rows  44.54%  inside 10 other 10
+ 25  all but one folder 20.0%     400000 rows  80.00%  inside 10 other 10
+ 26  all but one folder 20.0%     400000 rows  80.00%  inside 10 other 10
+520 questions; 326 s

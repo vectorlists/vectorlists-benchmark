@@ -1,0 +1,402 @@
+== default () list 6, 40520 rows
+  ->  Nested Loop  (cost=240.46..1018076.56 rows=68991 width=12) (actual rows=10 loops=1)
+        ->  Index Scan using reviews_hnsw on reviews d  (cost=240.03..967156.16 rows=1496495 width=1552) (actual rows=1853 loops=1)
+        ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=0 loops=1853)
+              ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=1523)
+                    Heap Fetches: 0
+== default () list 16, 749918 rows
+  ->  Nested Loop  (cost=240.46..1020012.02 rows=843177 width=12) (actual rows=10 loops=1)
+        ->  Index Scan using reviews_hnsw on reviews d  (cost=240.03..967156.16 rows=1496495 width=1552) (actual rows=16 loops=1)
+        ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=1 loops=16)
+              ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=1 loops=13)
+                    Heap Fetches: 0
+== exact () list 6, 40520 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.85..51872.80 rows=68991 width=12) (actual rows=40520 loops=1)
+              ->  Index Only Scan using lists_pkey on lists l  (cost=0.42..85.65 rows=4116 width=4) (actual rows=3843 loops=1)
+                    Heap Fetches: 0
+              ->  Index Scan using reviews_movie on reviews d  (cost=0.43..12.00 rows=50 width=1552) (actual rows=11 loops=3843)
+== exact () list 16, 749918 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Hash Join  (cost=1662.44..324070.77 rows=843177 width=12) (actual rows=749918 loops=1)
+              Hash Cond: (d.movie = l.movie)
+              ->  Seq Scan on reviews d  (cost=0.00..314263.95 rows=1496495 width=1552) (actual rows=1496493 loops=1)
+              ->  Hash  (cost=1033.64..1033.64 rows=50304 width=4) (actual rows=49780 loops=1)
+                    ->  Index Only Scan using lists_pkey on lists l  (cost=0.42..1033.64 rows=50304 width=4) (actual rows=49780 loops=1)
+                          Heap Fetches: 0
+== stock (1000, 100000) list 6, 40520 rows
+  Filter: (principal = '6'::smallint)
+  Rows Removed by Filter: 22
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.85..51872.80 rows=68991 width=12) (actual rows=40520 loops=1)
+              ->  Index Only Scan using lists_pkey on lists l  (cost=0.42..85.65 rows=4116 width=4) (actual rows=3843 loops=1)
+                    Heap Fetches: 0
+              ->  Index Scan using reviews_movie on reviews d  (cost=0.43..12.00 rows=50 width=1552) (actual rows=11 loops=3843)
+== stock (1000, 100000) list 16, 749918 rows
+  Filter: (principal = '16'::smallint)
+  Rows Removed by Filter: 22
+  ->  Nested Loop  (cost=3246.24..1020012.02 rows=843177 width=12) (actual rows=10 loops=1)
+        ->  Index Scan using reviews_hnsw on reviews d  (cost=3245.80..967156.16 rows=1496495 width=1552) (actual rows=19 loops=1)
+        ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=1 loops=19)
+              ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=18)
+                    Heap Fetches: 0
+== switch (1000, 0.1) list 6, 40520 rows
+Index Scan using pg_class_oid_index on pg_class c  (cost=0.28..2.49 rows=1 width=4) (actual rows=1 loops=1)
+Aggregate  (cost=9337.12..9337.13 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.85..9164.64 rows=68991 width=0) (actual rows=40520 loops=1)
+        ->  Index Only Scan using lists_pkey on lists  (cost=0.42..85.65 rows=4116 width=4) (actual rows=3843 loops=1)
+              Heap Fetches: 0
+        ->  Index Only Scan using reviews_movie on reviews  (cost=0.43..1.71 rows=50 width=4) (actual rows=11 loops=3843)
+              Heap Fetches: 0
+Aggregate  (cost=53363.82..53363.83 rows=1 width=32) (actual rows=1 loops=1)
+              Sort Key: (((reviews.emb <=> '[..]'::halfvec) + '0'::double precision))
+              ->  Nested Loop  (cost=0.85..51872.80 rows=68991 width=12) (actual rows=40520 loops=1)
+                    ->  Index Only Scan using lists_pkey on lists  (cost=0.42..85.65 rows=4116 width=4) (actual rows=3843 loops=1)
+                          Heap Fetches: 0
+                    ->  Index Scan using reviews_movie on reviews  (cost=0.43..12.00 rows=50 width=1552) (actual rows=11 loops=3843)
+Function Scan on unnest x  (cost=0.00..0.10 rows=10 width=36) (actual rows=10 loops=1)
+Function Scan on knn_switch  (cost=0.25..10.25 rows=1000 width=4) (actual rows=10 loops=1)
+== switch (1000, 0.1) list 16, 749918 rows
+Index Scan using pg_class_oid_index on pg_class c  (cost=0.28..2.49 rows=1 width=4) (actual rows=1 loops=1)
+Aggregate  (cost=31806.63..31806.64 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Hash Join  (cost=1662.87..29698.68 rows=843177 width=0) (actual rows=749918 loops=1)
+        Hash Cond: (reviews.movie = lists.movie)
+        ->  Index Only Scan using reviews_movie on reviews  (cost=0.43..24107.75 rows=1496495 width=4) (actual rows=1496493 loops=1)
+              Heap Fetches: 0
+        ->  Hash  (cost=1033.64..1033.64 rows=50304 width=4) (actual rows=49780 loops=1)
+              ->  Index Only Scan using lists_pkey on lists  (cost=0.42..1033.64 rows=50304 width=4) (actual rows=49780 loops=1)
+                    Heap Fetches: 0
+Aggregate  (cost=3258.42..3258.43 rows=1 width=32) (actual rows=1 loops=1)
+        ->  Nested Loop  (cost=3246.24..1020012.02 rows=843177 width=12) (actual rows=10 loops=1)
+              ->  Index Scan using reviews_hnsw on reviews  (cost=3245.80..967156.16 rows=1496495 width=1552) (actual rows=19 loops=1)
+              ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=1 loops=19)
+                    ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=18)
+                          Heap Fetches: 0
+Function Scan on unnest x  (cost=0.00..0.10 rows=10 width=36) (actual rows=10 loops=1)
+Function Scan on knn_switch  (cost=0.25..10.25 rows=1000 width=4) (actual rows=10 loops=1)
+== guard (1000, 1000) list 6, 40520 rows
+Nested Loop  (cost=0.85..8412.13 rows=68991 width=4)
+  ->  Index Only Scan using lists_pkey on lists  (cost=0.42..85.65 rows=4116 width=4)
+  ->  Index Only Scan using child_bit_key on child_bit  (cost=0.43..1.81 rows=21 width=4)
+Aggregate  (cost=3393.41..3393.42 rows=1 width=64) (actual rows=1 loops=1)
+        ->  Nested Loop  (cost=3246.24..1018249.03 rows=68991 width=16) (actual rows=10 loops=1)
+              ->  Index Scan using reviews_hnsw on reviews  (cost=3245.80..967156.16 rows=1496495 width=1552) (actual rows=2069 loops=1)
+              ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=0 loops=2069)
+                    ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=1662)
+                          Heap Fetches: 0
+Function Scan on x  (cost=0.01..0.11 rows=10 width=48) (actual rows=10 loops=1)
+Function Scan on knn_guard  (cost=0.25..10.25 rows=1000 width=8) (actual rows=10 loops=1)
+== guard (1000, 1000) list 16, 749918 rows
+Hash Join  (cost=1662.44..46357.86 rows=843176 width=4)
+  Hash Cond: (child_bit.movie = lists.movie)
+  ->  Seq Scan on child_bit  (cost=0.00..40766.93 rows=1496493 width=4)
+  ->  Hash  (cost=1033.64..1033.64 rows=50304 width=4)
+        ->  Index Only Scan using lists_pkey on lists  (cost=0.42..1033.64 rows=50304 width=4)
+Aggregate  (cost=3258.38..3258.39 rows=1 width=64) (actual rows=1 loops=1)
+        ->  Nested Loop  (cost=3246.24..1022119.96 rows=843177 width=16) (actual rows=10 loops=1)
+              ->  Index Scan using reviews_hnsw on reviews  (cost=3245.80..967156.16 rows=1496495 width=1552) (actual rows=19 loops=1)
+              ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=1 loops=19)
+                    ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=18)
+                          Heap Fetches: 0
+Function Scan on x  (cost=0.01..0.11 rows=10 width=48) (actual rows=10 loops=1)
+Function Scan on knn_guard  (cost=0.25..10.25 rows=1000 width=8) (actual rows=10 loops=1)
+== kit (160000, 2000, 1000, 1000) list 6, 40520 rows
+Aggregate  (cost=97.64..97.65 rows=1 width=40) (actual rows=1 loops=1)
+              Sort Key: ((reviews_cells.centre <-> '[..]'::vector))
+              ->  Seq Scan on reviews_cells  (cost=0.00..48.58 rows=2446 width=16) (actual rows=2446 loops=1)
+Aggregate  (cost=14.49..14.50 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Index Only Scan using reviews_kit_n_c on reviews_kit_n  (cost=0.41..14.48 rows=4 width=4) (actual rows=3 loops=1)
+        Filter: (val = ANY ('{6}'::text[]))
+        Rows Removed by Filter: 119
+        Heap Fetches: 0
+Aggregate  (cost=266.91..266.92 rows=1 width=64) (actual rows=1 loops=1)
+    ->  Subquery Scan on z  (cost=169.17..208.44 rows=349 width=4) (actual rows=1353 loops=1)
+          Filter: ((z.run - (z.n)::numeric) < '160000'::numeric)
+                      Sort Key: ((c.centre <-> '[..]'::vector))
+                      ->  Hash Join  (cost=65.15..116.66 rows=1047 width=20) (actual rows=1353 loops=1)
+                            Hash Cond: (c.cell = reviews_kit_n.cell)
+                            ->  Seq Scan on reviews_cells c  (cost=0.00..42.46 rows=2446 width=22) (actual rows=2446 loops=1)
+                            ->  Hash  (cost=52.06..52.06 rows=1047 width=12) (actual rows=1353 loops=1)
+                                  ->  HashAggregate  (cost=41.59..52.06 rows=1047 width=12) (actual rows=1353 loops=1)
+                                        ->  Index Only Scan using reviews_kit_n_i on reviews_kit_n  (cost=0.41..34.90 rows=1339 width=8) (actual rows=1353 loops=1)
+                                              Heap Fetches: 0
+            ->  CTE Scan on pick  (cost=0.00..6.98 rows=349 width=4) (actual rows=1353 loops=1)
+                Sort Key: ((t.b <~> '1010001000001100010011000010011011100100011100101100000001100111110010111110010111001011111010001011110101001011001011101101101110010
+                ->  Index Only Scan using reviews_kit_key on reviews_kit t  (cost=0.56..21.96 rows=191 width=12) (actual rows=40520 loops=1)
+                      Heap Fetches: 0
+          ->  CTE Scan on cand  (cost=0.00..3.82 rows=191 width=4) (actual rows=2000 loops=1)
+              Sort Key: (((a.emb <=> '[..]'::halfvec) + '0'::double precision))
+              ->  Index Scan using reviews_pkey on reviews a  (cost=0.43..17.65 rows=10 width=24) (actual rows=2000 loops=1)
+Function Scan on x  (cost=0.01..0.11 rows=10 width=48) (actual rows=10 loops=1)
+Function Scan on knn_cells  (cost=0.25..10.25 rows=1000 width=48) (actual rows=10 loops=1)
+Function Scan on knn_routed  (cost=0.25..10.25 rows=1000 width=8) (actual rows=10 loops=1)
+== kit (160000, 2000, 1000, 1000) list 16, 749918 rows
+Aggregate  (cost=97.64..97.65 rows=1 width=40) (actual rows=1 loops=1)
+              Sort Key: ((reviews_cells.centre <-> '[..]'::vector))
+              ->  Seq Scan on reviews_cells  (cost=0.00..48.58 rows=2446 width=16) (actual rows=2446 loops=1)
+Aggregate  (cost=14.50..14.51 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Index Only Scan using reviews_kit_n_c on reviews_kit_n  (cost=0.41..14.48 rows=8 width=4) (actual rows=8 loops=1)
+        Filter: (val = ANY ('{16}'::text[]))
+        Rows Removed by Filter: 119
+        Heap Fetches: 0
+Aggregate  (cost=3258.38..3258.39 rows=1 width=64) (actual rows=1 loops=1)
+        ->  Nested Loop  (cost=3246.24..1022119.96 rows=843177 width=16) (actual rows=10 loops=1)
+              ->  Index Scan using reviews_hnsw on reviews  (cost=3245.80..967156.16 rows=1496495 width=1552) (actual rows=19 loops=1)
+              ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=1 loops=19)
+                    ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=18)
+                          Heap Fetches: 0
+Function Scan on x  (cost=0.01..0.11 rows=10 width=48) (actual rows=10 loops=1)
+Function Scan on knn_routed  (cost=0.25..10.25 rows=1000 width=8) (actual rows=10 loops=1)
+== cellmap (0.999,) list 6, 40520 rows
+    ->  Index Only Scan using lists_pkey on lists  (cost=0.42..85.65 rows=4116 width=4) (actual rows=3843 loops=1)
+          Heap Fetches: 0
+  ->  Custom Scan (CellMapScan) on reviews d  (cost=130.34..136.55 rows=497 width=12) (actual rows=10 loops=1)
+        Filter: (movie = ANY ($0))
+        ->  Bitmap Index Scan on reviews_movie  (cost=0.00..19.02 rows=497 width=0) (actual rows=40520 loops=1)
+== cellmap (0.999,) list 16, 749918 rows
+    ->  Index Only Scan using lists_pkey on lists  (cost=0.42..1033.64 rows=50304 width=4) (actual rows=49780 loops=1)
+          Heap Fetches: 0
+  ->  Custom Scan (CellMapScan) on reviews d  (cost=130.34..136.55 rows=497 width=12) (actual rows=10 loops=1)
+        Filter: (movie = ANY ($0))
+        ->  Bitmap Index Scan on reviews_movie  (cost=0.00..19.02 rows=497 width=0) (actual rows=749918 loops=1)
+== vector (320,) list 6, 40520 rows
+    ->  Function Scan on unnest u  (cost=0.00..0.23 rows=10 width=12) (actual rows=23 loops=1)
+Nested Loop  (cost=202.78..236.25 rows=1 width=4) (actual rows=10 loops=1)
+  ->  Nested Loop  (cost=202.36..231.81 rows=10 width=8) (actual rows=10 loops=1)
+              ->  Index Scan using reviews_fv_v on reviews_fv  (cost=201.93..498943.76 rows=1496490 width=12) (actual rows=10 loops=1)
+        ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.65 rows=1 width=8) (actual rows=1 loops=10)
+  ->  Index Only Scan using lists_pkey on lists x  (cost=0.42..0.44 rows=1 width=4) (actual rows=1 loops=10)
+        Heap Fetches: 0
+== vector (320,) list 16, 749918 rows
+    ->  Function Scan on unnest u  (cost=0.00..0.23 rows=10 width=12) (actual rows=23 loops=1)
+Nested Loop  (cost=202.78..236.25 rows=6 width=4) (actual rows=10 loops=1)
+  ->  Nested Loop  (cost=202.36..231.81 rows=10 width=8) (actual rows=10 loops=1)
+              ->  Index Scan using reviews_fv_v on reviews_fv  (cost=201.93..498943.76 rows=1496490 width=12) (actual rows=10 loops=1)
+        ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.65 rows=1 width=8) (actual rows=1 loops=10)
+  ->  Index Only Scan using lists_pkey on lists x  (cost=0.42..0.44 rows=1 width=4) (actual rows=1 loops=10)
+        Heap Fetches: 0
+== shift (400, 1000, 25000) list 6, 40520 rows
+  Filter: (principal = '6'::smallint)
+  Rows Removed by Filter: 22
+  ->  Nested Loop  (cost=1481.28..1018076.56 rows=68991 width=12) (actual rows=10 loops=1)
+        ->  Index Scan using reviews_hnsw on reviews d  (cost=1480.85..967156.16 rows=1496495 width=1552) (actual rows=1896 loops=1)
+        ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=0 loops=1896)
+              ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=1537)
+                    Heap Fetches: 0
+== shift (400, 1000, 25000) list 16, 749918 rows
+  Filter: (principal = '16'::smallint)
+  Rows Removed by Filter: 22
+  ->  Nested Loop  (cost=1481.28..1020012.02 rows=843177 width=12) (actual rows=10 loops=1)
+        ->  Index Scan using reviews_hnsw on reviews d  (cost=1480.85..967156.16 rows=1496495 width=1552) (actual rows=19 loops=1)
+        ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=1 loops=19)
+              ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=18)
+                    Heap Fetches: 0
+== runs (3, 1000) list 6, 40520 rows
+    ->  Aggregate  (cost=670.64..670.65 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_r3_pkey on acl_r3  (cost=0.29..668.05 rows=628 width=8001) (actual rows=548 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.85..32.98 rows=1 width=12) (actual rows=1000 loops=1)
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.55 rows=10 width=1552) (actual rows=1000 loops=1)
+              ->  Index Only Scan using lists_pkey on lists x  (cost=0.42..1.54 rows=1 width=4) (actual rows=1 loops=1000)
+                    Heap Fetches: 0
+== runs (3, 1000) list 16, 749918 rows
+    ->  Aggregate  (cost=10260.18..10260.19 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Bitmap Heap Scan on acl_r3  (cost=110.64..10233.85 rows=10122 width=8001) (actual rows=10135 loops=1)
+                ->  Bitmap Index Scan on acl_r3_pkey  (cost=0.00..108.11 rows=10122 width=0) (actual rows=10135 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.85..33.01 rows=6 width=12) (actual rows=1000 loops=1)
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.55 rows=10 width=1552) (actual rows=1000 loops=1)
+              ->  Index Only Scan using lists_pkey on lists x  (cost=0.42..1.54 rows=1 width=4) (actual rows=1 loops=1000)
+                    Heap Fetches: 0
+== runs with plain codes (1, 2000) list 6, 40520 rows
+    ->  Aggregate  (cost=512.67..512.68 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_runs_pkey on acl_runs  (cost=0.29..511.47 rows=480 width=8005) (actual rows=507 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.85..32.98 rows=1 width=12) (actual rows=2000 loops=1)
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.55 rows=10 width=1552) (actual rows=2000 loops=1)
+              ->  Index Only Scan using lists_pkey on lists x  (cost=0.42..1.54 rows=1 width=4) (actual rows=1 loops=2000)
+                    Heap Fetches: 0
+== runs with plain codes (1, 2000) list 16, 749918 rows
+    ->  Aggregate  (cost=9586.93..9586.94 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Bitmap Heap Scan on acl_runs  (cost=103.36..9563.26 rows=9467 width=8005) (actual rows=9374 loops=1)
+                ->  Bitmap Index Scan on acl_runs_pkey  (cost=0.00..100.99 rows=9467 width=0) (actual rows=9374 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.85..33.01 rows=6 width=12) (actual rows=2000 loops=1)
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.55 rows=10 width=1552) (actual rows=2000 loops=1)
+              ->  Index Only Scan using lists_pkey on lists x  (cost=0.42..1.54 rows=1 width=4) (actual rows=1 loops=2000)
+                    Heap Fetches: 0
+== runs and graph (300, 1000, 800000) list 6, 40520 rows
+  Filter: (principal = '6'::smallint)
+  Rows Removed by Filter: 22
+    ->  Aggregate  (cost=670.64..670.65 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_r3_pkey on acl_r3  (cost=0.29..668.05 rows=628 width=8001) (actual rows=548 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.85..32.98 rows=1 width=12) (actual rows=300 loops=1)
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.55 rows=10 width=1552) (actual rows=300 loops=1)
+              ->  Index Only Scan using lists_pkey on lists x  (cost=0.42..1.54 rows=1 width=4) (actual rows=1 loops=300)
+                    Heap Fetches: 0
+== runs and graph (300, 1000, 800000) list 16, 749918 rows
+  Filter: (principal = '16'::smallint)
+  Rows Removed by Filter: 22
+    ->  Aggregate  (cost=10260.18..10260.19 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Bitmap Heap Scan on acl_r3  (cost=110.64..10233.85 rows=10122 width=8001) (actual rows=10135 loops=1)
+                ->  Bitmap Index Scan on acl_r3_pkey  (cost=0.00..108.11 rows=10122 width=0) (actual rows=10135 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.85..33.01 rows=6 width=12) (actual rows=300 loops=1)
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.55 rows=10 width=1552) (actual rows=300 loops=1)
+              ->  Index Only Scan using lists_pkey on lists x  (cost=0.42..1.54 rows=1 width=4) (actual rows=1 loops=300)
+                    Heap Fetches: 0
+== parent runs (300,) list 6, 40520 rows
+    ->  Aggregate  (cost=5865.78..5865.79 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Nested Loop  (cost=0.71..5854.47 rows=4116 width=1712) (actual rows=3347 loops=1)
+                ->  Index Only Scan using lists_pkey on lists l  (cost=0.42..85.65 rows=4116 width=4) (actual rows=3843 loops=1)
+                      Heap Fetches: 0
+                ->  Index Scan using movie_r3_pkey on movie_r3 m  (cost=0.29..1.39 rows=1 width=1716) (actual rows=1 loops=3843)
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.60 rows=10 width=12) (actual rows=300 loops=1)
+== parent runs (300,) list 16, 749918 rows
+    ->  Aggregate  (cost=26575.74..26575.75 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Hash Join  (cost=1662.44..26448.96 rows=50304 width=1712) (actual rows=47285 loops=1)
+                Hash Cond: (m.pmovie = l.movie)
+                ->  Seq Scan on movie_r3 m  (cost=0.00..24538.35 rows=94535 width=1716) (actual rows=94535 loops=1)
+                ->  Hash  (cost=1033.64..1033.64 rows=50304 width=4) (actual rows=49780 loops=1)
+                      ->  Index Only Scan using lists_pkey on lists l  (cost=0.42..1033.64 rows=50304 width=4) (actual rows=49780 loops=1)
+                            Heap Fetches: 0
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.60 rows=10 width=12) (actual rows=300 loops=1)
+== parent runs and graph (300, 1000, 300000) list 6, 40520 rows
+  Filter: (principal = '6'::smallint)
+  Rows Removed by Filter: 22
+    ->  Aggregate  (cost=5865.78..5865.79 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Nested Loop  (cost=0.71..5854.47 rows=4116 width=1712) (actual rows=3347 loops=1)
+                ->  Index Only Scan using lists_pkey on lists l  (cost=0.42..85.65 rows=4116 width=4) (actual rows=3843 loops=1)
+                      Heap Fetches: 0
+                ->  Index Scan using movie_r3_pkey on movie_r3 m  (cost=0.29..1.39 rows=1 width=1716) (actual rows=1 loops=3843)
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..17.60 rows=10 width=12) (actual rows=300 loops=1)
+== parent runs and graph (300, 1000, 300000) list 16, 749918 rows
+  Filter: (principal = '16'::smallint)
+  Rows Removed by Filter: 22
+  ->  Nested Loop  (cost=3246.24..1020012.02 rows=843177 width=12) (actual rows=10 loops=1)
+        ->  Index Scan using reviews_hnsw on reviews d  (cost=3245.80..967156.16 rows=1496495 width=1552) (actual rows=19 loops=1)
+        ->  Memoize  (cost=0.43..0.45 rows=1 width=4) (actual rows=1 loops=19)
+              ->  Index Only Scan using lists_pkey on lists  (cost=0.42..0.44 rows=1 width=4) (actual rows=0 loops=18)
+                    Heap Fetches: 0
+== bits and graph (1000, 1000, 800000) list 6, 40520 rows
+  Filter: (principal = '6'::smallint)
+  Rows Removed by Filter: 22
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=4330.50..5076.36 rows=1000 width=12) (actual rows=1000 loops=1)
+                          Sort Key: ((acl_bit.code <~> '101000100000110001001100001001101110010001110010110000000110011111001011111001011100101111101000101111010100101100
+                          ->  Index Only Scan using acl_bit_key on acl_bit  (cost=0.56..1792.86 rows=46275 width=12) (actual rows=40520 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.54 rows=1 width=1548) (actual rows=1 loops=1000)
+                    ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.53 rows=1 width=1548) (actual rows=1 loops=1000)
+== bits and graph (1000, 1000, 800000) list 16, 749918 rows
+  Filter: (principal = '16'::smallint)
+  Rows Removed by Filter: 22
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=71291.88..72037.74 rows=1000 width=12) (actual rows=1000 loops=1)
+                          Sort Key: ((acl_bit.code <~> '100010111100011110001100000000100010111101010010111100111010000101100111101100101101101011011101111111000100001111
+                          ->  Index Only Scan using acl_bit_key on acl_bit  (cost=0.56..29503.86 rows=762145 width=12) (actual rows=749918 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.54 rows=1 width=1548) (actual rows=1 loops=1000)
+                    ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.53 rows=1 width=1548) (actual rows=1 loops=1000)
+== code 12 in its own table (12, 'table', 1000, 0) list 6, 40520 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=28116.95..28855.24 rows=1000 width=12) (actual rows=1000 loops=1)
+                          Sort Key: (id_similarity(k.code, '\xde5d9b3e6f5d8f3ebff5663eea58a13e3170953e1241a13e5af88d3e33d2983ecc56a33ef68b963e8be79f3e52ab8d3efb248b3e935a
+                          ->  Nested Loop  (cost=0.86..26021.72 rows=38206 width=8) (actual rows=40520 loops=1)
+                                ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..784.54 rows=38206 width=4) (actual rows=40520 loops=1)
+                                      Heap Fetches: 0
+                                ->  Index Only Scan using rcode_by_row on rcode k  (cost=0.43..0.66 rows=1 width=20) (actual rows=1 loops=40520)
+                                      Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.54 rows=1 width=1548) (actual rows=1 loops=1000)
+                    ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.53 rows=1 width=1548) (actual rows=1 loops=1000)
+== code 12 in its own table (12, 'table', 1000, 0) list 16, 749918 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=101682.46..102420.75 rows=1000 width=12) (actual rows=1000 loops=1)
+                          Sort Key: (id_similarity(k.code, '\x6409753e1d35a83e0c06643ea652a13ece4b813e7fab973e8c148c3e40d0813e82c3a33ed2febd3e13fd983e5c9f9d3e22cd7c3ec82c
+                          ->  Merge Join  (cost=2.59..60806.40 rows=745512 width=8) (actual rows=749918 loops=1)
+                                ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..15296.39 rows=745512 width=4) (actual rows=749918 loops=1)
+                                      Heap Fetches: 0
+                                ->  Index Only Scan using rcode_by_row on rcode k  (cost=0.43..30587.82 rows=1496493 width=20) (actual rows=1496493 loops=1)
+                                      Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.54 rows=1 width=1548) (actual rows=1 loops=1000)
+                    ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.53 rows=1 width=1548) (actual rows=1 loops=1000)
+== code 12 in the list (12, 'column', 2000, 200000) list 6, 40520 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=3793.48..5236.29 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (id_similarity(acl_code.code, '\xde5d9b3e6f5d8f3ebff5663eea58a13e3170953e1241a13e5af88d3e33d2983ecc56a33ef68b963e8be79f3e52ab8d3efb248
+                          ->  Index Only Scan using acl_code_key on acl_code  (cost=0.43..1132.81 rows=44464 width=8) (actual rows=40520 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.44 rows=1 width=1548) (actual rows=1 loops=2000)
+                    ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.43 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 12 in the list (12, 'column', 2000, 200000) list 16, 749918 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=542747.79..547635.67 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (id_similarity(acl_code.code, '\x6409753e1d35a83e0c06643ea652a13ece4b813e7fab973e8c148c3e40d0813e82c3a33ed2febd3e13fd983e5c9f9d3e22cd7
+                          ->  Nested Loop  (cost=0.44..212535.15 rows=5519274 width=8) (actual rows=200986 loops=1)
+                                ->  Function Scan on r  (cost=0.01..0.68 rows=67 width=32) (actual rows=67 loops=1)
+                                ->  Index Only Scan using acl_code_key on acl_code  (cost=0.43..2142.44 rows=82377 width=20) (actual rows=3000 loops=67)
+                                      Heap Fetches: 0
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.43 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 12 in the id (12, 'id', 2000, 50000) list 6, 40520 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=3414.36..4844.59 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (id_similarity(acl_uid.doc_id, '\xde5d9b3e6f5d8f3ebff5663eea58a13e3170953e1241a13e5af88d3e33d2983ecc56a33ef68b963e8be79f3e52ab8d3efb24
+                          ->  Index Only Scan using acl_uid_pkey on acl_uid  (cost=0.43..1019.69 rows=40018 width=20) (actual rows=40520 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.49 rows=1 width=1564) (actual rows=1 loops=2000)
+                    ->  Index Scan using reviews_uid on reviews d  (cost=0.43..2.48 rows=1 width=1564) (actual rows=1 loops=2000)
+== code 12 in the id (12, 'id', 2000, 50000) list 16, 749918 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=141479.07..142909.30 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (id_similarity(acl_uid.doc_id, '\x6409753e1d35a83e0c06643ea652a13ece4b813e7fab973e8c148c3e40d0813e82c3a33ed2febd3e13fd983e5c9f9d3e22cd
+                          ->  Nested Loop  (cost=0.44..56502.30 rows=1420322 width=20) (actual rows=51687 loops=1)
+                                ->  Function Scan on r  (cost=0.01..0.18 rows=17 width=32) (actual rows=17 loops=1)
+                                ->  Index Only Scan using acl_uid_pkey on acl_uid  (cost=0.43..2279.30 rows=83548 width=16) (actual rows=3040 loops=17)
+                                      Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.49 rows=1 width=1564) (actual rows=1 loops=2000)
+                    ->  Index Scan using reviews_uid on reviews d  (cost=0.43..2.48 rows=1 width=1564) (actual rows=1 loops=2000)
+== code 24 in the list (24, 'column', 2000, 200000) list 6, 40520 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=3803.25..5151.46 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (code_similarity(acl_code24.code, '\x88b7833e1226643e1911903e30098b3e844d843e3fc3973e22b58e3e8842973e55fc5e3e1efcb33ed08b8a3edc8e5d3e7
+                          ->  Index Only Scan using acl_code24_key on acl_code24  (cost=0.56..1221.19 rows=43150 width=8) (actual rows=40520 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.44 rows=1 width=1548) (actual rows=1 loops=2000)
+                    ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.43 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 24 in the list (24, 'column', 2000, 200000) list 16, 749918 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=594882.49..599770.36 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (code_similarity(acl_code24.code, '\xc49b813eaee19b3e4a3ca63e7baa8e3ea6ab933efa5e773ed9818d3ed5e6ae3e4ee9983e4658a13e0aafa63ea6d39b3e8
+                          ->  Nested Loop  (cost=0.56..238209.43 rows=5961542 width=8) (actual rows=200343 loops=1)
+                                ->  Function Scan on r  (cost=0.01..0.71 rows=70 width=64) (actual rows=70 loops=1)
+                                ->  Index Only Scan using acl_code24_key on acl_code24  (cost=0.56..2338.42 rows=85165 width=29) (actual rows=2862 loops=70)
+                                      Heap Fetches: 0
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.43 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 32 in the list (32, 'column', 2000, 200000) list 6, 40520 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=3791.97..5222.65 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (code_similarity(acl_code32.code, '\x88b7833e1226643e1911903e30098b3e844d843e3fc3973e22b58e3e8842973e55fc5e3e1efcb33ed08b8a3edc8e5d3e7
+                          ->  Index Only Scan using acl_code32_key on acl_code32  (cost=0.56..1249.29 rows=42492 width=8) (actual rows=40520 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.44..2.44 rows=1 width=1548) (actual rows=1 loops=2000)
+                    ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.43 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 32 in the list (32, 'column', 2000, 200000) list 16, 749918 rows
+        Sort Key: (((d.emb <=> '[..]'::halfvec(768)) + '0'::double precision))
+        ->  Nested Loop  (cost=581746.73..586634.60 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (code_similarity(acl_code32.code, '\xc49b813eaee19b3e4a3ca63e7baa8e3ea6ab933efa5e773ed9818d3ed5e6ae3e4ee9983e4658a13e0aafa63ea6d39b3e8
+                          ->  Nested Loop  (cost=0.56..235715.92 rows=5783664 width=8) (actual rows=200343 loops=1)
+                                ->  Function Scan on r  (cost=0.01..0.71 rows=70 width=64) (actual rows=70 loops=1)
+                                ->  Index Only Scan using acl_code32_key on acl_code32  (cost=0.56..2334.56 rows=82624 width=37) (actual rows=2862 loops=70)
+                                      Heap Fetches: 0
+              ->  Index Scan using reviews_pkey on reviews d  (cost=0.43..2.43 rows=1 width=1548) (actual rows=1 loops=2000)

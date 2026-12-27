@@ -1,0 +1,17 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\caption{Other types of data: Qdrant's time divided by ours where both find 0.95 and 0.99 of the right answers, on lists that no setting was chosen on. Of two or three builds of Qdrant's data, the one on which we did worst. \emph{Lowest group}: the worst range of list sizes, for questions about the list or about something else, at either level. ``$>$'': Qdrant's deepest setting found less.}\label{tab:wider}
+\begin{tabular}{lrrr}\toprule
+ & all, 0.95 & all, 0.99 & lowest group\\\midrule
+\multicolumn{4}{l}{\emph{GloVe}: word vectors, 100, cosine}\\
+10 answers & 8.2 & 24.3 & 3.06\\
+100 answers & 9.4 & $>$ & 3.57\\
+after changes & 8.1 & $>$ & 3.19\\
+\addlinespace \multicolumn{4}{l}{\emph{Text-to-image}: images, text questions, 200, inner product}\\
+10 answers & 2.1 & 2.8 & 1.34\\
+100 answers & 1.9 & 2.0 & 1.15\\
+after changes & 1.6 & 4.2 & 1.15\\
+\addlinespace \multicolumn{4}{l}{\emph{H\&M}: product photos, 2{,}048, cosine}\\
+10 answers & 2.7 & 2.8 & 1.73\\
+100 answers & 3.5 & 3.5 & 2.63\\
+after changes & 2.6 & 2.6 & 1.92\\
+\bottomrule\end{tabular}\end{table}

@@ -1,0 +1,5 @@
+numpy
+psycopg[binary]
+qdrant-client
+h5py
+pyarrow

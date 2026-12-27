@@ -1,0 +1,29 @@
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/0.parquet  366570546 bytes  SHA-256 81c446646185677e1c8a348595064acd8ebd51b23b1159281aec050f9bd3f1db
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/1.parquet  361784660 bytes  SHA-256 3312fdf9f4e5787017abf696d7e62f0e52f78f5d618484fd2549b9385eab4f43
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/2.parquet  366492050 bytes  SHA-256 42f31fab88c22717cf79da46e768ccd2bf987f979e485cd8659257bbca3d41cb
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/3.parquet  366640192 bytes  SHA-256 80feb11ed6a155477d361ed460e180db49579183aa637ea31ab5fc422a24ca9f
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/4.parquet  366486412 bytes  SHA-256 21214c6da378514c6d4a88aad15b053c71bfd5fe465280252c7428457584e477
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/5.parquet  366417334 bytes  SHA-256 0b4f6c9c1c5e6ff05e2ed1520bd16e15ac547272ee9a3725c55525670539cbaf
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/6.parquet  366657034 bytes  SHA-256 cb2fc30eaf7ee1489ae7e472801769047c072e6479d3d551647cc14b8e2b5bb5
+curl: (22) The requested URL returned error: 429
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/7.parquet  366603041 bytes  SHA-256 eb96afb2d09a65071056c430cbcadbdddaa181676ecb95460a9eddafc31ba796
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/8.parquet  366394176 bytes  SHA-256 46de434826e0389b7cbd65baf7c843428228042356f83b50c81deaa676f09740
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/9.parquet  366688108 bytes  SHA-256 e27ee68da510258045935444529e5662d9649f4c35614d8505fa7c34fd22706a
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/10.parquet  366706445 bytes  SHA-256 2f7b4af385fdfc92d481ecb454df0cbc5e9aac895ff713aa84df5ba0c3a16e5a
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/11.parquet  366584270 bytes  SHA-256 4a206677c968f05dc99208095588c06d533ff6b039c54d502db105b187243d3a
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/12.parquet  366749185 bytes  SHA-256 d8831b3f3ecc910a84ce9c319a3407a82d94d27718e51629c08fcea56b723ada
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/13.parquet  366510712 bytes  SHA-256 f2e9fa2949f70b7211dbc271632293af6c06dd62d4290b938fbf9321e7af2e39
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/14.parquet  366503034 bytes  SHA-256 69b6712bab7da60d54310b4c953d62a2c7817f32d93559fdfd92916eeb77864d
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/15.parquet  366588860 bytes  SHA-256 59aadfada46ab1090efae44fe2451cbcf763221c8b8363470b23240005d6b1ef
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/16.parquet  366387201 bytes  SHA-256 0a2ee3cfd9c2b09926fa8c5154ec5b96da566ba2b3a3b782334f2fd9817a06c1
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/17.parquet  366446823 bytes  SHA-256 18cdfbcc3636888fd97ebad026960e98aeb048423c04b3d48cc46470131de98b
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/18.parquet  366419175 bytes  SHA-256 91e0499ad4a50707a845edbd3fe8d958bbde11d0d5f3fa414d7b0d8af85351e9
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/19.parquet  366202703 bytes  SHA-256 b7db6dea4986f4ee1e2e1e13e732bd349a7452705f0f0a13245c19f13f28f668
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/20.parquet  366420989 bytes  SHA-256 2e274eb4a1af67e433f17ba5be0dd98fd5e1fed65cc3f8511acc589abd24c754
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/21.parquet  366239128 bytes  SHA-256 3201e0dd39f170483dd25c49c041da356d45601055cd9474d4b1d137d2422f39
+curl: (22) The requested URL returned error: 429
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/22.parquet  366346934 bytes  SHA-256 0433b307522dffdb689033534c6389b066c10b2cd70c62c46cddfdca0ee557fa
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/23.parquet  366323438 bytes  SHA-256 d9a6345a34b72335f5594606d52e371e5e01e6eb7f7ac8df0de1eff041f2f0f4
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/24.parquet  366375272 bytes  SHA-256 159b270917d06e458e48e6ce677d589f98ce2790682bb291ffa5df51e4b9b41a
+https://huggingface.co/api/datasets/KShivendu/dbpedia-entities-openai-1M/parquet/default/train/25.parquet  366298393 bytes  SHA-256 22ffc66fa57d60f969aacdab45ed0ed60748ae0854d3044e95ebefc532d4ed61
+dbpedia rows (500000, 1536) questions (10000, 1536) cosine

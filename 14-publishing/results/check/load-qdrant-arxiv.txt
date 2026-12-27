@@ -1,0 +1,8 @@
+      1 s  sent 0
+     18 s  sent 200000
+     37 s  sent 400000
+     55 s  sent 600000
+     71 s  sent 800000
+    332 s  indexed 1000000 in 3 segments
+    333 s  lists with a wrong size: 0 []
+2660886656	$WORK/qdrant_final/arxiv/storage

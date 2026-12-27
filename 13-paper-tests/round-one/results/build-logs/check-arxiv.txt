@@ -1,0 +1,12 @@
+the condition              29 of 29 lists agree with the truth 
+list_sizes                 29 of 29 lists agree with the truth 
+acl_int                    29 of 29 lists agree with the truth 
+packed runs                29 of 29 lists agree with the truth 
+packed runs with plain codes 29 of 29 lists agree with the truth 
+codes 12                   29 of 29 lists agree with the truth 
+coded ids                  29 of 29 lists agree with the truth 
+1-bit codes                29 of 29 lists agree with the truth 
+codes 24                   29 of 29 lists agree with the truth 
+codes 32                   29 of 29 lists agree with the truth 
+kit                        29 of 29 lists agree with the truth 
+parent                     29 of 29 lists agree with the truth 

@@ -1,0 +1,5 @@
+public:      15625 groups, unit centres True; row to its centre 0.6998, to the truly nearest 0.7034; assigned to the nearest: 0.933
+development: 16384 groups; row to its centre 0.7259, to the truly nearest 0.7259; assigned to the nearest: 1.000
+rows with a second group: public 1.000; second equals first: 0.0000
+share of rows in the largest 1% of groups: public 0.055, development 0.047
+second group: loss of the choice made 0.8912, best among all groups 0.8618

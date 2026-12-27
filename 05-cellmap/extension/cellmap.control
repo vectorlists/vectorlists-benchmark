@@ -1,0 +1,5 @@
+comment = 'pre-retrieval filtering for pgvector: a row-to-cell map driven by ordinary Postgres filter indexes'
+default_version = '0.2'
+module_pathname = '$libdir/cellmap'
+relocatable = true
+requires = 'vector'

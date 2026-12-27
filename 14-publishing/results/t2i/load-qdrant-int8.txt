@@ -1,0 +1,8 @@
+      1 s  sent 0
+      8 s  sent 200000
+     14 s  sent 400000
+     20 s  sent 600000
+     27 s  sent 800000
+    345 s  indexed 1000000 in 2 segments
+    345 s  lists with a wrong size: 0 []
+1850186028	$WORK/qdrant_wide/t2i/storage

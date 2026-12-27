@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "<repository>/14-publishing/package/time_passes.py", line 19, in <module>
+    for i in rng.permutation(n)[:100]: asks[k](Q[i][0], D.H[int(Q[i][2])])
+                                       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>/14-publishing/package/common.py", line 83, in ask
+    def ask(l, q): cur.execute(sql % int(l) if kind == 'each' else sql, {'l': int(l), 'q': q}, prepare=True); return [x[0] for x in cur.fetchall()]
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WORK/venv_more/lib/python3.13/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedFunction: function packedlists._search_int4(unknown, bigint, integer, bytea, bytea, bytea, bytea, bytea, boolean, real[], vector, integer, integer, integer, double precision, integer, regclass, regclass, regclass, regclass, regclass, regclass, regclass, regclass, unknown, unknown, regprocedure) does not exist
+LINE 4:      CROSS JOIN LATERAL packedlists._search_int4('bench', l....
+                                ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+QUERY:  
+    SELECT u.i, u.d
+      FROM packedlists.bench_keys l
+     CROSS JOIN LATERAL packedlists._search_int4('bench', l.version, l.list, l.dir, l.addrs, l.added_ids, l.added_codes, l.removed, l.copied,
+               $2::real[], $2, $3, coalesce($4, greatest(16000, 640 * $3)), coalesce($5, greatest(300, 20 * $3)), $6, 32,
+               'packedlists.bench_lists'::regclass, 'packedlists.bench_lists_pkey'::regclass, 'packedlists.bench_copy'::regclass, 'packedlists.bench_copy_pkey'::regclass,
+               'packedlists.bench_changes'::regclass, 'packedlists.bench_changes_pkey'::regclass, 'public.docs'::regclass, 'public.docs_pkey'::regclass,
+               'id', 'emb', 'public.vector_negative_inner_product(public.vector,public.vector)'::regprocedure) s
+     CROSS JOIN LATERAL unnest(s.ids, s.distances) AS u(i, d)
+     WHERE l.key = $1 AND NOT (row_security_active('public.docs'::regclass) OR row_security_active('public.acl'::regclass))
+    UNION ALL
+    (SELECT d.id, public.vector_negative_inner_product(d.emb, $2)
+       FROM packedlists.bench_keys l
+      CROSS JOIN LATERAL packedlists._search_int4('bench', l.version, l.list, l.dir, l.addrs, l.added_ids, l.added_codes, l.removed, l.copied,
+               $2::real[], $2, least(100000, 4 * $3 + 100), coalesce($4, greatest(16000, 640 * least(100000, 4 * $3 + 100))), coalesce($5, greatest(300, 20 * least(100000, 4 * $3 + 100))), $6, 32,
+               'packedlists.bench_lists'::regclass, 'packedlists.bench_lists_pkey'::regclass, 'packedlists.bench_copy'::regclass, 'packedlists.bench_copy_pkey'::regclass,
+               'packedlists.bench_changes'::regclass, 'packedlists.bench_changes_pkey'::regclass, 'public.docs'::regclass, 'public.docs_pkey'::regclass,
+               'id', 'emb', 'public.vector_negative_inner_product(public.vector,public.vector)'::regprocedure) s
+      CROSS JOIN LATERAL unnest(s.ids) AS u(i)
+       JOIN public.docs d ON d.id = u.i
+      WHERE l.key = $1 AND NOT (NOT (row_security_active('public.docs'::regclass) OR row_security_active('public.acl'::regclass))) AND EXISTS (SELECT 1 FROM public.acl m WHERE m.list = $1 AND m.doc = d.id)
+      ORDER BY 2 LIMIT $3)
+
+CONTEXT:  SQL function "bench_search" during inlining

@@ -1,0 +1,4 @@
+1000 lists, 76 s
+10000 lists, 204 s
+lists 10001 on: 1000, 8,384,061 memberships, median 2421, largest 44886
+lists 20001 on: 10000, 7,815,665 memberships, median 259, largest 4504

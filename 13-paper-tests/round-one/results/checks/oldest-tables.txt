@@ -1,0 +1,4 @@
+idmap: ids equal to those made again from the codes: 1000000 of 1000000
+docs = idmap joined with the main table: 1000000 rows agree
+acl = the plain list with the new ids: 5064613 rows agree
+acl_code = the plain list with the code: 5064613 rows agree

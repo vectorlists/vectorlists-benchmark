@@ -1,0 +1,22 @@
+200 changes per design; 15 principals with fewer than 100,000 reviews; the movies have 15.3 reviews on average
+parent       grant one movie      0.16 ms, 95th   0.20,      185 bytes of log | search right at once 100/100
+parent       take it back         0.17 ms, 95th   0.20,      104 bytes of log | search right at once 100/100
+table        grant one movie      0.28 ms, 95th   0.35,     2406 bytes of log | search right at once 100/100
+table        take it back         0.29 ms, 95th   0.34,      969 bytes of log | search right at once 100/100
+column       grant one movie      0.30 ms, 95th   0.40,     3081 bytes of log | search right at once 100/100
+column       take it back         0.30 ms, 95th   0.36,     1023 bytes of log | search right at once 100/100
+id           grant one movie      0.30 ms, 95th   0.39,     3081 bytes of log | search right at once 100/100
+id           take it back         0.30 ms, 95th   0.35,      974 bytes of log | search right at once 100/100
+bits         grant one movie      0.32 ms, 95th   0.40,     7845 bytes of log | search right at once 100/100
+bits         take it back         0.28 ms, 95th   0.33,     1001 bytes of log | search right at once 100/100
+runs         grant one movie      0.31 ms, 95th   0.39,     4673 bytes of log | search right at once 100/100
+runs         take it back         0.16 ms, 95th   0.20,      140 bytes of log | search right at once 100/100
+
+new review for a movie that is on 3.2 lists on average
+reviews      row and HNSW         3.00 ms, 95th   5.17,     1962 bytes of log 
+column       codes on top         0.21 ms, 95th   0.26,      558 bytes of log 
+id           codes on top         0.21 ms, 95th   0.25,      558 bytes of log 
+bits         codes on top         0.20 ms, 95th   0.24,     1482 bytes of log 
+runs         codes on top         0.20 ms, 95th   0.24,      981 bytes of log 
+child_bits   codes on top         0.18 ms, 95th   0.21,      377 bytes of log 
+movie_runs   codes on top         0.19 ms, 95th   0.23,     1914 bytes of log 

@@ -1,0 +1,7 @@
+reviews, 10 answers: 640 questions, 3 passes per system; fixed work 25.1 ms (24.4 to 26.3); answers that changed between passes: 0
+stock:untouched              19.22 ms  passes  17.70 to  21.78  first pass  20.25  found 0.640  lowest list 0.185
+stock:400:100000             23.67 ms  passes  23.28 to  24.25  first pass  24.25  found 0.955  lowest list 0.815
+stock:1000:100000            29.30 ms  passes  27.70 to  31.18  first pass  29.73  found 0.976  lowest list 0.880
+exact                       254.80 ms  passes 252.93 to 258.51  first pass 254.20  found 1.000  lowest list 1.000
+lists:24000:300:2             1.06 ms  passes   1.01 to   1.11  first pass   1.01  found 0.975  lowest list 0.890
+lists:48000:400:3             1.63 ms  passes   1.51 to   1.96  first pass   1.65  found 0.991  lowest list 0.920

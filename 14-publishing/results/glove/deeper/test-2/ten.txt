@@ -1,0 +1,16 @@
+glove, 10 answers: 520 questions, 7 passes per system; fixed work 29.0 ms (25.8 to 36.6); answers that changed between passes: 0
+lists:8000:300:2              0.74 ms  passes   0.75 to   0.80  first pass   0.76  found 0.952  lowest list 0.810
+lists:16000:300:3             0.87 ms  passes   0.85 to   1.03  first pass   0.91  found 0.971  lowest list 0.885
+lists:32000:1000:3            1.24 ms  passes   1.22 to   1.42  first pass   1.26  found 0.985  lowest list 0.925
+lists:64000:300:3             1.37 ms  passes   1.33 to   1.57  first pass   1.37  found 0.992  lowest list 0.955
+lists:64000:1000:3            1.58 ms  passes   1.55 to   1.77  first pass   1.69  found 0.993  lowest list 0.960
+lists:128000:4000:3           2.58 ms  passes   2.50 to   2.90  first pass   2.90  found 0.997  lowest list 0.985
+lists:256000:8000:3           4.06 ms  passes   3.85 to   4.43  first pass   4.43  found 0.999  lowest list 0.995
+qdrant:16:x2                  2.13 ms  passes   2.03 to   2.36  first pass   2.16  found 0.779  lowest list 0.385
+qdrant:32:x2                  2.35 ms  passes   2.19 to   2.56  first pass   2.40  found 0.823  lowest list 0.440
+qdrant:64:x2                  3.17 ms  passes   2.90 to   3.49  first pass   3.08  found 0.881  lowest list 0.535
+qdrant:128:x2                 4.30 ms  passes   3.88 to   5.04  first pass   3.88  found 0.919  lowest list 0.665
+qdrant:256:x2                 6.90 ms  passes   6.25 to   7.74  first pass   6.25  found 0.953  lowest list 0.755
+qdrant:512:x2                11.10 ms  passes   9.51 to  12.66  first pass  11.74  found 0.973  lowest list 0.840
+qdrant:1024:x2               19.02 ms  passes  16.49 to  21.41  first pass  18.51  found 0.984  lowest list 0.910
+qdrant:2048:x2               32.82 ms  passes  28.74 to  37.70  first pass  33.64  found 0.990  lowest list 0.930

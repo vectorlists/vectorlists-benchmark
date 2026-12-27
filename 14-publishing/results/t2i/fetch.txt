@@ -1,0 +1,3 @@
+https://storage.yandexcloud.net/yandex-research/ann-datasets/T2I/base.1M.fbin  800000008 bytes  SHA-256 1f9b360fee38e1f602a81e5bd5252bf368473f234d2088cd63e34dcf59de73b3
+https://storage.yandexcloud.net/yandex-research/ann-datasets/T2I/query.public.100K.fbin  80000008 bytes  SHA-256 4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784
+t2i rows (1000000, 200) questions (10000, 200) ip

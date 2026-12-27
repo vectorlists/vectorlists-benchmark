@@ -1,0 +1,4 @@
+reviews, rerank 50, 411 questions
+  same ten rows in the same order: 408 of 411
+  candidates shared: 0.9957 on average, all shared on 0.793 of the questions
+  average time: prototype 8.95 ms, new extension 10.73 ms (median 2.26 and 3.11)

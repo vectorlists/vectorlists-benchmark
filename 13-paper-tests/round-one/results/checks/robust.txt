@@ -1,0 +1,31 @@
+without the clause for level times (plain means only):
+  bits and graph             out: runs, runs and graph, runs with plain codes
+  cellmap                    goes on
+  code 12 in its own table   out: cellmap, parent runs
+  code 12 in the id          out: cellmap
+  code 12 in the list        out: cellmap
+  code 24 in the list        out: runs, runs with plain codes
+  code 32 in the list        out: runs, runs with plain codes
+  guard                      out: cellmap, code 12 in the id, code 12 in the list, code 24 in the list, code 32 in the list, parent runs and graph, runs, runs with plain 
+  kit                        out: runs, runs and graph, runs with plain codes
+  parent runs                goes on
+  parent runs and graph      out: runs, runs with plain codes
+  runs                       goes on
+  runs and graph             goes on
+  runs with plain codes      goes on
+  shift                      out: cellmap, code 12 in the id, code 12 in the list, code 24 in the list, code 32 in the list, parent runs, runs, runs with plain codes
+  switch                     out: cellmap, code 24 in the list, code 32 in the list, parent runs, runs, runs with plain codes, stock
+  vector                     out: runs
+
+on the 12 arXiv filters the filter-in-vector design can answer, mean ms at 0.95 on average | on every filter
+  vector                     3.0 |   7.7
+  runs and graph             2.9 |   2.9
+  runs                       2.4 |   2.7
+  runs with plain codes      3.4 |   5.0
+  parent runs                3.7 |   3.7
+  cellmap                    6.9 |   7.8
+  stock                     49.9 |  51.9
+
+second final pass against the first, ratio of mean times
+  reviews: median 0.94, from 0.77 to 1.25; farthest: shift 0.77, guard 0.97 1.25, default 0.84, runs with plain codes 0.84 0.91 | questions with different answers: 0.0
+  arxiv: median 0.99, from 0.87 to 1.56; farthest: guard 1.15 1.56, switch 1.23 1.31, runs with plain codes 0.87 0.87, stock 0.96 0.89 | questions with different answers: 0.0

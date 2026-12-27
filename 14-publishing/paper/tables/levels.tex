@@ -1,0 +1,14 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\caption{arXiv and the reviews: Qdrant's time divided by ours where both find 0.95, 0.99 and 0.995 of the right answers. The lowest value over all builds of Qdrant's data. \emph{Lowest group}: the worst range of list sizes, for inside or outside questions. ``$>$'': only packed lists got there. ``Lost'': only Qdrant did.}\label{tab:levels}
+\begin{tabular}{lrrrrr}\toprule
+ & \multicolumn{2}{c}{all questions} & \multicolumn{3}{c}{lowest group}\\
+ & 0.95 & 0.99 & 0.95 & 0.99 & 0.995\\\midrule
+\multicolumn{6}{l}{\emph{arXiv}}\\
+10 answers & 2.2 & 6.4 & 1.61 & 1.72 & 2.01\\
+100 answers & 2.3 & $>$ & 1.73 & 2.07 & 1.99\\
+after changes & 2.0 & 6.4 & 1.53 & 1.62 & 1.76\\
+\addlinespace \multicolumn{6}{l}{\emph{Reviews}}\\
+10 answers & 2.1 & 4.5 & 1.14 & 1.22 & 1.03\\
+100 answers & 2.6 & 3.8 & 2.05 & 1.93 & lost\\
+after changes & 2.4 & 4.6 & 1.37 & 1.55 & 1.32\\
+\bottomrule\end{tabular}\end{table}

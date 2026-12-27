@@ -1,0 +1,19 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\caption{Ten designs inside PostgreSQL, on the development lists: mean time at the fastest setting that finds 0.95 of the exact ten on average, and added storage. ``Missed'': no setting tried reached it. $^*$On arXiv only 12 of the 29 lists.}\label{tab:designs}
+\begin{tabular}{lrrrr}\toprule
+ & \multicolumn{2}{c}{Reviews} & \multicolumn{2}{c}{arXiv}\\
+ & ms & MB & ms & MB\\\midrule
+Stock pgvector, tuned & 23.7 & 2,922 & 40.4 & 1,952\\
+O1 stock with a safety switch & 122.7 & 2,922 & 147.1 & 1,952\\
+O2 plain SQL, sorted by cluster & 21.6 & 4,334 & 9.7 & 2,851\\
+O3 cell index & 32.7 & 179 & 7.8 & 72\\
+O4 filter in the vector$^*$ & missed & 4,972 & 3.0 & 2,117\\
+O5 packed runs per list & 11.0 & 523 & 5.7 & 301\\
+O6 packed runs, graph for long lists & 4.5 & 3,445 & 3.8 & 2,252\\
+O7 shifted question & missed & 2,948 & 37.1 & 1,960\\
+O8a 12-byte code, own table & missed & 515 & 74.5 & 88\\
+O8b 12-byte code in the list & missed & 437 & 10.8 & 273\\
+O8c 12-byte code in the id & missed & 437 & 10.2 & 165\\
+O9 1-bit code in the list, graph & 12.8 & 4,244 & 10.1 & 2,640\\
+O10 packed runs per parent & 36.3 & 186 & 21.8 & 63\\
+\bottomrule\end{tabular}\end{table}

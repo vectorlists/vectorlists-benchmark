@@ -1,0 +1,4 @@
+level 12: squared error left on the sample 0.357  79s
+level 24: squared error left on the sample 0.316  156s
+level 32: squared error left on the sample 0.280  188s
+encoded 1496493 rows, squared error left 0.307  1451s

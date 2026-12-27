@@ -1,0 +1,4 @@
+     3 s  Postgres: 44938 changes, 0.016 ms each
+    22 s  Qdrant: 44123 rows changed, 0.357 ms each
+     4 s  Postgres: 44938 changes, 0.079 ms each
+    21 s  Qdrant: 44123 rows changed, 0.317 ms each

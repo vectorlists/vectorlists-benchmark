@@ -1,0 +1,106 @@
+== opensearch arxiv 18:27
+    31 s  all rows in
+   305 s  merged and indexed, segments [('1000000', '3gb')]
+   306 s  warm, graph in memory, KB: 1648689
+   306 s  copied: 29 of 29 lists hold exactly the allowed rows 
+   307 s  joined: 29 of 29 lists hold exactly the allowed rows 
+   307 s  sent: 29 of 29 lists hold exactly the allowed rows 
+    10 s  copied (256, 160000, 0) 9.8 ms, processor 10.5 ms, short 0
+    19 s  copied (1024, 330000, 0) 14.7 ms, processor 15.3 ms, short 0
+    22 s  copied (64, -1, 0) 4.8 ms, processor 5.2 ms, short 0
+    25 s  copied (256, -1, 0) 5.3 ms, processor 5.7 ms, short 0
+    29 s  copied (256, 40000, 0) 5.6 ms, processor 6.1 ms, short 0
+    33 s  copied (64, 80000, 0) 6.3 ms, processor 6.3 ms, short 0
+    37 s  copied (128, 80000, 1) 6.2 ms, processor 6.9 ms, short 0
+    45 s  copied (512, 330000, 0) 13.7 ms, processor 14.3 ms, short 0
+    48 s  copied (128, 40000, 0) 5.3 ms, processor 5.6 ms, short 0
+    52 s  copied (512, 80000, 0) 6.5 ms, processor 6.4 ms, short 0
+    57 s  copied (1024, -1, 0) 7.3 ms, processor 6.8 ms, short 0
+    60 s  copied (128, 80000, 0) 5.9 ms, processor 5.5 ms, short 0
+    73 s  joined (512, 330000, 0) 13.0 ms, processor 13.6 ms, short 0
+    77 s  joined (512, 80000, 0) 6.2 ms, processor 5.7 ms, short 0
+    82 s  joined (256, 160000, 0) 7.9 ms, processor 8.5 ms, short 0
+    86 s  joined (128, 80000, 0) 6.1 ms, processor 5.8 ms, short 0
+    89 s  joined (256, 40000, 0) 5.5 ms, processor 4.8 ms, short 0
+    93 s  joined (64, 80000, 0) 5.8 ms, processor 5.3 ms, short 0
+    96 s  joined (128, 40000, 0) 4.8 ms, processor 4.3 ms, short 0
+   101 s  joined (1024, -1, 0) 7.0 ms, processor 7.0 ms, short 0
+   103 s  joined (256, -1, 0) 4.0 ms, processor 4.1 ms, short 0
+   116 s  joined (128, 80000, 1) 19.9 ms, processor 20.0 ms, short 0
+   118 s  joined (64, -1, 0) 3.8 ms, processor 3.5 ms, short 0
+   126 s  joined (1024, 330000, 0) 13.0 ms, processor 12.9 ms, short 0
+   144 s  sent (128, 80000, 1) 22.1 ms, processor 21.0 ms, short 0
+   148 s  sent (256, -1, 0) 6.4 ms, processor 4.4 ms, short 0
+   158 s  sent (512, 330000, 0) 15.1 ms, processor 12.8 ms, short 0
+   162 s  sent (128, 80000, 0) 7.4 ms, processor 5.3 ms, short 0
+   169 s  sent (256, 160000, 0) 10.1 ms, processor 8.4 ms, short 0
+3118 MB on disk at the end
+== opensearch reviews 18:35
+    82 s  all rows in
+   799 s  merged and indexed, segments [('1496493', '8.8gb')]
+   803 s  warm, graph in memory, KB: 4712011
+   803 s  copied: 23 of 23 lists hold exactly the allowed rows 
+   803 s  joined: 23 of 23 lists hold exactly the allowed rows 
+   804 s  sent: 23 of 23 lists hold exactly the allowed rows 
+    10 s  copied (512, 80000, 0) 10.7 ms, processor 11.8 ms, short 0
+    14 s  copied (64, 80000, 0) 8.6 ms, processor 9.3 ms, short 0
+    21 s  copied (256, 160000, 0) 13.7 ms, processor 14.9 ms, short 0
+    26 s  copied (1024, -1, 0) 10.8 ms, processor 11.8 ms, short 0
+    28 s  copied (128, 40000, 0) 5.3 ms, processor 5.4 ms, short 0
+    36 s  copied (512, 330000, 0) 17.8 ms, processor 18.3 ms, short 0
+    40 s  copied (128, 80000, 1) 7.5 ms, processor 8.4 ms, short 0
+    42 s  copied (64, -1, 0) 4.7 ms, processor 4.6 ms, short 0
+    45 s  copied (256, 40000, 0) 5.4 ms, processor 5.1 ms, short 0
+    48 s  copied (128, 80000, 0) 7.6 ms, processor 7.3 ms, short 0
+    50 s  copied (256, -1, 0) 5.4 ms, processor 5.4 ms, short 0
+    59 s  copied (1024, 330000, 0) 18.0 ms, processor 19.0 ms, short 0
+    62 s  joined (256, -1, 0) 3.8 ms, processor 4.7 ms, short 0
+    64 s  joined (256, 40000, 0) 4.1 ms, processor 3.8 ms, short 0
+    69 s  joined (256, 160000, 0) 11.9 ms, processor 11.5 ms, short 0
+    73 s  joined (1024, -1, 0) 8.4 ms, processor 8.5 ms, short 0
+    76 s  joined (64, 80000, 0) 5.9 ms, processor 5.6 ms, short 0
+    80 s  joined (128, 80000, 1) 9.5 ms, processor 10.0 ms, short 0
+    83 s  joined (128, 80000, 0) 5.9 ms, processor 5.5 ms, short 0
+    86 s  joined (512, 80000, 0) 7.2 ms, processor 7.2 ms, short 0
+    88 s  joined (128, 40000, 0) 3.4 ms, processor 4.1 ms, short 0
+    95 s  joined (1024, 330000, 0) 16.3 ms, processor 15.7 ms, short 0
+    96 s  joined (64, -1, 0) 3.0 ms, processor 2.9 ms, short 0
+   103 s  joined (512, 330000, 0) 15.7 ms, processor 15.4 ms, short 0
+   107 s  sent (128, 80000, 0) 6.0 ms, processor 5.2 ms, short 0
+   112 s  sent (128, 80000, 1) 9.6 ms, processor 9.2 ms, short 0
+   117 s  sent (256, 160000, 0) 11.3 ms, processor 10.6 ms, short 0
+   124 s  sent (512, 330000, 0) 16.3 ms, processor 15.5 ms, short 0
+   126 s  sent (256, -1, 0) 3.6 ms, processor 3.4 ms, short 0
+9031 MB on disk at the end
+finished
+== qdrant arxiv 18:51
+   367 s  indexed 1000000 in 4 segments
+   367 s  copied: 29 of 29 lists hold exactly the allowed rows 
+   379 s  sent: 29 of 29 lists hold exactly the allowed rows 
+     5 s  copied (512, 0) 6.1 ms, processor 9.4 ms, short 0
+    17 s  copied (128, 1) 20.3 ms, processor 26.5 ms, short 0
+    19 s  copied (64, 0) 2.0 ms, processor 2.8 ms, short 0
+    20 s  copied (32, 0) 1.8 ms, processor 2.2 ms, short 0
+    22 s  copied (256, 0) 4.1 ms, processor 6.1 ms, short 0
+    24 s  copied (128, 0) 2.6 ms, processor 3.8 ms, short 0
+    32 s  copied (64, 1) 13.1 ms, processor 17.1 ms, short 0
+   257 s  sent (64, 0) 346.0 ms, processor 139.4 ms, short 0
+   463 s  sent (256, 0) 341.9 ms, processor 140.2 ms, short 0
+1987 MB on disk at the end
+== qdrant reviews 19:05
+   688 s  indexed 1496493 in 5 segments
+   688 s  copied: 23 of 23 lists hold exactly the allowed rows 
+   689 s  sent: 23 of 23 lists hold exactly the allowed rows 
+    16 s  copied (128, 1) 32.7 ms, processor 93.1 ms, short 0
+    19 s  copied (512, 0) 8.1 ms, processor 20.6 ms, short 0
+    21 s  copied (256, 0) 5.0 ms, processor 11.5 ms, short 0
+    30 s  copied (64, 1) 18.8 ms, processor 51.9 ms, short 0
+    31 s  copied (32, 0) 2.2 ms, processor 3.3 ms, short 0
+    32 s  copied (64, 0) 2.8 ms, processor 5.1 ms, short 0
+    34 s  copied (128, 0) 3.7 ms, processor 7.6 ms, short 0
+    43 s  sent (64, 0) 10.7 ms, processor 17.6 ms, short 0
+    49 s  sent (256, 0) 13.7 ms, processor 26.4 ms, short 0
+    55 s  sent (128, 0) 13.7 ms, processor 24.9 ms, short 0
+    63 s  sent (512, 0) 18.9 ms, processor 40.5 ms, short 0
+5211 MB on disk at the end
+finished

@@ -1,0 +1,30 @@
+reviews: 1630 of 2000 questions never used before
+27 lists, 6480952 memberships; 6 s
+5000  genre Comedy                                           337810 rows  22.573%  inside 10 outside 10
+5001  genre Action                                           323854 rows  21.641%  inside 10 outside 10
+5002  genre Documentary                                       41749 rows   2.790%  inside 10 outside 10
+5003  genre Romance                                            5082 rows   0.340%  inside  2 outside 18
+5004  genre Thriller                                           7048 rows   0.471%  inside  2 outside 18
+5005  genre Sci-Fi                                             3572 rows   0.239%  inside  1 outside 19
+5006  genre Fantasy                                            8270 rows   0.553%  inside  4 outside 16
+5007  genre Animation                                         40529 rows   2.708%  inside 10 outside 10
+5008  years 1950 to 1964                                      66601 rows   4.450%  inside 10 outside 10
+5009  years 1970 to 1979                                      63208 rows   4.224%  inside 10 outside 10
+5010  years 1985 to 1994                                     108557 rows   7.254%  inside 10 outside 10
+5011  years 1998 to 2016                                     595992 rows  39.826%  inside 10 outside 10
+5012  rating below 4                                          66514 rows   4.445%  inside 10 outside 10
+5013  rating 6 to 8                                          869975 rows  58.134%  inside 10 outside 10
+5014  between 20,000 and 100,000 votes                       169528 rows  11.328%  inside 10 outside 10
+5015  access: scattered 0.2%                                   3091 rows   0.207%  inside  1 outside 19
+5016  access: scattered 2%                                    28957 rows   1.935%  inside 10 outside 10
+5017  access: scattered 20%                                  302512 rows  20.215%  inside 10 outside 10
+5018  access: scattered 60%                                  899672 rows  60.119%  inside 10 outside 10
+5019  access: one folder 0.4%                                  6806 rows   0.455%  inside  3 outside 17
+5020  access: one folder 3%                                   50456 rows   3.372%  inside 10 outside 10
+5021  access: one folder 15%                                 144955 rows   9.686%  inside 10 outside 10
+5022  access: eight folders of 0.5%                           71897 rows   4.804%  inside 10 outside 10
+5023  access: fifteen folders of 2%                          402271 rows  26.881%  inside 10 outside 10
+5024  access: twelve folders of 5%                           641979 rows  42.899%  inside 10 outside 10
+5025  access: three folders of 1% and 1% scattered            64811 rows   4.331%  inside 10 outside 10
+5026  access: all but two folders of 10%                    1155256 rows  77.198%  inside 10 outside 10
+lists per band (0-1, 1-10, 10-30, 30-100%): [ 6 11  5  5]; 540 questions, 455 different; 100 s

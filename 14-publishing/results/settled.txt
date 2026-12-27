@@ -1,0 +1,13 @@
+results/t2i/deeper/test-1                    all at 0.95, at 0.99, lowest group:  every pass  2.18    nan   1.29   last three  2.08    nan   1.25
+results/t2i/deeper/test-2                    all at 0.95, at 0.99, lowest group:  every pass  1.71   8.13   1.17   last three  1.62   8.51   1.15
+results/t2i/deeper/test-3                    all at 0.95, at 0.99, lowest group:  every pass  2.06   4.23   1.56   last three  2.21   4.21   1.58
+results/t2i/test/test-1                      all at 0.95, at 0.99, lowest group:  every pass  2.19    nan   1.30   last three  2.18    nan   1.28
+results/t2i/test/test-2                      all at 0.95, at 0.99, lowest group:  every pass  1.81    nan   1.06   last three  1.81    nan   1.07
+results/t2i/test/test-3                      all at 0.95, at 0.99, lowest group:  every pass  1.78   3.08   1.20   last three  1.85   3.13   1.29
+results/glove/second/test-1                  all at 0.95, at 0.99, lowest group:  every pass  5.46    nan   2.97   last three  5.51    nan   2.86
+results/glove/second/test-2                  all at 0.95, at 0.99, lowest group:  every pass  6.55    nan   3.42   last three  6.74    nan   3.40
+results/hnm/test/test-1                      all at 0.95, at 0.99, lowest group:  every pass  2.80   2.80   2.36   last three  2.64   2.64   2.24
+results/hnm/test/test-2                      all at 0.95, at 0.99, lowest group:  every pass  4.03   4.03   3.19   last three  3.59   3.59   2.76
+results/hnm/test/test-3                      all at 0.95, at 0.99, lowest group:  every pass  3.03   3.03   2.42   last three  2.72   2.72   1.92
+results/glove/deeper/test-1                  all at 0.95, at 0.99, lowest group:  every pass  8.21    nan   3.26   last three  8.08    nan   3.19
+results/glove/deeper/test-2                  all at 0.95, at 0.99, lowest group:  every pass  9.49    nan   3.37   last three  9.05    nan   3.34

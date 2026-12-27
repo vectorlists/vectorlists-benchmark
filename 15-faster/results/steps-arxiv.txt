@@ -1,0 +1,17 @@
+$WORK/venv_more/lib/python3.13/site-packages/qdrant_client/qdrant_remote.py:322: UserWarning: Failed to obtain server version. Unable to check client-server compatibility. Set check_compatibility=False to skip version check.
+  show_warning(
+arxiv, 10 answers: 574 questions, 7 passes per system; probe 29.2 ms (lowest 24.9, highest 40.9); answers that changed between passes: 0
+flat:100                                     5.03 ms  passes  4.71- 5.59  found 0.989
+flat:300                                     6.45 ms  passes  6.28- 6.97  found 0.998
+ours:3000000:100:112:f:c:arxiv16k            3.61 ms  passes  3.28- 3.99  found 0.989
+ours:3000000:300:112:f:c:arxiv16k            3.92 ms  passes  3.70- 4.39  found 0.998
+ours:16000:300:112:f:c:arxiv16k              1.61 ms  passes  1.54- 1.99  found 0.989
+ours:48000:300:112:f:c:arxiv16k              2.10 ms  passes  2.02- 2.46  found 0.996
+ours:12000:200:112:f:c:arxiv16ks             1.50 ms  passes  1.43- 1.65  found 0.990
+ours:16000:300:112:f:c:arxiv16ks             1.81 ms  passes  1.72- 2.02  found 0.995
+ours:12000:200:112:fA:c:arxiv16ks            0.74 ms  passes  0.72- 0.81  found 0.990
+ours:16000:300:112:fA:c:arxiv16ks            0.85 ms  passes  0.82- 0.92  found 0.995
+ours:12000:200:112:fAE2:c:arxiv16ks          0.68 ms  passes  0.67- 0.73  found 0.988
+ours:16000:300:112:fAE3:c:arxiv16ks          0.81 ms  passes  0.79- 0.88  found 0.995
+ours:12000:200:112:fAE2V:c:arxiv16ks         0.71 ms  passes  0.67- 0.79  found 0.989
+ours:16000:300:112:fAE3V:c:arxiv16ks         0.81 ms  passes  0.82- 0.86  found 0.995

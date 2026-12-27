@@ -1,0 +1,21 @@
+t2i, 10 answers: 520 questions, 7 passes per system; fixed work 31.9 ms (26.2 to 47.4); answers that changed between passes: 0
+lists:8000:300:2              0.86 ms  passes   0.81 to   1.18  first pass   1.18  found 0.935  lowest list 0.790
+lists:8000:1000:3             1.07 ms  passes   1.06 to   1.22  first pass   1.13  found 0.976  lowest list 0.900
+lists:16000:2000:3            1.40 ms  passes   1.37 to   1.54  first pass   1.43  found 0.991  lowest list 0.950
+lists:32000:4000:3            1.93 ms  passes   1.92 to   2.30  first pass   2.06  found 0.997  lowest list 0.965
+lists:64000:4000:3            2.34 ms  passes   2.32 to   2.68  first pass   2.68  found 0.998  lowest list 0.980
+lists:128000:8000:3           3.38 ms  passes   3.31 to   4.20  first pass   4.20  found 0.999  lowest list 0.990
+qdrant:16:x2                  1.86 ms  passes   1.73 to   2.11  first pass   1.77  found 0.890  lowest list 0.675
+qdrant:32:x2                  1.99 ms  passes   1.75 to   2.35  first pass   2.25  found 0.924  lowest list 0.760
+qdrant:64:x2                  2.51 ms  passes   2.28 to   2.98  first pass   2.75  found 0.956  lowest list 0.820
+qdrant:128:x2                 3.45 ms  passes   3.11 to   3.86  first pass   3.86  found 0.982  lowest list 0.915
+qdrant:256:x2                 5.35 ms  passes   5.06 to   6.35  first pass   6.35  found 0.992  lowest list 0.940
+qdrant:512:x2                 8.58 ms  passes   8.04 to  10.15  first pass  10.15  found 0.995  lowest list 0.950
+qdrant:1024:x2               13.50 ms  passes  12.45 to  14.47  first pass  14.33  found 0.997  lowest list 0.965
+qdrant:2048:x2               23.93 ms  passes  21.48 to  26.19  first pass  26.19  found 0.998  lowest list 0.965
+qdrant:16:x2:acorn           12.28 ms  passes  11.06 to  14.90  first pass  13.07  found 0.935  lowest list 0.675
+qdrant:32:x2:acorn           16.31 ms  passes  15.51 to  17.50  first pass  17.50  found 0.955  lowest list 0.760
+qdrant:64:x2:acorn           23.24 ms  passes  21.47 to  24.51  first pass  24.02  found 0.975  lowest list 0.865
+qdrant:128:x2:acorn          33.02 ms  passes  31.68 to  36.42  first pass  36.42  found 0.990  lowest list 0.945
+qdrant:256:x2:acorn          50.48 ms  passes  46.73 to  56.57  first pass  56.57  found 0.996  lowest list 0.975
+qdrant:512:x2:acorn          69.31 ms  passes  67.00 to  75.75  first pass  71.48  found 0.997  lowest list 0.980

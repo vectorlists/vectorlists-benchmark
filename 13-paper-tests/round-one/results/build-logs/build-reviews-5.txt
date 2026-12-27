@@ -1,0 +1,10 @@
+    0.0 s  SET maintenance_work_mem = '1GB'; SET work_mem = '1GB'; SET max_parallel_workers_per_gather = 0
+    0.0 s  CREATE EXTENSION IF NOT EXISTS longcode
+    0.0 s  CREATE UNLOGGED TABLE longcodes (id int, code bytea)
+    0.1 s  ANALYZE longcodes
+    6.8 s  CREATE TABLE acl_code24 AS SELECT x.principal, x.doc_id, substring(l.code FROM 1 FOR 24) AS code FROM acl_int x JOIN lon
+    3.1 s  CREATE INDEX acl_code24_key ON acl_code24 (principal, code) INCLUDE (doc_id)
+    6.6 s  CREATE TABLE acl_code32 AS SELECT x.principal, x.doc_id, substring(l.code FROM 1 FOR 32) AS code FROM acl_int x JOIN lon
+    3.4 s  CREATE INDEX acl_code32_key ON acl_code32 (principal, code) INCLUDE (doc_id)
+    0.1 s  DROP TABLE longcodes
+built reviews codes

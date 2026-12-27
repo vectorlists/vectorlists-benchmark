@@ -1,0 +1,7 @@
+      2 s  sent 0
+      9 s  sent 200000
+     16 s  sent 400000
+     24 s  sent 600000
+     31 s  sent 800000
+    354 s  indexed 1000000 in 2 segments
+    355 s  lists with a wrong size: 0 []

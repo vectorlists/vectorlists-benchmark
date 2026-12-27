@@ -1,0 +1,28 @@
+26 lists, 2461019 memberships; 200 s
+1001  random 0.1%                     480 rows   0.10%  inside  0 other 20
+1002  random 0.1%                     483 rows   0.10%  inside  0 other 20
+1003  random 1.0%                    5035 rows   1.01%  inside  0 other 20
+1004  random 1.0%                    5000 rows   1.00%  inside  0 other 20
+1005  random 10.0%                  49893 rows   9.98%  inside  3 other 17
+1006  random 10.0%                  49838 rows   9.97%  inside  0 other 20
+1007  random 50.0%                 249799 rows  49.96%  inside 13 other  7
+1008  random 50.0%                 249980 rows  50.00%  inside 10 other 10
+1009  one folder 0.1%                 500 rows   0.10%  inside  3 other 17
+1010  one folder 0.1%                 500 rows   0.10%  inside  3 other 17
+1011  one folder 1.0%                5000 rows   1.00%  inside 10 other 10
+1012  one folder 1.0%                5000 rows   1.00%  inside 10 other 10
+1013  one folder 5.0%               25000 rows   5.00%  inside 10 other 10
+1014  one folder 5.0%               25000 rows   5.00%  inside 10 other 10
+1015  one folder 20.0%             100000 rows  20.00%  inside 10 other 10
+1016  one folder 20.0%             100000 rows  20.00%  inside 10 other 10
+1017  ten folders 1.0%               4960 rows   0.99%  inside 10 other 10
+1018  ten folders 1.0%               4981 rows   1.00%  inside 10 other 10
+1019  ten folders 10.0%             46458 rows   9.29%  inside 10 other 10
+1020  ten folders 10.0%             47489 rows   9.50%  inside 10 other 10
+1021  ten folders 30.0%            118127 rows  23.63%  inside 10 other 10
+1022  ten folders 30.0%            128148 rows  25.63%  inside 10 other 10
+1023  ten folders 60.0%            228473 rows  45.69%  inside 10 other 10
+1024  ten folders 60.0%            210875 rows  42.18%  inside 10 other 10
+1025  all but one folder 20.0%     400000 rows  80.00%  inside 10 other 10
+1026  all but one folder 20.0%     400000 rows  80.00%  inside 10 other 10
+520 questions; 350 s

@@ -1,0 +1,11 @@
+grid-reviews       20 designs, questions [411], not there: []
+final-reviews-1    20 designs, questions [411], not there: []
+final-reviews-2    20 designs, questions [411], not there: []
+finer-reviews       1 designs, questions [411], not there: (extra depths of one design)
+  look at grid-arxiv default questions timed per setting [574] answers with no row 4
+grid-arxiv         20 designs, questions [574], not there: []
+  look at final-arxiv-1 default questions timed per setting [1415] answers with no row 10
+final-arxiv-1      20 designs, questions [1415], not there: []
+  look at final-arxiv-2 default questions timed per setting [1415] answers with no row 10
+final-arxiv-2      20 designs, questions [1415], not there: []
+121 files, 258248 timed answers; 3 to look at

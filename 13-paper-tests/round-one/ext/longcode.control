@@ -1,0 +1,4 @@
+comment = 'similarity of a question and a residual code of any length'
+default_version = '0.1'
+module_pathname = '$libdir/longcode'
+relocatable = true

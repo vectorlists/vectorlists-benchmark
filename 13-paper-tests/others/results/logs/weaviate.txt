@@ -1,0 +1,39 @@
+== weaviate arxiv 20:04
+   471 s  all in and indexed 1000000
+   475 s  copied: 29 of 29 lists hold exactly the allowed rows 
+   503 s  sent: 29 of 29 lists hold exactly the allowed rows 
+    12 s  copied (64, 'pathseer', 40000) 7.3 ms, processor 7.1 ms, short 0
+    19 s  copied (256, 'pathseer', 40000) 10.1 ms, processor 10.4 ms, short 0
+    24 s  copied (64, 'acorn', 40000) 7.4 ms, processor 6.8 ms, short 0
+    30 s  copied (128, 'acorn', 40000) 7.8 ms, processor 7.3 ms, short 0
+    41 s  copied (128, 'sweeping', 40000) 17.4 ms, processor 16.6 ms, short 0
+    49 s  copied (512, 'acorn', 40000) 11.0 ms, processor 10.3 ms, short 0
+    58 s  copied (512, 'pathseer', 40000) 13.3 ms, processor 12.5 ms, short 0
+    64 s  copied (128, 'pathseer', 40000) 8.7 ms, processor 8.0 ms, short 0
+    75 s  copied (128, 'acorn', 100000) 15.4 ms, processor 13.9 ms, short 0
+    89 s  copied (256, 'sweeping', 40000) 21.6 ms, processor 20.7 ms, short 0
+    95 s  copied (256, 'acorn', 40000) 9.2 ms, processor 8.4 ms, short 0
+   105 s  copied (64, 'sweeping', 40000) 14.0 ms, processor 13.1 ms, short 0
+    99 s  sent (128, 'acorn', 40000) 814.6 ms, processor 2357.1 ms, short 0
+2347 MB on disk at the end
+== weaviate reviews 20:16
+  1011 s  all in and indexed 1496493
+  1038 s  copied: 23 of 23 lists hold exactly the allowed rows 
+  1062 s  sent: 23 of 23 lists hold exactly the allowed rows 
+    18 s  copied (256, 'sweeping', 40000) 27.4 ms, processor 26.9 ms, short 0
+    24 s  copied (512, 'acorn', 40000) 11.4 ms, processor 11.0 ms, short 0
+    27 s  copied (64, 'pathseer', 40000) 4.5 ms, processor 4.2 ms, short 0
+    31 s  copied (256, 'acorn', 40000) 7.7 ms, processor 7.3 ms, short 0
+    36 s  copied (128, 'acorn', 100000) 9.9 ms, processor 9.4 ms, short 0
+    40 s  copied (128, 'pathseer', 40000) 6.0 ms, processor 5.7 ms, short 0
+    48 s  copied (512, 'pathseer', 40000) 14.3 ms, processor 13.8 ms, short 0
+    51 s  copied (64, 'acorn', 40000) 4.3 ms, processor 4.1 ms, short 0
+    60 s  copied (128, 'sweeping', 40000) 18.1 ms, processor 17.7 ms, short 0
+    66 s  copied (64, 'sweeping', 40000) 12.5 ms, processor 12.1 ms, short 0
+    70 s  copied (128, 'acorn', 40000) 5.5 ms, processor 5.2 ms, short 0
+    75 s  copied (256, 'pathseer', 40000) 8.8 ms, processor 9.5 ms, short 0
+   130 s  sent (256, 'acorn', 40000) 75.3 ms, processor 202.0 ms, short 0
+   164 s  sent (64, 'acorn', 40000) 73.9 ms, processor 203.7 ms, short 0
+   199 s  sent (128, 'acorn', 40000) 78.5 ms, processor 217.2 ms, short 0
+5184 MB on disk at the end
+finished

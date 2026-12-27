@@ -1,0 +1,35 @@
+
+test-1, ten: 520 questions, lists 26
+  lists:8000:300:2       found 0.935  0.51 ms | in  2.87  1.73  1.61  1.62  1.75 | out <2.66  2.32  5.03  3.40  3.10 | both <2.71  2.15  2.88  2.17  2.34  [2.06 to 2.78]
+  lists:8000:1000:3      found 0.976  0.71 ms | in  2.31  1.73  1.58  1.50  1.63 | out <2.07  2.10 >12.89  4.27  4.55 | both <2.13  2.06  6.81  2.41  2.95  [2.29 to 4.09]
+  lists:16000:2000:3     found 0.991  0.96 ms | in  2.46  1.78  1.73  1.41  1.57 | out <2.15  2.27 >8.76 >7.98 >6.85 | both <2.22  2.24 >8.35  3.20  4.04  [2.61 to 7.36]
+  lists:32000:4000:3     found 0.997  1.39 ms | in  2.17  1.26  2.45  1.13  1.56 | out <2.00  2.83 >5.77 >5.15 >4.88 | both <2.04  2.87 >5.43 >4.85 >4.81  [2.82 to 5.23]
+  qdrant:16:x2           found 0.802  0.82 ms
+  qdrant:32:x2           found 0.843  0.88 ms
+  qdrant:64:x2           found 0.910  1.02 ms
+  qdrant:128:x2          found 0.947  1.28 ms
+  qdrant:256:x2          found 0.971  1.77 ms
+  qdrant:512:x2          found 0.984  2.57 ms
+  qdrant:1024:x2         found 0.992  3.97 ms
+  qdrant:2048:x2         found 0.994  6.69 ms
+
+test-1, hundred: 520 questions, lists 26
+  lists:16000:1000:2     found 0.932  0.88 ms | in <3.00 <1.94 <1.93 <1.90 <1.98 | out <2.42 <2.21  3.07  2.51  2.37 | both <2.53 <2.12  2.19 <1.92 <2.06  [2.00 to 2.25]
+  lists:16000:3000:2     found 0.975  1.22 ms | in <2.60  1.67  1.70  1.67  1.76 | out <2.26  1.77  5.29  2.97  2.79 | both <2.33  1.74  3.30  2.28  2.41  [1.97 to 2.87]
+  lists:64000:6000:3     found 0.995  2.37 ms | in  2.21  1.71  1.23  1.25  1.37 | out <1.75  2.33 >4.95  4.19 >4.19 | both <1.83  2.43 >4.68  2.20  3.07  [2.10 to 4.41]
+  qdrant:100:x2          found 0.939  1.82 ms
+  qdrant:200:x2          found 0.939  1.82 ms
+  qdrant:400:x2          found 0.969  2.53 ms
+  qdrant:800:x2          found 0.987  3.70 ms
+  qdrant:1600:x2         found 0.994  5.87 ms
+  qdrant:3200:x2         found 0.996  9.97 ms
+
+test-1, changed: 520 questions, lists 26
+  lists:8000:1000:3      found 0.979  0.76 ms | in  2.31  1.75  1.74  1.68  1.76 | out  2.24  2.40 >12.49 >11.64 >8.90 | both  2.25  2.35  11.37  3.23  4.20  [2.91 to 6.90]
+  lists:32000:4000:3     found 0.997  1.44 ms | in  2.14  1.25  2.68  1.52  1.73 | out  2.16 >4.74 >5.79 >5.28 >5.07 | both  2.16 >4.84 >5.46 >4.94 >4.94  [4.36 to 5.29]
+  qdrant:64:x2           found 0.893  1.13 ms
+  qdrant:128:x2          found 0.936  1.42 ms
+  qdrant:256:x2          found 0.964  1.90 ms
+  qdrant:512:x2          found 0.977  2.73 ms
+  qdrant:1024:x2         found 0.985  4.38 ms
+  qdrant:2048:x2         found 0.989  7.10 ms

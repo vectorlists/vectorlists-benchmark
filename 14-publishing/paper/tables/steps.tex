@@ -1,0 +1,20 @@
+\begin{table*}[t]\centering\small\setlength{\tabcolsep}{3.5pt}
+\caption{What each step of the layout buys: development lists of arXiv, ten answers. Each step keeps the ones before it.}\label{tab:steps}
+\begin{tabular}{llrrrrrr}\toprule
+Step & budget / pool & Found & \multicolumn{5}{c}{ms by share of rows on the list}\\
+ & & & up to 1\% & 1--10\% & 10--30\% & over 30\% & all\\\midrule
+packed runs (O5), read whole & 100 & 0.989 & 0.86 & 1.83 & 5.04 & 14.70 & 5.03\\
+packed runs (O5), read whole & 300 & 0.998 & 2.03 & 3.10 & 6.54 & 16.54 & 6.45\\
++ blocks of 32, one call & all / 100 & 0.989 & 0.36 & 1.10 & 3.63 & 11.20 & 3.61\\
++ blocks of 32, one call & all / 300 & 0.998 & 0.55 & 1.33 & 3.96 & 11.74 & 3.92\\
++ only the nearest groups & 16,000 / 300 & 0.989 & 0.47 & 1.19 & 2.26 & 2.49 & 1.61\\
++ only the nearest groups & 48,000 / 300 & 0.996 & 0.47 & 1.23 & 2.92 & 4.22 & 2.10\\
++ second copies in long lists & 12,000 / 200 & 0.990 & 0.39 & 1.13 & 2.46 & 1.99 & 1.50\\
++ second copies in long lists & 16,000 / 300 & 0.995 & 0.49 & 1.30 & 3.01 & 2.56 & 1.81\\
++ chunks found by address & 12,000 / 200 & 0.990 & 0.36 & 0.74 & 0.84 & 0.79 & 0.74\\
++ chunks found by address & 16,000 / 300 & 0.995 & 0.42 & 0.84 & 0.98 & 0.92 & 0.85\\
++ stop at the lower bound & 12,000 / 200 & 0.988 & 0.27 & 0.66 & 0.80 & 0.74 & 0.68\\
++ stop at the lower bound & 16,000 / 300 & 0.995 & 0.34 & 0.78 & 0.98 & 0.90 & 0.81\\
++ 8-bit copy of short lists & 12,000 / 200 & 0.989 & 0.41 & 0.68 & 0.82 & 0.77 & 0.71\\
++ 8-bit copy of short lists & 16,000 / 300 & 0.995 & 0.42 & 0.77 & 0.97 & 0.90 & 0.81\\
+\bottomrule\end{tabular}\end{table*}

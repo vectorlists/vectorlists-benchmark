@@ -1,0 +1,13 @@
+level 1: squared error left 0.553  6s
+level 2: squared error left 0.496  12s
+level 3: squared error left 0.461  18s
+level 4: squared error left 0.436  23s
+level 5: squared error left 0.414  28s
+level 6: squared error left 0.394  34s
+level 7: squared error left 0.379  39s
+level 8: squared error left 0.376  44s
+level 9: squared error left 0.371  49s
+level 10: squared error left 0.358  53s
+level 11: squared error left 0.356  58s
+level 12: squared error left 0.352  62s
+encoded 1496493 rows in 341s, squared error left 0.356, distinct codes 1495607

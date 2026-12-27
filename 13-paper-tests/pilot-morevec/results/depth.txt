@@ -1,0 +1,8 @@
+== movie reviews: 411 questions. Rows closer than the tenth allowed row: median (90th percentile) | how many times deeper than if allowed rows were spread evenly, median
+inside   under 2%: 63 (521), 0.0x | 2 to 12%: 26 (132), 0.1x | over 12%: 11 (22), 0.8x
+outside  under 2%: 9444 (92889), 1.6x | 2 to 12%: 356 (3184), 2.6x | over 12%: 24 (81), 1.3x
+questions deeper than 20,000 rows, where the usual scan limit ends: 7.8% of all, 13.5% of those outside
+== arXiv titles: 1415 questions. Rows closer than the tenth allowed row: median (90th percentile) | how many times deeper than if allowed rows were spread evenly, median
+inside   under 2%: 29 (893), 0.0x | 2 to 12%: 32 (164), 0.1x | over 12%: 12 (29), 0.6x
+outside  under 2%: 21886 (178830), 18.0x | 2 to 12%: 1480 (28185), 7.3x | over 12%: 42 (1076), 1.7x
+questions deeper than 20,000 rows, where the usual scan limit ends: 10.7% of all, 20.7% of those outside

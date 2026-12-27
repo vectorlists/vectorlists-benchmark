@@ -1,0 +1,8 @@
+      7 s  rows loaded: 1000000 size 1661378560
+     10 s  memberships loaded: 5839068 size 343203840
+    256 s  packed lists built in 246 s
+    256 s      bench_lists 950173696
+    256 s      bench_codes 132071424
+    256 s      bench_keys 3186688
+    256 s      bench_copy 16384
+    256 s      bench_changes 8192

@@ -1,0 +1,22 @@
+
+arxiv, 0.95 of the exact ten, average
+  paradedb join            [100, 20000]             22.5 ms, 95th   40.6, found 0.959
+  paradedb array           [300, 20000]            331.1 ms, 95th 1513.9, found 0.982; paradedb join takes 0.1 times as long (0.0 to 0.1)
+  runs                     [3, 50]                   4.1 ms, 95th   16.7, found 0.963; paradedb join takes 5.5 times as long (3.8 to 9.1)
+  runs and graph           [100, 200, 300000]        2.8 ms, 95th    5.7, found 0.984; paradedb join takes 8.0 times as long (6.4 to 10.4)
+  by share of rows allowed, mean ms:   0%-1% (2 lists)   1%-10% (16 lists)   10%-30% (5 lists)   30%-101% (6 lists)
+  paradedb join                       6.4             25.1             19.0             23.0
+  paradedb array                      6.7             75.5            316.1           1117.0
+  runs                                0.8              1.5              4.0             12.0
+  runs and graph                      1.2              1.9              4.4              4.4
+
+arxiv, 0.95 of the exact ten, every list
+  paradedb join            [1000, 0]                31.5 ms, 95th   45.0, found 0.998
+  paradedb array           [1000, 0]               337.3 ms, 95th 1524.1, found 0.996; paradedb join takes 0.1 times as long (0.1 to 0.2)
+  runs                     [3, 100]                  4.4 ms, 95th   17.0, found 0.989; paradedb join takes 7.1 times as long (5.3 to 10.5)
+  runs and graph           [100, 200, 300000]        2.8 ms, 95th    5.7, found 0.984; paradedb join takes 11.2 times as long (9.6 to 13.2)
+  by share of rows allowed, mean ms:   0%-1% (2 lists)   1%-10% (16 lists)   10%-30% (5 lists)   30%-101% (6 lists)
+  paradedb join                      15.4             30.1             29.9             40.8
+  paradedb array                     15.5             85.4            317.2           1116.9
+  runs                                1.0              1.8              4.3             12.5
+  runs and graph                      1.2              1.9              4.4              4.4

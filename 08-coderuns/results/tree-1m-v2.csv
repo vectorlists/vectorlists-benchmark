@@ -1,0 +1,1761 @@
+run,strat,rname,kind,sel,place,qid,k,returned,r0,r2,ms,leaks,how
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,16,10,10,0.8,1,12.197,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,16,10,10,0.8,1,14.427,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,16,10,10,0.3,0.5,9.223,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,16,10,10,0.3,0.7,10.072,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,375,10,10,1,1,12.062,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,375,10,10,1,1,11.042,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,375,10,10,0.9,1,9.891,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,375,10,10,1,1,10.238,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,530,10,10,1,1,11.603,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,530,10,10,0.9,1,14.01,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,530,10,10,0.9,1,9.269,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,530,10,10,1,1,9.797,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,592,10,10,0.9,1,12.34,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,592,10,10,0.9,1,14.136,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,592,10,10,0.5,0.8,9.845,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,592,10,10,0.7,1,10.563,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,616,10,10,1,1,11.244,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,616,10,10,1,1,8.485,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,616,10,10,0.9,1,9.233,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,616,10,10,0.9,1,9.533,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,699,10,10,1,1,12.593,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,699,10,10,1,1,9.497,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,699,10,10,1,1,9.108,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,699,10,10,1,1,10.222,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,775,10,10,1,1,12.243,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,775,10,10,1,1,14.644,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,775,10,10,0.9,1,9.298,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,775,10,10,1,1,10.193,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,791,10,10,1,1,11.278,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,791,10,10,1,1,6.261,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,791,10,10,1,1,8.987,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,791,10,10,1,1,9.413,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,836,10,10,1,1,12.477,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,836,10,10,1,1,10.393,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,836,10,10,1,1,9.475,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,836,10,10,1,1,10.213,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,856,10,10,1,1,11.588,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,856,10,10,1,1,14.119,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,856,10,10,0.4,0.6,9.422,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,856,10,10,0.8,1,10.018,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,944,10,10,1,1,12.514,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,944,10,10,1,1,8.179,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,944,10,10,1,1,9.624,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,944,10,10,1,1,9.516,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,1031,10,10,1,1,12.356,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,1031,10,10,1,1,14.162,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,1031,10,10,0.7,1,9.495,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,1031,10,10,0.9,1,9.9,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,1047,10,10,1,1,12.266,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,1047,10,10,1,1,10.04,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,1047,10,10,0.9,1,9.25,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,1047,10,10,0.9,1,10.08,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,1149,10,10,1,1,11.92,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,1149,10,10,1,1,14.453,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,1149,10,10,0.7,1,8.865,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,1149,10,10,0.8,1,9.064,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,1168,10,10,0.8,1,12.95,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,1168,10,10,1,1,10.927,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,1168,10,10,0.7,1,9.854,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,1168,10,10,0.9,1,10.891,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,1228,10,10,1,1,12.553,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,1228,10,10,1,1,9.708,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,1228,10,10,1,1,9.8,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,1228,10,10,1,1,9.868,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,1425,10,10,1,1,12.445,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,1425,10,10,1,1,7.627,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,1425,10,10,1,1,9.054,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,1425,10,10,1,1,9.873,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,1434,10,10,0.9,1,12.377,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,1434,10,10,0.9,1,21.403,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,1434,10,10,0.9,1,9.156,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,1434,10,10,0.9,1,9.971,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,1584,10,10,0.9,1,11.719,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,1584,10,10,0.9,1,13.914,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,1584,10,10,0.6,1,9.174,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,1584,10,10,0.8,1,9.864,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,1760,10,10,1,1,12.719,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,1760,10,10,0.9,1,11.969,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,1760,10,10,0.9,1,9.577,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,1760,10,10,0.9,1,10.193,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,1773,10,10,1,1,11.997,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,1773,10,10,1,1,10.486,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,1773,10,10,1,1,9.856,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,1773,10,10,1,1,10.341,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,1852,10,10,0.9,1,12.093,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,1852,10,10,0.9,1,14.328,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,1852,10,10,1,1,9.171,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,1852,10,10,1,1,10.105,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,1862,10,10,1,1,12.826,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,1862,10,10,1,1,20.323,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,1862,10,10,0.1,0.1,8.884,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,1862,10,10,0.9,1,9.367,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,1939,10,10,0.9,1,11.957,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,1939,10,10,0.9,1,11.318,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,1939,10,10,0.6,1,9.869,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,1939,10,10,0.6,1,10.594,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,1956,10,10,1,1,12.655,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,1956,10,10,1,1,10.482,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,1956,10,10,1,1,9.37,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,1956,10,10,1,1,9.998,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,1972,10,10,1,1,12.383,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,1972,10,10,1,1,6.222,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,1972,10,10,1,1,9.28,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,1972,10,10,1,1,10.259,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,1991,10,10,1,1,12.271,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,1991,10,10,1,1,14.085,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,1991,10,10,0.8,1,9.648,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,1991,10,10,0.9,1,10.163,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,2368,10,10,1,1,12.443,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,2368,10,10,1,1,9.864,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,2368,10,10,0.9,1,9.406,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,2368,10,10,1,1,9.956,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,2560,10,10,1,1,12.291,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,2560,10,10,0.8,1,11.262,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,2560,10,10,0.7,0.8,9.937,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,2560,10,10,0.8,1,10.643,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,2565,10,10,1,1,11.98,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,2565,10,10,1,1,10.41,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,2565,10,10,0.8,1,9.523,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,2565,10,10,0.9,1,10.167,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,2668,10,10,0.8,1,12.328,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,2668,10,10,0.8,1,14.553,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,2668,10,10,1,1,9.66,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,2668,10,10,1,1,10.383,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,2703,10,10,1,1,12.043,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,2703,10,10,1,1,14.406,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,2703,10,10,0.6,0.8,9.261,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,2703,10,10,0.6,0.9,9.96,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,2898,10,10,1,1,13.379,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,2898,10,10,1,1,8.016,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,2898,10,10,1,1,9.284,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,2898,10,10,1,1,9.952,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,3019,10,10,1,1,12.369,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,3019,10,10,1,1,10.992,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,3019,10,10,1,1,9.644,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,3019,10,10,1,1,10.032,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,3298,10,10,1,1,12.083,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,3298,10,10,1,1,8.502,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,3298,10,10,1,1,10.385,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,3298,10,10,1,1,10.493,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,3407,10,10,1,1,11.922,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,3407,10,10,1,1,14.989,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,3407,10,10,0.3,0.4,9.324,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,3407,10,10,0.4,0.5,9.909,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,in,3471,10,10,1,1,12.764,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,in,3471,10,10,1,1,7.469,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,in,3471,10,10,1,1,9.336,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,in,3471,10,10,1,1,9.919,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,3569,10,10,1,1,11.448,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,3569,10,10,1,1,10.335,0,index
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,3569,10,10,1,1,9.641,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,3569,10,10,1,1,10.096,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,3577,10,10,1,1,11.375,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,3577,10,10,1,1,13.876,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,3577,10,10,0.3,0.9,9.061,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,3577,10,10,0.5,1,9.832,0,
+tree-1m-v2,flat,all but physics and cs.LG,nested,0.405931,out,3931,10,10,1,1,12.176,0,runs
+tree-1m-v2,leaves,all but physics and cs.LG,nested,0.405931,out,3931,10,10,1,1,15.417,0,runs
+tree-1m-v2,pdb@100,all but physics and cs.LG,nested,0.405931,out,3931,10,10,1,1,9.565,0,
+tree-1m-v2,pdb@200,all but physics and cs.LG,nested,0.405931,out,3931,10,10,1,1,9.904,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,107,10,10,1,1,6.665,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,107,10,10,1,1,6.766,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,107,10,10,1,1,3.362,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,107,10,10,1,1,4.466,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,155,10,10,1,1,6.793,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,155,10,10,1,1,7.098,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,155,10,10,0.9,1,5.417,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,155,10,10,1,1,8.169,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,232,10,10,0.8,1,6.99,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,232,10,10,0.8,1,7.076,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,232,10,10,0.5,0.9,3.93,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,232,10,10,0.6,1,5.598,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,324,10,10,1,1,6.886,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,324,10,10,1,1,6.912,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,324,10,10,1,1,3.523,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,324,10,10,1,1,4.506,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,421,10,10,0.9,1,6.927,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,421,10,10,0.9,1,6.75,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,421,10,10,0.6,1,5.461,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,421,10,10,0.7,1,7.631,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,512,10,10,1,1,7.248,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,512,10,10,1,1,7.096,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,512,10,10,1,1,4.587,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,512,10,10,1,1,6.91,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,514,10,10,1,1,6.769,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,514,10,10,1,1,6.96,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,514,10,10,1,1,3.477,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,514,10,10,1,1,4.665,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,546,10,10,1,1,6.93,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,546,10,10,1,1,6.913,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,546,10,10,0.7,1,4.739,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,546,10,10,0.7,1,6.581,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,757,10,10,1,1,6.792,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,757,10,10,1,1,6.681,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,757,10,10,1,1,3.511,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,757,10,10,1,1,4.75,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,787,10,10,1,1,6.703,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,787,10,10,1,1,7.04,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,787,10,10,1,1,4.95,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,787,10,10,1,1,8.321,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,1006,10,10,1,1,6.352,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,1006,10,10,1,1,6.597,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,1006,10,10,1,1,3.4,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,1006,10,10,1,1,4.55,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,1077,10,10,1,1,7.051,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,1077,10,10,1,1,6.522,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,1077,10,10,1,1,4.894,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,1077,10,10,1,1,7.159,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,1169,10,10,1,1,6.947,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,1169,10,10,1,1,7.031,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,1169,10,10,1,1,5.256,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,1169,10,10,1,1,7.782,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,1215,10,10,0.9,1,6.796,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,1215,10,10,0.9,1,7.028,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,1215,10,10,0.9,1,5.07,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,1215,10,10,1,1,7.419,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,1350,10,10,1,1,6.657,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,1350,10,10,1,1,6.522,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,1350,10,10,1,1,3.235,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,1350,10,10,1,1,4.211,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,1573,10,10,1,1,6.594,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,1573,10,10,1,1,6.532,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,1573,10,10,1,1,3.492,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,1573,10,10,1,1,4.668,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,1631,10,10,1,1,6.601,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,1631,10,10,1,1,6.653,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,1631,10,10,1,1,3.582,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,1631,10,10,1,1,4.997,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,1665,10,10,0.7,1,7.088,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,1665,10,10,0.7,1,7.087,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,1665,10,10,0.9,1,5.223,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,1665,10,10,1,1,7.698,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,1832,10,10,1,1,6.829,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,1832,10,10,1,1,6.883,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,1832,10,10,1,1,3.741,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,1832,10,10,1,1,5.402,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,1942,10,10,1,1,7.103,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,1942,10,10,1,1,6.775,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,1942,10,10,1,1,4.686,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,1942,10,10,1,1,7.365,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,1950,10,10,1,1,6.938,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,1950,10,10,1,1,7.161,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,1950,10,10,1,1,3.975,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,1950,10,10,1,1,5.679,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,1969,10,10,1,1,6.546,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,1969,10,10,1,1,6.624,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,1969,10,10,1,1,4.354,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,1969,10,10,1,1,6.667,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,2053,10,10,1,1,6.754,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,2053,10,10,1,1,6.914,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,2053,10,10,0.8,1,4.834,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,2053,10,10,1,1,6.222,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,2217,10,10,1,1,6.765,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,2217,10,10,1,1,6.807,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,2217,10,10,0.7,0.9,5.158,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,2217,10,10,0.9,1,7.261,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,2330,10,10,0.8,1,7.059,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,2330,10,10,0.8,1,6.992,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,2330,10,10,0.5,1,5.209,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,2330,10,10,0.6,1,7.591,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,2435,10,10,1,1,7.201,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,2435,10,10,1,1,7.29,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,2435,10,10,1,1,4.187,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,2435,10,10,1,1,5.714,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,2553,10,10,1,1,6.908,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,2553,10,10,1,1,6.807,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,2553,10,10,1,1,5.782,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,2553,10,10,1,1,7.524,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,2563,10,10,1,1,6.683,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,2563,10,10,1,1,6.545,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,2563,10,10,0.9,1,3.547,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,2563,10,10,1,1,5.081,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,2760,10,10,1,1,6.914,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,2760,10,10,1,1,7.216,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,2760,10,10,1,1,5.596,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,2760,10,10,1,1,8.126,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,2774,10,10,1,1,6.646,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,2774,10,10,1,1,6.821,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,2774,10,10,1,1,3.002,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,2774,10,10,1,1,4.438,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,2814,10,10,1,1,6.819,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,2814,10,10,1,1,6.943,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,2814,10,10,1,1,3.83,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,2814,10,10,1,1,4.927,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,3031,10,10,1,1,6.91,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,3031,10,10,1,1,6.74,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,3031,10,10,1,1,5.175,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,3031,10,10,1,1,7.773,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,3183,10,10,0.7,1,6.761,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,3183,10,10,0.7,1,7.024,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,3183,10,10,0.5,1,4.994,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,3183,10,10,0.8,1,6.416,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,3277,10,10,1,1,6.586,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,3277,10,10,1,1,6.587,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,3277,10,10,1,1,3.635,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,3277,10,10,1,1,4.682,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,3419,10,10,1,1,7.084,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,3419,10,10,1,1,6.916,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,3419,10,10,1,1,5.9,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,3419,10,10,1,1,8.521,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,3426,10,10,1,1,6.893,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,3426,10,10,1,1,7.167,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,3426,10,10,1,1,4.285,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,3426,10,10,1,1,6.796,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,3639,10,10,0.8,1,6.791,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,3639,10,10,0.8,1,7.044,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,3639,10,10,0.6,1,4.051,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,3639,10,10,0.6,1,5.936,0,
+tree-1m-v2,flat,archive cs,level,0.175509,out,3722,10,10,1,1,7.07,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,out,3722,10,10,1,1,7.088,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,out,3722,10,10,0.7,0.8,5.467,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,out,3722,10,10,0.9,1,8.306,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,3905,10,10,1,1,6.868,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,3905,10,10,1,1,7.103,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,3905,10,10,1,1,3.823,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,3905,10,10,1,1,4.684,0,
+tree-1m-v2,flat,archive cs,level,0.175509,in,3963,10,10,1,1,6.974,0,runs
+tree-1m-v2,leaves,archive cs,level,0.175509,in,3963,10,10,1,1,7.106,0,runs
+tree-1m-v2,pdb@100,archive cs,level,0.175509,in,3963,10,10,1,1,4.927,0,
+tree-1m-v2,pdb@200,archive cs,level,0.175509,in,3963,10,10,1,1,6.645,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,109,10,10,1,1,7.474,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,109,10,10,1,1,7.665,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,109,10,10,1,1,5.948,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,109,10,10,1,1,8.531,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,135,10,10,1,1,7.151,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,135,10,10,1,1,7.423,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,135,10,10,0.9,1,5.388,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,135,10,10,0.9,1,7.76,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,153,10,10,1,1,7.22,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,153,10,10,1,1,7.304,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,153,10,10,1,1,5.176,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,153,10,10,1,1,7.477,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,338,10,10,1,1,7.209,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,338,10,10,1,1,7.212,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,338,10,10,1,1,3.61,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,338,10,10,1,1,5.074,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,443,10,10,1,1,7.781,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,443,10,10,1,1,8.133,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,443,10,10,1,1,4.056,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,443,10,10,1,1,5.648,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,547,10,10,0.7,1,7.076,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,547,10,10,0.7,1,7.224,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,547,10,10,0.9,1,5.978,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,547,10,10,0.9,1,9.692,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,686,10,10,0.9,1,7.118,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,686,10,10,0.9,1,7.476,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,686,10,10,1,1,5.823,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,686,10,10,1,1,8.221,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,777,10,10,1,1,7.214,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,777,10,10,1,1,7.152,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,777,10,10,1,1,4.944,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,777,10,10,1,1,7.478,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,826,10,10,1,1,7.502,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,826,10,10,1,1,7.448,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,826,10,10,1,1,4.239,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,826,10,10,1,1,5.502,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,864,10,10,1,1,7.581,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,864,10,10,1,1,7.389,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,864,10,10,1,1,3.867,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,864,10,10,1,1,4.803,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,917,10,10,1,1,7.288,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,917,10,10,1,1,7.454,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,917,10,10,1,1,3.664,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,917,10,10,1,1,4.678,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,1015,10,10,1,1,8.11,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,1015,10,10,1,1,7.471,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,1015,10,10,1,1,4.059,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,1015,10,10,1,1,5.805,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,1053,10,10,0.6,1,6.999,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,1053,10,10,0.6,1,7.555,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,1053,10,10,0.3,1,5.533,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,1053,10,10,0.3,1,8.598,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,1457,10,10,1,1,7.123,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,1457,10,10,1,1,7.282,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,1457,10,10,1,1,4.932,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,1457,10,10,1,1,7.935,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,1511,10,10,0.9,1,7.151,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,1511,10,10,0.9,1,7.028,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,1511,10,10,1,1,5.93,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,1511,10,10,1,1,9.585,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,1564,10,10,1,1,7.468,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,1564,10,10,1,1,7.609,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,1564,10,10,1,1,4.352,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,1564,10,10,1,1,6.488,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,1883,10,10,1,1,7.45,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,1883,10,10,1,1,7.376,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,1883,10,10,1,1,3.973,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,1883,10,10,1,1,5.197,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,2048,10,10,1,1,7.513,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,2048,10,10,1,1,7.649,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,2048,10,10,1,1,3.756,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,2048,10,10,1,1,5.302,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,2109,10,10,0.9,1,7.244,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,2109,10,10,0.9,1,7.201,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,2109,10,10,1,1,5.478,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,2109,10,10,1,1,8.606,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,2226,10,10,1,1,8.061,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,2226,10,10,1,1,7.395,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,2226,10,10,1,1,4.134,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,2226,10,10,1,1,5.886,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,2345,10,10,1,1,7.678,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,2345,10,10,1,1,7.432,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,2345,10,10,1,1,4.837,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,2345,10,10,1,1,5.998,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,2559,10,10,1,1,7.397,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,2559,10,10,1,1,7.233,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,2559,10,10,0.8,1,5.274,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,2559,10,10,1,1,7.089,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,2575,10,10,1,1,7.344,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,2575,10,10,1,1,7.198,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,2575,10,10,1,1,5.392,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,2575,10,10,1,1,7.327,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,2624,10,10,1,1,7.505,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,2624,10,10,1,1,7.689,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,2624,10,10,1,1,4.315,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,2624,10,10,1,1,5.935,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,2679,10,10,1,1,7.363,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,2679,10,10,1,1,7.451,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,2679,10,10,1,1,4.747,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,2679,10,10,1,1,6.802,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,2812,10,10,1,1,7.245,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,2812,10,10,1,1,7.427,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,2812,10,10,1,1,6.411,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,2812,10,10,1,1,9.273,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,2871,10,10,1,1,8.004,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,2871,10,10,1,1,7.654,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,2871,10,10,1,1,4.518,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,2871,10,10,1,1,6.617,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,3035,10,10,1,1,7.794,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,3035,10,10,1,1,7.416,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,3035,10,10,1,1,4.527,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,3035,10,10,1,1,5.673,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,3314,10,10,0.9,1,7.204,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,3314,10,10,0.9,1,7.371,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,3314,10,10,0.9,1,5.712,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,3314,10,10,1,1,8.593,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,3527,10,10,1,1,7.019,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,3527,10,10,1,1,7.632,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,3527,10,10,1,1,5.045,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,3527,10,10,1,1,6.954,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,3614,10,10,1,1,7.62,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,3614,10,10,1,1,7.403,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,3614,10,10,1,1,4.591,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,3614,10,10,1,1,6.091,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,3619,10,10,0.8,1,7.414,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,3619,10,10,0.8,1,7.233,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,3619,10,10,1,1,5.746,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,3619,10,10,1,1,8.779,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,3679,10,10,1,1,7.57,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,3679,10,10,1,1,7.49,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,3679,10,10,1,1,3.968,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,3679,10,10,1,1,5.51,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,3705,10,10,1,1,7.277,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,3705,10,10,1,1,7.204,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,3705,10,10,1,1,4.826,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,3705,10,10,1,1,7.2,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,3762,10,10,1,1,7.269,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,3762,10,10,1,1,7.102,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,3762,10,10,1,1,5.449,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,3762,10,10,1,1,7.344,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,3783,10,10,1,1,7.285,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,3783,10,10,1,1,7.554,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,3783,10,10,1,1,5.333,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,3783,10,10,1,1,7.67,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,3808,10,10,1,1,7.762,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,3808,10,10,1,1,7.598,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,3808,10,10,1,1,3.748,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,3808,10,10,1,1,5.079,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,3830,10,10,0.6,1,7.787,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,3830,10,10,0.6,1,7.763,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,3830,10,10,0.4,1,5.001,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,3830,10,10,0.6,1,8.644,0,
+tree-1m-v2,flat,archive math,level,0.203252,out,3910,10,10,1,1,7.284,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,out,3910,10,10,1,1,7.204,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,out,3910,10,10,0.9,1,5.054,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,out,3910,10,10,1,1,7.184,0,
+tree-1m-v2,flat,archive math,level,0.203252,in,3913,10,10,1,1,7.441,0,runs
+tree-1m-v2,leaves,archive math,level,0.203252,in,3913,10,10,1,1,7.504,0,runs
+tree-1m-v2,pdb@100,archive math,level,0.203252,in,3913,10,10,1,1,3.809,0,
+tree-1m-v2,pdb@200,archive math,level,0.203252,in,3913,10,10,1,1,4.832,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,88,10,10,1,1,3.168,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,88,10,10,1,1,2.995,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,88,10,10,1,1,4.358,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,88,10,10,1,1,15.36,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,288,10,10,1,1,3.034,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,288,10,10,1,1,3.031,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,288,10,10,0.9,1,7.948,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,288,10,10,1,1,14.774,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,342,10,10,1,1,3.029,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,342,10,10,1,1,3.077,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,342,10,10,1,1,4.95,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,342,10,10,1,1,14.605,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,448,10,10,1,1,3.161,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,448,10,10,1,1,3.124,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,448,10,10,1,1,10.535,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,448,10,10,1,1,14.986,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,470,10,10,0.9,1,2.513,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,470,10,10,0.9,1,2.994,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,470,10,10,1,1,9.764,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,470,10,10,1,1,15.911,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,759,10,10,1,1,3.149,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,759,10,10,1,1,2.552,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,759,10,10,1,1,4.632,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,759,10,10,1,1,14.47,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,764,10,10,1,1,3.001,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,764,10,10,1,1,3.269,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,764,10,10,1,1,8.964,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,764,10,10,1,1,16.779,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,792,10,10,1,1,3.064,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,792,10,10,1,1,3.337,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,792,10,10,1,1,9.122,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,792,10,10,1,1,14.347,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,835,10,10,1,1,3.162,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,835,10,10,1,1,2.918,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,835,10,10,1,1,4.664,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,835,10,10,1,1,15.013,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,912,10,10,0.8,1,3.14,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,912,10,10,0.8,1,3.554,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,912,10,10,1,1,11.418,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,912,10,10,1,1,16.961,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,923,10,10,1,1,2.471,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,923,10,10,1,1,3.024,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,923,10,10,1,1,8.968,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,923,10,10,1,1,15.95,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,956,10,10,1,1,3.036,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,956,10,10,1,1,2.582,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,956,10,10,1,1,6.119,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,956,10,10,1,1,13.996,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,1059,10,10,1,1,3.384,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,1059,10,10,1,1,3.387,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,1059,10,10,1,1,5.255,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,1059,10,10,1,1,13.569,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,1125,10,10,1,1,2.582,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,1125,10,10,1,1,2.845,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,1125,10,10,1,1,10.681,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,1125,10,10,1,1,15.764,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,1126,10,10,1,1,3.21,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,1126,10,10,1,1,3.035,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,1126,10,10,1,1,7.763,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,1126,10,10,1,1,14.095,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,1921,10,10,1,1,2.928,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,1921,10,10,1,1,3.352,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,1921,10,10,1,1,11.736,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,1921,10,10,1,1,14.708,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,2004,10,10,0.9,1,3.505,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,2004,10,10,0.9,1,2.768,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,2004,10,10,1,1,11.17,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,2004,10,10,1,1,15.983,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,2205,10,10,1,1,3.399,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,2205,10,10,1,1,3.272,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,2205,10,10,1,1,5.653,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,2205,10,10,1,1,15.011,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,2246,10,10,1,1,3.263,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,2246,10,10,1,1,2.717,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,2246,10,10,1,1,4.38,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,2246,10,10,1,1,15.102,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,2331,10,10,1,1,3.7,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,2331,10,10,1,1,3.205,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,2331,10,10,1,1,6.713,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,2331,10,10,1,1,14.465,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,2360,10,10,1,1,2.386,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,2360,10,10,1,1,2.952,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,2360,10,10,1,1,4.458,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,2360,10,10,1,1,14.688,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,2365,10,10,1,1,2.73,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,2365,10,10,1,1,3.263,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,2365,10,10,1,1,6.671,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,2365,10,10,1,1,14.619,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,2407,10,10,1,1,3.019,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,2407,10,10,1,1,2.846,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,2407,10,10,1,1,4.967,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,2407,10,10,1,1,14.888,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,2432,10,10,1,1,3.535,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,2432,10,10,1,1,3.132,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,2432,10,10,1,1,6.175,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,2432,10,10,1,1,15.889,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,2832,10,10,1,1,3.161,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,2832,10,10,1,1,3.299,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,2832,10,10,1,1,10.339,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,2832,10,10,1,1,14.742,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,2907,10,10,1,1,3.165,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,2907,10,10,1,1,3.444,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,2907,10,10,0.9,1,12.019,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,2907,10,10,1,1,15.222,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,2917,10,10,0.9,1,3.071,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,2917,10,10,0.9,1,2.866,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,2917,10,10,1,1,9.498,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,2917,10,10,1,1,14.425,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,2960,10,10,1,1,2.604,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,2960,10,10,1,1,3.283,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,2960,10,10,1,1,4.345,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,2960,10,10,1,1,15.295,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,3073,10,10,0.9,1,3.083,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,3073,10,10,0.9,1,2.525,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,3073,10,10,1,1,10.615,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,3073,10,10,1,1,15.971,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,3295,10,10,1,1,3.204,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,3295,10,10,1,1,2.754,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,3295,10,10,1,1,6.276,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,3295,10,10,1,1,14.941,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,3300,10,10,1,1,3.092,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,3300,10,10,1,1,2.552,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,3300,10,10,1,1,9.71,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,3300,10,10,1,1,14.108,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,3314,10,10,1,1,3.499,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,3314,10,10,1,1,3.495,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,3314,10,10,1,1,11.594,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,3314,10,10,1,1,15.606,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,3393,10,10,1,1,3.287,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,3393,10,10,1,1,3.126,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,3393,10,10,0.9,1,9.579,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,3393,10,10,1,1,15.624,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,3507,10,10,1,1,3.13,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,3507,10,10,1,1,3.127,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,3507,10,10,1,1,5.708,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,3507,10,10,1,1,14.619,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,3531,10,10,1,1,3.372,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,3531,10,10,1,1,2.914,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,3531,10,10,1,1,11.675,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,3531,10,10,1,1,15.592,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,3577,10,10,1,1,3.331,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,3577,10,10,1,1,3.554,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,3577,10,10,0.9,1,9.404,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,3577,10,10,1,1,16.126,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,3644,10,10,1,1,2.581,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,3644,10,10,1,1,3.049,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,3644,10,10,1,1,9.616,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,3644,10,10,1,1,14.656,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,in,3778,10,10,1,1,4.389,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,in,3778,10,10,1,1,3.407,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,in,3778,10,10,1,1,8.096,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,in,3778,10,10,1,1,17.46,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,3886,10,10,1,1,3.142,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,3886,10,10,1,1,2.968,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,3886,10,10,1,1,8.919,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,3886,10,10,1,1,14.265,0,
+tree-1m-v2,flat,archive q-bio,level,0.011186,out,3889,10,10,0.9,1,3.02,0,runs
+tree-1m-v2,leaves,archive q-bio,level,0.011186,out,3889,10,10,0.9,1,3.234,0,runs
+tree-1m-v2,pdb@100,archive q-bio,level,0.011186,out,3889,10,10,0.8,1,8.475,0,
+tree-1m-v2,pdb@200,archive q-bio,level,0.011186,out,3889,10,10,1,1,15.407,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,189,10,10,0.9,1,6.172,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,189,10,10,0.9,1,6.002,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,189,10,10,1,1,6.407,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,189,10,10,1,1,7.843,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,216,10,10,1,1,6.092,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,216,10,10,1,1,6.456,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,216,10,10,1,1,5.429,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,216,10,10,1,1,6.152,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,224,10,10,1,1,5.68,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,224,10,10,1,1,5.847,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,224,10,10,1,1,5.412,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,224,10,10,1,1,6.528,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,379,10,10,1,1,6.139,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,379,10,10,1,1,6.393,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,379,10,10,0.8,1,6.472,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,379,10,10,1,1,8.57,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,488,10,10,0.8,1,6.352,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,488,10,10,0.8,1,6.194,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,488,10,10,1,1,6.429,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,488,10,10,1,1,8.241,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,491,10,10,1,1,6.75,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,491,10,10,1,1,6.523,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,491,10,10,1,1,5.018,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,491,10,10,1,1,6.228,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,707,10,10,1,1,5.905,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,707,10,10,1,1,6.19,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,707,10,10,0.8,0.8,6.374,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,707,10,10,0.8,0.8,7.019,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,794,10,10,1,1,6.557,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,794,10,10,1,1,6.005,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,794,10,10,0.9,1,6.396,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,794,10,10,1,1,8.043,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,895,10,10,1,1,6.375,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,895,10,10,1,1,6.702,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,895,10,10,0.8,1,5.867,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,895,10,10,0.8,1,6.599,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,1083,10,10,1,1,6.427,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,1083,10,10,1,1,6.176,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,1083,10,10,1,1,5.172,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,1083,10,10,1,1,5.775,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,1173,10,10,1,1,6.191,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,1173,10,10,1,1,6.526,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,1173,10,10,1,1,5.419,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,1173,10,10,1,1,5.973,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,1194,10,10,1,1,6.332,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,1194,10,10,1,1,6.034,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,1194,10,10,1,1,5.293,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,1194,10,10,1,1,6.33,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,1271,10,10,1,1,6.233,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,1271,10,10,1,1,6.327,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,1271,10,10,1,1,5.55,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,1271,10,10,1,1,6.252,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,1329,10,10,1,1,6.422,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,1329,10,10,1,1,6.352,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,1329,10,10,1,1,5.14,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,1329,10,10,1,1,5.641,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,1552,10,10,1,1,6.255,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,1552,10,10,1,1,6.294,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,1552,10,10,0.7,1,6.499,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,1552,10,10,0.8,1,7.576,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,1625,10,10,1,1,6.242,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,1625,10,10,1,1,6.159,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,1625,10,10,1,1,5.648,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,1625,10,10,1,1,6.654,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,1659,10,10,1,1,5.975,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,1659,10,10,1,1,6.179,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,1659,10,10,0.9,1,5.523,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,1659,10,10,1,1,5.745,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,1735,10,10,1,1,5.672,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,1735,10,10,1,1,6.075,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,1735,10,10,0.9,1,5.34,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,1735,10,10,0.9,1,6.267,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,1772,10,10,1,1,6.607,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,1772,10,10,1,1,6.7,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,1772,10,10,1,1,5.508,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,1772,10,10,1,1,5.933,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,1861,10,10,1,1,6.087,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,1861,10,10,1,1,6.012,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,1861,10,10,1,1,5.547,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,1861,10,10,1,1,6.898,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,2039,10,10,1,1,7.165,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,2039,10,10,1,1,6.626,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,2039,10,10,0.5,0.9,6.061,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,2039,10,10,1,1,7.118,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,2050,10,10,1,1,6.098,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,2050,10,10,1,1,6.422,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,2050,10,10,1,1,6.301,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,2050,10,10,1,1,7.376,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,2468,10,10,1,1,6.068,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,2468,10,10,1,1,6.725,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,2468,10,10,1,1,5.497,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,2468,10,10,1,1,6.488,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,2659,10,10,1,1,7.496,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,2659,10,10,1,1,6.254,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,2659,10,10,1,1,5.169,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,2659,10,10,1,1,6.112,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,2968,10,10,0.9,1,6.736,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,2968,10,10,0.9,1,7.513,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,2968,10,10,0.7,1,6.919,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,2968,10,10,0.9,1,8.652,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,3058,10,10,1,1,6.422,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,3058,10,10,1,1,6.066,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,3058,10,10,0.8,1,5.715,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,3058,10,10,1,1,6.517,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,3149,10,10,1,1,6.351,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,3149,10,10,1,1,6.247,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,3149,10,10,1,1,5.471,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,3149,10,10,1,1,5.902,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,3176,10,10,0.6,1,6.208,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,3176,10,10,0.6,1,5.751,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,3176,10,10,0.9,1,6.403,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,3176,10,10,1,1,9.376,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,3207,10,10,1,1,5.896,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,3207,10,10,1,1,6.142,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,3207,10,10,0.7,1,5.648,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,3207,10,10,1,1,6.1,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,3330,10,10,1,1,6.367,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,3330,10,10,1,1,6.606,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,3330,10,10,0.9,1,6.264,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,3330,10,10,1,1,7.59,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,3350,10,10,1,1,6.336,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,3350,10,10,1,1,6.359,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,3350,10,10,0.4,1,5.785,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,3350,10,10,0.6,1,6.796,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,3387,10,10,1,1,5.797,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,3387,10,10,1,1,5.825,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,3387,10,10,1,1,5.709,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,3387,10,10,1,1,7.099,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,3550,10,10,1,1,6.17,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,3550,10,10,1,1,6.381,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,3550,10,10,1,1,6.372,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,3550,10,10,1,1,8.014,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,3668,10,10,0.9,1,5.754,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,3668,10,10,0.9,1,5.782,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,3668,10,10,0.9,1,5.621,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,3668,10,10,1,1,6.33,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,3733,10,10,1,1,6.484,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,3733,10,10,1,1,6.357,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,3733,10,10,1,1,6.226,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,3733,10,10,1,1,7.643,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,3855,10,10,0.9,1,5.922,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,3855,10,10,0.9,1,6.163,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,3855,10,10,1,1,6.301,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,3855,10,10,1,1,8.499,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,3885,10,10,0.8,1,6.193,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,3885,10,10,0.8,1,6.149,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,3885,10,10,1,1,5.561,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,3885,10,10,1,1,6.218,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,3900,10,10,0.9,1,6.018,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,3900,10,10,0.9,1,6.071,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,3900,10,10,1,1,6.355,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,3900,10,10,1,1,9.445,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,in,3901,10,10,1,1,5.889,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,in,3901,10,10,1,1,5.95,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,in,3901,10,10,0.8,1,5.829,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,in,3901,10,10,0.8,1,6.522,0,
+tree-1m-v2,flat,"cond-mat less one, plus quant-ph",nested,0.150081,out,3971,10,10,0.9,1,6.626,0,runs
+tree-1m-v2,leaves,"cond-mat less one, plus quant-ph",nested,0.150081,out,3971,10,10,0.9,1,6.889,0,runs
+tree-1m-v2,pdb@100,"cond-mat less one, plus quant-ph",nested,0.150081,out,3971,10,10,1,1,7.384,0,
+tree-1m-v2,pdb@200,"cond-mat less one, plus quant-ph",nested,0.150081,out,3971,10,10,1,1,10.038,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,238,10,10,0.9,1,6.281,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,238,10,10,0.9,1,5.741,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,238,10,10,0.9,1,7.268,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,238,10,10,1,1,8.491,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,472,10,10,1,1,5.932,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,472,10,10,1,1,5.93,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,472,10,10,1,1,7.543,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,472,10,10,1,1,8.95,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,496,10,10,1,1,5.988,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,496,10,10,1,1,5.897,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,496,10,10,1,1,8.021,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,496,10,10,1,1,9.067,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,598,10,10,1,1,5.74,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,598,10,10,1,1,5.947,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,598,10,10,1,1,8.077,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,598,10,10,1,1,9.478,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,678,10,10,1,1,5.703,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,678,10,10,1,1,5.868,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,678,10,10,1,1,7.689,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,678,10,10,1,1,8.259,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,682,10,10,0.9,1,5.563,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,682,10,10,0.9,1,5.869,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,682,10,10,1,1,8.181,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,682,10,10,1,1,9.187,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,926,10,10,1,1,5.602,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,926,10,10,1,1,5.462,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,926,10,10,0.9,1,8.063,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,926,10,10,1,1,8.896,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,943,10,10,1,1,5.885,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,943,10,10,1,1,6.115,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,943,10,10,1,1,8.381,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,943,10,10,1,1,11.027,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,1013,10,10,1,1,5.348,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,1013,10,10,1,1,5.63,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,1013,10,10,0.4,0.9,7.381,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,1013,10,10,0.6,1,8.438,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,1255,10,10,1,1,5.899,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,1255,10,10,1,1,5.724,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,1255,10,10,1,1,7.653,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,1255,10,10,1,1,8.538,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,1323,10,10,0.9,1,5.436,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,1323,10,10,0.9,1,5.613,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,1323,10,10,0.8,1,8.241,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,1323,10,10,0.8,1,9.727,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,1421,10,10,1,1,5.719,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,1421,10,10,1,1,5.539,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,1421,10,10,0.7,1,8.462,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,1421,10,10,0.7,1,9.799,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,1429,10,10,1,1,5.619,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,1429,10,10,1,1,5.971,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,1429,10,10,1,1,8.039,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,1429,10,10,1,1,8.998,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,1435,10,10,0.9,1,5.512,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,1435,10,10,0.9,1,5.34,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,1435,10,10,0.9,1,8.033,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,1435,10,10,1,1,9.271,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,1478,10,10,0.8,1,5.613,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,1478,10,10,0.8,1,5.294,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,1478,10,10,0.4,0.7,7.774,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,1478,10,10,0.5,1,8.62,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,1529,10,10,1,1,5.828,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,1529,10,10,1,1,5.504,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,1529,10,10,1,1,7.616,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,1529,10,10,1,1,9.013,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,1601,10,10,1,1,5.646,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,1601,10,10,1,1,5.863,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,1601,10,10,1,1,8.335,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,1601,10,10,1,1,9.425,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,1986,10,10,0.9,1,5.975,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,1986,10,10,0.9,1,5.79,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,1986,10,10,0.9,1,8.356,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,1986,10,10,1,1,9.25,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,2004,10,10,1,1,5.262,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,2004,10,10,1,1,5.232,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,2004,10,10,1,1,8.5,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,2004,10,10,1,1,10.259,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,2020,10,10,1,1,5.432,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,2020,10,10,1,1,5.635,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,2020,10,10,0.3,0.7,8.218,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,2020,10,10,0.8,1,9.802,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,2103,10,10,1,1,5.912,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,2103,10,10,1,1,5.897,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,2103,10,10,0.8,1,8.487,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,2103,10,10,0.8,1,10.417,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,2117,10,10,1,1,6.094,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,2117,10,10,1,1,6.548,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,2117,10,10,1,1,8.545,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,2117,10,10,1,1,9.525,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,2181,10,10,1,1,5.558,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,2181,10,10,1,1,5.718,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,2181,10,10,1,1,7.477,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,2181,10,10,1,1,8.523,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,2217,10,10,1,1,5.434,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,2217,10,10,1,1,5.569,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,2217,10,10,0.7,1,9.206,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,2217,10,10,0.8,1,10.856,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,2398,10,10,1,1,5.716,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,2398,10,10,1,1,5.65,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,2398,10,10,1,1,8.618,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,2398,10,10,1,1,8.895,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,2425,10,10,1,1,5.848,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,2425,10,10,1,1,5.642,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,2425,10,10,1,1,8.769,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,2425,10,10,1,1,9.843,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,2456,10,10,1,1,5.824,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,2456,10,10,1,1,5.869,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,2456,10,10,0.7,0.9,8.454,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,2456,10,10,0.9,1,9.574,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,2498,10,10,1,1,5.588,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,2498,10,10,1,1,5.773,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,2498,10,10,0.6,1,7.821,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,2498,10,10,0.9,1,8.637,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,2750,10,10,1,1,5.723,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,2750,10,10,1,1,5.904,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,2750,10,10,1,1,7.907,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,2750,10,10,1,1,8.668,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,2781,10,10,1,1,5.674,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,2781,10,10,1,1,5.376,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,2781,10,10,1,1,7.629,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,2781,10,10,1,1,8.202,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,2824,10,10,1,1,6.04,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,2824,10,10,1,1,5.856,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,2824,10,10,0.8,1,7.995,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,2824,10,10,1,1,9.553,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,2930,10,10,1,1,5.986,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,2930,10,10,1,1,5.831,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,2930,10,10,0.8,1,8.703,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,2930,10,10,0.9,1,10.894,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,3070,10,10,1,1,6.006,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,3070,10,10,1,1,5.811,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,3070,10,10,1,1,8.398,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,3070,10,10,1,1,10.109,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,3116,10,10,1,1,5.97,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,3116,10,10,1,1,6.006,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,3116,10,10,1,1,9.372,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,3116,10,10,1,1,11.595,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,3170,10,10,1,1,6.114,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,3170,10,10,1,1,5.894,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,3170,10,10,1,1,7.545,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,3170,10,10,1,1,8.032,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,3192,10,10,0.7,1,5.723,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,3192,10,10,0.7,1,5.506,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,3192,10,10,0.6,0.9,7.77,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,3192,10,10,0.7,1,9.013,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,3461,10,10,0.9,1,5.917,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,3461,10,10,0.9,1,5.836,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,3461,10,10,1,1,9.376,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,3461,10,10,1,1,11.641,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,3821,10,10,1,1,5.683,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,3821,10,10,1,1,5.734,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,3821,10,10,1,1,8.293,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,3821,10,10,1,1,10.093,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,out,3836,10,10,1,1,5.561,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,out,3836,10,10,1,1,5.419,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,out,3836,10,10,1,1,9.134,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,out,3836,10,10,1,1,10.4,0,
+tree-1m-v2,flat,"cs, not ML",nested,0.106399,in,3917,10,10,1,1,6.088,0,runs
+tree-1m-v2,leaves,"cs, not ML",nested,0.106399,in,3917,10,10,1,1,6.117,0,runs
+tree-1m-v2,pdb@100,"cs, not ML",nested,0.106399,in,3917,10,10,0.6,1,8.992,0,
+tree-1m-v2,pdb@200,"cs, not ML",nested,0.106399,in,3917,10,10,0.9,1,9.845,0,
+tree-1m-v2,flat,group math,level,0.204786,out,442,10,10,0.7,1,7.094,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,442,10,10,0.7,1,7.283,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,442,10,10,0.8,1,4.355,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,442,10,10,1,1,5.65,0,
+tree-1m-v2,flat,group math,level,0.204786,out,467,10,10,1,1,7.294,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,467,10,10,1,1,7.379,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,467,10,10,1,1,4.657,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,467,10,10,1,1,5.409,0,
+tree-1m-v2,flat,group math,level,0.204786,in,480,10,10,1,1,7.25,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,480,10,10,1,1,7.33,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,480,10,10,1,1,3.858,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,480,10,10,1,1,4.295,0,
+tree-1m-v2,flat,group math,level,0.204786,in,833,10,10,0.8,1,7.284,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,833,10,10,0.8,1,7.342,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,833,10,10,0.7,1,4.284,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,833,10,10,0.7,1,5.084,0,
+tree-1m-v2,flat,group math,level,0.204786,out,865,10,10,0.9,1,7.595,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,865,10,10,0.9,1,7.071,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,865,10,10,1,1,4.002,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,865,10,10,1,1,5.366,0,
+tree-1m-v2,flat,group math,level,0.204786,out,1023,10,10,0.8,1,6.941,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,1023,10,10,0.8,1,6.843,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,1023,10,10,0.7,1,4.73,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,1023,10,10,0.8,1,6.346,0,
+tree-1m-v2,flat,group math,level,0.204786,in,1041,10,10,1,1,7.465,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,1041,10,10,1,1,7.444,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,1041,10,10,0.7,1,4.513,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,1041,10,10,0.9,1,5.315,0,
+tree-1m-v2,flat,group math,level,0.204786,in,1352,10,10,1,1,7.564,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,1352,10,10,1,1,7.394,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,1352,10,10,0.8,1,4.131,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,1352,10,10,0.9,1,5.063,0,
+tree-1m-v2,flat,group math,level,0.204786,out,1374,10,10,1,1,7.309,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,1374,10,10,1,1,7.446,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,1374,10,10,1,1,3.983,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,1374,10,10,1,1,5.161,0,
+tree-1m-v2,flat,group math,level,0.204786,in,1425,10,10,1,1,7.329,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,1425,10,10,1,1,7.512,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,1425,10,10,1,1,3.672,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,1425,10,10,1,1,4.331,0,
+tree-1m-v2,flat,group math,level,0.204786,out,1432,10,10,0.4,1,7.335,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,1432,10,10,0.4,1,7.284,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,1432,10,10,0.1,0.7,4.162,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,1432,10,10,0.5,1,4.957,0,
+tree-1m-v2,flat,group math,level,0.204786,in,1466,10,10,1,1,7.388,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,1466,10,10,1,1,7.361,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,1466,10,10,0.9,1,4.243,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,1466,10,10,0.9,1,5.096,0,
+tree-1m-v2,flat,group math,level,0.204786,in,1787,10,10,1,1,7.226,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,1787,10,10,1,1,7.458,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,1787,10,10,1,1,4.217,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,1787,10,10,1,1,4.628,0,
+tree-1m-v2,flat,group math,level,0.204786,out,1789,10,10,1,1,7.689,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,1789,10,10,1,1,7.412,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,1789,10,10,0.8,1,3.789,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,1789,10,10,0.9,1,4.915,0,
+tree-1m-v2,flat,group math,level,0.204786,out,1853,10,10,1,1,7.58,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,1853,10,10,1,1,7.554,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,1853,10,10,1,1,4.629,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,1853,10,10,1,1,5.875,0,
+tree-1m-v2,flat,group math,level,0.204786,in,1863,10,10,1,1,7.492,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,1863,10,10,1,1,7.576,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,1863,10,10,1,1,3.981,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,1863,10,10,1,1,4.391,0,
+tree-1m-v2,flat,group math,level,0.204786,out,2100,10,10,1,1,7.504,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,2100,10,10,1,1,7.294,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,2100,10,10,0.6,1,4.099,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,2100,10,10,1,1,4.77,0,
+tree-1m-v2,flat,group math,level,0.204786,in,2104,10,10,1,1,7.543,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,2104,10,10,1,1,7.438,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,2104,10,10,1,1,4.383,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,2104,10,10,1,1,4.874,0,
+tree-1m-v2,flat,group math,level,0.204786,in,2347,10,10,1,1,7.522,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,2347,10,10,1,1,7.341,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,2347,10,10,1,1,3.71,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,2347,10,10,1,1,4.452,0,
+tree-1m-v2,flat,group math,level,0.204786,in,2362,10,10,1,1,7.551,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,2362,10,10,1,1,7.479,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,2362,10,10,1,1,4.741,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,2362,10,10,1,1,5.374,0,
+tree-1m-v2,flat,group math,level,0.204786,in,2576,10,10,1,1,7.298,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,2576,10,10,1,1,7.185,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,2576,10,10,0.9,1,4.21,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,2576,10,10,1,1,4.984,0,
+tree-1m-v2,flat,group math,level,0.204786,in,2616,10,10,0.9,1,7.444,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,2616,10,10,0.9,1,7.479,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,2616,10,10,0.7,1,4.308,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,2616,10,10,0.7,1,5.049,0,
+tree-1m-v2,flat,group math,level,0.204786,out,2908,10,10,0.9,1,7.683,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,2908,10,10,0.9,1,7.016,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,2908,10,10,0.5,1,3.946,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,2908,10,10,0.9,1,4.389,0,
+tree-1m-v2,flat,group math,level,0.204786,in,2973,10,10,0.9,1,7.491,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,2973,10,10,0.9,1,7.307,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,2973,10,10,1,1,3.827,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,2973,10,10,1,1,4.325,0,
+tree-1m-v2,flat,group math,level,0.204786,out,2981,10,10,0.9,1,7.492,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,2981,10,10,0.9,1,7.333,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,2981,10,10,0.5,1,4.633,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,2981,10,10,0.6,1,5.711,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3082,10,10,1,1,7.351,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3082,10,10,1,1,7.555,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3082,10,10,0.6,1,4.787,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3082,10,10,0.6,1,6.163,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3132,10,10,1,1,7.243,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3132,10,10,1,1,7.605,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3132,10,10,1,1,3.97,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3132,10,10,1,1,4.514,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3264,10,10,1,1,6.912,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3264,10,10,1,1,7.161,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3264,10,10,0.7,0.7,4.085,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3264,10,10,0.9,1,5.073,0,
+tree-1m-v2,flat,group math,level,0.204786,in,3267,10,10,1,1,7.244,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,3267,10,10,1,1,7.228,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,3267,10,10,1,1,3.822,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,3267,10,10,1,1,4.548,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3319,10,10,1,1,7.543,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3319,10,10,1,1,7.422,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3319,10,10,1,1,4.321,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3319,10,10,1,1,5.513,0,
+tree-1m-v2,flat,group math,level,0.204786,in,3397,10,10,1,1,7.334,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,3397,10,10,1,1,7.552,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,3397,10,10,1,1,3.681,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,3397,10,10,1,1,4.528,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3469,10,10,1,1,7.106,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3469,10,10,1,1,6.992,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3469,10,10,0.9,1,4.611,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3469,10,10,1,1,6.066,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3610,10,10,1,1,7.322,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3610,10,10,1,1,7.321,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3610,10,10,0,0.2,3.395,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3610,10,10,0.1,0.4,4.407,0,
+tree-1m-v2,flat,group math,level,0.204786,in,3611,10,10,1,1,7.129,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,3611,10,10,1,1,7.316,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,3611,10,10,0.8,1,4.509,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,3611,10,10,0.9,1,5.25,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3644,10,10,0.7,1,7.503,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3644,10,10,0.7,1,7.316,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3644,10,10,0.9,1,4.542,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3644,10,10,0.9,1,5.543,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3716,10,10,1,1,7.072,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3716,10,10,1,1,7.195,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3716,10,10,1,1,4.193,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3716,10,10,1,1,5.438,0,
+tree-1m-v2,flat,group math,level,0.204786,in,3836,10,10,1,1,7.423,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,3836,10,10,1,1,7.413,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,3836,10,10,1,1,4.722,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,3836,10,10,1,1,5.793,0,
+tree-1m-v2,flat,group math,level,0.204786,in,3853,10,10,0.8,1,7.574,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,3853,10,10,0.8,1,7.255,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,3853,10,10,0.9,1,4.529,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,3853,10,10,0.9,1,5.642,0,
+tree-1m-v2,flat,group math,level,0.204786,out,3854,10,10,0.9,1,6.851,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,out,3854,10,10,0.9,1,6.965,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,out,3854,10,10,0.9,1,4.275,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,out,3854,10,10,1,1,5.495,0,
+tree-1m-v2,flat,group math,level,0.204786,in,3899,10,10,1,1,7.303,0,runs
+tree-1m-v2,leaves,group math,level,0.204786,in,3899,10,10,1,1,7.036,0,runs
+tree-1m-v2,pdb@100,group math,level,0.204786,in,3899,10,10,0.9,1,4.106,0,
+tree-1m-v2,pdb@200,group math,level,0.204786,in,3899,10,10,0.9,1,4.499,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,125,10,10,1,1,16.795,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,125,10,10,0.9,1,9.784,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,125,10,10,0.8,1,45.002,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,125,10,10,0.9,1,45.068,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,235,10,10,1,1,16.31,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,235,10,10,1,1,8.946,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,235,10,10,1,1,45.344,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,235,10,10,1,1,44.45,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,244,10,10,1,1,15.652,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,244,10,10,1,1,7.007,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,244,10,10,0.9,1,44.156,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,244,10,10,0.9,1,44.179,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,387,10,10,1,1,15.936,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,387,10,10,0.9,1,12.267,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,387,10,10,0.9,1,45.075,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,387,10,10,1,1,44.703,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,470,10,10,1,1,15.973,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,470,10,10,1,1,8.965,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,470,10,10,1,1,43.809,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,470,10,10,1,1,44.207,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,803,10,10,1,1,16.519,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,803,10,10,1,1,18.802,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,803,10,10,0.8,1,44.058,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,803,10,10,0.9,1,44.885,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1142,10,10,1,1,15.866,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1142,10,10,1,1,13.584,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1142,10,10,0.6,0.9,44.711,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1142,10,10,0.6,0.9,44.608,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1148,10,10,0.9,1,16.168,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1148,10,10,1,1,9.086,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1148,10,10,0.6,1,44.843,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1148,10,10,0.9,1,45.517,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1225,10,10,0.9,1,16.892,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1225,10,10,0.9,1,26.318,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1225,10,10,0.6,1,44.799,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1225,10,10,0.6,1,46.244,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,1244,10,10,1,1,15.241,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,1244,10,10,0.9,1,9.609,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,1244,10,10,0.7,1,44.819,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,1244,10,10,0.9,1,44.789,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,1381,10,10,0.9,1,16.514,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,1381,10,10,1,1,9.01,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,1381,10,10,1,1,44.179,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,1381,10,10,1,1,44.74,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1424,10,10,1,1,16.345,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1424,10,10,1,1,8.21,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1424,10,10,1,1,44.27,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1424,10,10,1,1,44.654,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,1481,10,10,0.9,1,15.995,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,1481,10,10,0.9,1,9.578,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,1481,10,10,1,1,44.662,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,1481,10,10,1,1,46.017,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1633,10,10,0.9,1,15.903,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1633,10,10,0.9,1,26.075,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1633,10,10,0.7,1,43.743,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1633,10,10,0.9,1,44.983,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1670,10,10,0.8,1,16.999,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1670,10,10,0.3,0.7,11.399,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1670,10,10,0.3,0.6,48.559,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1670,10,10,0.3,0.7,48.2,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1794,10,10,0.6,1,16.625,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1794,10,10,0.5,1,14.601,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1794,10,10,0.4,1,44.263,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1794,10,10,0.5,1,45.003,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1804,10,10,1,1,15.756,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1804,10,10,1,1,11.143,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1804,10,10,0.9,1,44.516,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1804,10,10,1,1,44.839,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,1810,10,10,0.9,1,15.414,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,1810,10,10,1,1,8.167,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,1810,10,10,1,1,44.347,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,1810,10,10,1,1,45.057,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,1931,10,10,0.7,1,15.226,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,1931,10,10,1,1,10.3,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,1931,10,10,1,1,44.402,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,1931,10,10,1,1,44.544,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,1969,10,10,1,1,15.592,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,1969,10,10,1,1,7.83,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,1969,10,10,1,1,44.206,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,1969,10,10,1,1,44.583,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1985,10,10,1,1,16.474,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1985,10,10,1,1,13.407,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1985,10,10,0.4,0.5,47.299,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1985,10,10,0.5,1,45.442,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,1995,10,10,1,1,16.239,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,1995,10,10,1,1,18.731,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,1995,10,10,0.3,1,44.17,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,1995,10,10,0.5,1,45.06,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,2240,10,10,1,1,16.478,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,2240,10,10,1,1,9.207,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,2240,10,10,0.9,1,44.206,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,2240,10,10,1,1,45.153,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,2290,10,10,1,1,15.71,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,2290,10,10,0.9,1,7.691,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,2290,10,10,1,1,45.136,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,2290,10,10,1,1,44.469,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,2617,10,10,0.9,1,18.181,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,2617,10,10,0.9,1,37.348,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,2617,10,10,0.5,1,44.893,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,2617,10,10,0.7,1,46.307,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,2679,10,10,1,1,15.889,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,2679,10,10,1,1,7.578,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,2679,10,10,1,1,43.737,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,2679,10,10,1,1,44.471,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,2700,10,10,0.9,1,15.409,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,2700,10,10,0.7,1,9.459,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,2700,10,10,0.7,1,43.449,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,2700,10,10,0.8,1,44.51,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,2701,10,10,1,1,17.662,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,2701,10,10,0.8,1,11.435,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,2701,10,10,1,1,45.79,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,2701,10,10,1,1,49.477,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,2715,10,10,1,1,16.135,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,2715,10,10,1,1,9.611,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,2715,10,10,1,1,44.389,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,2715,10,10,1,1,44.383,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,3026,10,10,0.9,1,17.56,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,3026,10,10,0.9,1,34.541,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,3026,10,10,0.7,1,45.96,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,3026,10,10,0.9,1,46.267,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,3044,10,10,1,1,15.289,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,3044,10,10,1,1,7.385,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,3044,10,10,1,1,43.97,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,3044,10,10,1,1,44.22,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,3258,10,10,1,1,16.951,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,3258,10,10,1,1,18.998,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,3258,10,10,1,1,45.507,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,3258,10,10,1,1,46.354,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,3375,10,10,0.9,1,17.245,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,3375,10,10,0.9,1,19.626,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,3375,10,10,1,1,44.664,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,3375,10,10,1,1,44.464,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,3452,10,10,1,1,15.578,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,3452,10,10,1,1,11.033,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,3452,10,10,0.8,1,44.461,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,3452,10,10,1,1,45.866,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,3454,10,10,1,1,16.255,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,3454,10,10,1,1,8.406,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,3454,10,10,1,1,44.344,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,3454,10,10,1,1,48.395,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,3508,10,10,1,1,16.446,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,3508,10,10,1,1,19.19,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,3508,10,10,0.9,1,44.768,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,3508,10,10,1,1,45.341,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,3532,10,10,1,1,15.639,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,3532,10,10,1,1,7.459,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,3532,10,10,1,1,44.129,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,3532,10,10,1,1,44.463,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,3708,10,10,1,1,16.415,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,3708,10,10,1,1,11.208,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,3708,10,10,0.9,1,44.617,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,3708,10,10,1,1,45.161,0,
+tree-1m-v2,flat,group physics,level,0.567613,in,3726,10,10,1,1,15.909,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,in,3726,10,10,1,1,6.759,0,index
+tree-1m-v2,pdb@100,group physics,level,0.567613,in,3726,10,10,1,1,44.824,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,in,3726,10,10,1,1,44.527,0,
+tree-1m-v2,flat,group physics,level,0.567613,out,3747,10,10,1,1,16.141,0,runs
+tree-1m-v2,leaves,group physics,level,0.567613,out,3747,10,10,1,1,22.996,0,runs
+tree-1m-v2,pdb@100,group physics,level,0.567613,out,3747,10,10,1,1,44.113,0,
+tree-1m-v2,pdb@200,group physics,level,0.567613,out,3747,10,10,1,1,44.896,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,145,10,10,1,1,6.648,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,145,10,10,1,1,6.471,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,145,10,10,1,1,8.014,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,145,10,10,1,1,8.59,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,379,10,10,1,1,6.437,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,379,10,10,1,1,6.289,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,379,10,10,0.7,1,8.234,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,379,10,10,0.8,1,8.791,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,474,10,10,1,1,7.205,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,474,10,10,1,1,6.904,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,474,10,10,0.9,1,9.345,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,474,10,10,1,1,10.993,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,483,10,10,1,1,6.511,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,483,10,10,1,1,6.758,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,483,10,10,0.9,1,9.227,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,483,10,10,1,1,10.482,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,486,10,10,1,1,6.792,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,486,10,10,1,1,6.765,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,486,10,10,1,1,8.936,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,486,10,10,1,1,10.145,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,746,10,10,1,1,6.493,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,746,10,10,1,1,6.846,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,746,10,10,1,1,8.825,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,746,10,10,1,1,10.038,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,870,10,10,1,1,6.595,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,870,10,10,1,1,6.91,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,870,10,10,0.4,0.6,8.099,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,870,10,10,0.6,0.9,9.814,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,898,10,10,1,1,6.884,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,898,10,10,1,1,6.61,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,898,10,10,1,1,8.396,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,898,10,10,1,1,9.542,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,930,10,10,1,1,6.815,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,930,10,10,1,1,6.405,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,930,10,10,0.5,1,8.625,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,930,10,10,0.5,1,9.414,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1001,10,10,1,1,6.696,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1001,10,10,1,1,6.947,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1001,10,10,0.9,1,8.405,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1001,10,10,1,1,9.959,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1022,10,10,1,1,7.132,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1022,10,10,1,1,6.508,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1022,10,10,1,1,8.297,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1022,10,10,1,1,8.958,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1094,10,10,1,1,6.791,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1094,10,10,1,1,6.439,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1094,10,10,0.9,1,8.226,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1094,10,10,1,1,9.184,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,1239,10,10,0.9,1,6.599,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,1239,10,10,0.9,1,6.746,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,1239,10,10,1,1,8.182,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,1239,10,10,1,1,9.44,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1288,10,10,1,1,6.685,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1288,10,10,1,1,6.739,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1288,10,10,1,1,8.926,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1288,10,10,1,1,10.451,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1293,10,10,1,1,6.672,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1293,10,10,1,1,6.751,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1293,10,10,1,1,8.266,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1293,10,10,1,1,9.25,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1317,10,10,1,1,6.819,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1317,10,10,1,1,6.726,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1317,10,10,1,1,8.5,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1317,10,10,1,1,9.53,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,1379,10,10,1,1,6.513,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,1379,10,10,1,1,6.48,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,1379,10,10,0.9,1,8.838,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,1379,10,10,1,1,10.352,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1710,10,10,1,1,6.784,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1710,10,10,1,1,6.72,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1710,10,10,1,1,7.928,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1710,10,10,1,1,8.646,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1863,10,10,1,1,6.946,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1863,10,10,1,1,7.081,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1863,10,10,1,1,8.206,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1863,10,10,1,1,8.992,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,1949,10,10,1,1,6.558,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,1949,10,10,1,1,6.847,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,1949,10,10,1,1,7.975,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,1949,10,10,1,1,8.679,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,2021,10,10,1,1,6.363,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,2021,10,10,1,1,7.178,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,2021,10,10,0.7,0.7,8.215,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,2021,10,10,0.8,0.8,9.045,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,2043,10,10,1,1,6.653,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,2043,10,10,1,1,6.73,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,2043,10,10,1,1,9.244,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,2043,10,10,1,1,10.782,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,2075,10,10,1,1,6.457,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,2075,10,10,1,1,6.577,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,2075,10,10,0.3,0.7,8.621,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,2075,10,10,0.5,1,10.09,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,2117,10,10,1,1,6.921,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,2117,10,10,1,1,6.625,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,2117,10,10,1,1,9.249,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,2117,10,10,1,1,10.527,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,2124,10,10,0.9,1,6.595,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,2124,10,10,0.9,1,6.586,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,2124,10,10,0.8,1,9.37,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,2124,10,10,0.8,1,11.077,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,2431,10,10,1,1,6.775,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,2431,10,10,1,1,6.522,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,2431,10,10,0.7,1,8.636,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,2431,10,10,0.8,1,9.35,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,2477,10,10,0.8,1,6.835,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,2477,10,10,0.8,1,6.944,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,2477,10,10,1,1,9.591,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,2477,10,10,1,1,10.891,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,2805,10,10,0.9,1,6.519,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,2805,10,10,0.9,1,7.115,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,2805,10,10,0.7,1,8.765,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,2805,10,10,0.8,1,10.291,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,2902,10,10,0.8,1,6.796,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,2902,10,10,0.8,1,6.904,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,2902,10,10,0.9,1,9.705,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,2902,10,10,1,1,11.082,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,2922,10,10,1,1,6.54,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,2922,10,10,1,1,6.919,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,2922,10,10,0.7,1,8.943,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,2922,10,10,0.9,1,10.646,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,3143,10,10,0.8,1,6.534,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,3143,10,10,0.8,1,6.424,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,3143,10,10,0.4,0.6,8.34,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,3143,10,10,0.5,0.9,9.883,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,3179,10,10,1,1,6.778,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,3179,10,10,1,1,6.584,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,3179,10,10,1,1,9.196,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,3179,10,10,1,1,10.528,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,3183,10,10,0.7,1,6.568,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,3183,10,10,0.7,1,6.749,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,3183,10,10,0.8,1,8.696,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,3183,10,10,0.9,1,9.721,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,3213,10,10,1,1,6.799,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,3213,10,10,1,1,6.534,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,3213,10,10,1,1,8.186,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,3213,10,10,1,1,9.188,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,3228,10,10,1,1,6.862,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,3228,10,10,1,1,6.467,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,3228,10,10,1,1,9.462,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,3228,10,10,1,1,11.062,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,3387,10,10,0.9,1,6.921,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,3387,10,10,0.9,1,6.679,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,3387,10,10,0.9,1,8.547,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,3387,10,10,0.9,1,9.713,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,3751,10,10,1,1,6.688,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,3751,10,10,1,1,6.673,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,3751,10,10,0.6,0.8,8.509,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,3751,10,10,0.6,0.8,9.558,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,3847,10,10,1,1,6.571,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,3847,10,10,1,1,6.759,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,3847,10,10,0.9,1,8.485,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,3847,10,10,1,1,9.196,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,in,3913,10,10,1,1,6.36,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,in,3913,10,10,1,1,6.728,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,in,3913,10,10,1,1,8.196,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,in,3913,10,10,1,1,9.507,0,
+tree-1m-v2,flat,"math, not 3 big",nested,0.158864,out,3995,10,10,0.8,1,6.785,0,runs
+tree-1m-v2,leaves,"math, not 3 big",nested,0.158864,out,3995,10,10,0.8,1,6.656,0,runs
+tree-1m-v2,pdb@100,"math, not 3 big",nested,0.158864,out,3995,10,10,0.3,1,9.74,0,
+tree-1m-v2,pdb@200,"math, not 3 big",nested,0.158864,out,3995,10,10,0.4,1,11.698,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,182,10,10,1,1,12.799,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,182,10,10,1,1,10.088,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,182,10,10,1,1,49.071,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,182,10,10,1,1,49.929,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,277,10,10,1,1,13.007,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,277,10,10,1,1,14.777,0,runs
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,277,10,10,0.8,1,49.202,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,277,10,10,0.9,1,49.829,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,294,10,10,1,1,12.587,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,294,10,10,1,1,8.596,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,294,10,10,0.9,1,49.478,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,294,10,10,0.9,1,50.758,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,342,10,10,1,1,13.058,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,342,10,10,1,1,7.496,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,342,10,10,1,1,49.185,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,342,10,10,1,1,49.854,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,460,10,10,0.8,1,12.673,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,460,10,10,0.8,1,10.937,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,460,10,10,0.7,1,50.033,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,460,10,10,0.7,1,50.611,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,472,10,10,1,1,13.903,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,472,10,10,1,1,7.986,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,472,10,10,1,1,49.366,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,472,10,10,1,1,49.862,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,580,10,10,1,1,13.317,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,580,10,10,1,1,8.688,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,580,10,10,1,1,49.417,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,580,10,10,1,1,50.9,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,816,10,10,1,1,12.335,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,816,10,10,1,1,7.931,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,816,10,10,1,1,49.425,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,816,10,10,1,1,50.042,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,875,10,10,1,1,12.585,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,875,10,10,1,1,7.953,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,875,10,10,1,1,49.076,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,875,10,10,1,1,49.87,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,944,10,10,1,1,11.937,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,944,10,10,1,1,14.836,0,runs
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,944,10,10,1,1,48.902,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,944,10,10,1,1,49.792,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,1011,10,10,1,1,12.485,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,1011,10,10,1,1,9.192,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,1011,10,10,0.9,1,49.613,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,1011,10,10,1,1,50.641,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,1044,10,10,1,1,12.734,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,1044,10,10,1,1,9.733,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,1044,10,10,0.2,0.2,52.25,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,1044,10,10,0.6,0.7,50.702,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,1107,10,10,1,1,13.065,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,1107,10,10,1,1,8.625,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,1107,10,10,1,1,49.647,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,1107,10,10,1,1,49.793,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,1156,10,10,1,1,12.935,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,1156,10,10,0.9,1,11.395,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,1156,10,10,0.8,1,49.496,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,1156,10,10,0.9,1,50.415,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,1172,10,10,0.9,1,12.501,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,1172,10,10,1,1,10.188,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,1172,10,10,1,1,49.943,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,1172,10,10,1,1,50.139,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,1191,10,10,1,1,12.82,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,1191,10,10,1,1,10.009,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,1191,10,10,1,1,49.881,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,1191,10,10,1,1,49.746,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,1425,10,10,0.9,1,12.909,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,1425,10,10,0.8,1,12.738,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,1425,10,10,0.9,1,49.09,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,1425,10,10,1,1,49.927,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,1520,10,10,1,1,12.783,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,1520,10,10,1,1,9.37,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,1520,10,10,0.9,1,49.541,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,1520,10,10,0.9,1,50.756,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,1993,10,10,0.9,1,12.604,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,1993,10,10,0.7,1,14.395,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,1993,10,10,0.4,1,49.51,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,1993,10,10,0.6,1,50.568,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,2104,10,10,1,1,12.927,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,2104,10,10,1,1,21.993,0,runs
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,2104,10,10,1,1,49.296,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,2104,10,10,1,1,50.062,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,2189,10,10,1,1,13.087,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,2189,10,10,1,1,7.974,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,2189,10,10,1,1,49.654,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,2189,10,10,1,1,50.31,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,2197,10,10,1,1,12.405,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,2197,10,10,1,1,8.926,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,2197,10,10,1,1,49.497,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,2197,10,10,1,1,50.161,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,2260,10,10,1,1,12.384,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,2260,10,10,1,1,10.897,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,2260,10,10,1,1,49.373,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,2260,10,10,1,1,50.035,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,2336,10,10,1,1,12.399,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,2336,10,10,1,1,8.748,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,2336,10,10,0.9,1,49.131,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,2336,10,10,0.9,1,49.895,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,2355,10,10,0.8,1,13.195,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,2355,10,10,0.8,1,15.567,0,runs
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,2355,10,10,0.5,0.8,49.631,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,2355,10,10,0.8,1,50.476,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,2673,10,10,1,1,12.835,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,2673,10,10,1,1,9.105,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,2673,10,10,1,1,49.351,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,2673,10,10,1,1,49.757,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,2757,10,10,1,1,12.907,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,2757,10,10,1,1,7.857,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,2757,10,10,1,1,48.948,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,2757,10,10,1,1,49.405,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,2900,10,10,0.9,1,12.738,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,2900,10,10,1,1,8.904,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,2900,10,10,1,1,50.195,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,2900,10,10,1,1,49.699,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,2902,10,10,1,1,12.452,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,2902,10,10,1,1,9.557,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,2902,10,10,0.9,1,49.205,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,2902,10,10,1,1,49.835,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,2916,10,10,0.7,1,12.728,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,2916,10,10,0.9,1,10.039,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,2916,10,10,0.9,1,49.567,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,2916,10,10,0.9,1,50.462,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,2927,10,10,1,1,12.901,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,2927,10,10,1,1,9.763,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,2927,10,10,0.9,1,49.396,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,2927,10,10,1,1,49.849,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,3235,10,10,0.9,1,13.201,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,3235,10,10,1,1,11.823,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,3235,10,10,0.9,1,52.308,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,3235,10,10,0.9,1,51.713,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,3245,10,10,1,1,12.529,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,3245,10,10,1,1,10.654,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,3245,10,10,0.1,0.1,49.142,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,3245,10,10,0.2,0.2,50.196,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,3664,10,10,1,1,12.855,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,3664,10,10,1,1,7.055,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,3664,10,10,1,1,49.28,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,3664,10,10,1,1,49.652,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,3693,10,10,1,1,13.447,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,3693,10,10,0.9,1,8.887,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,3693,10,10,1,1,49.877,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,3693,10,10,1,1,49.964,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,3792,10,10,0.9,1,12.305,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,3792,10,10,0.8,0.8,9.985,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,3792,10,10,0.6,0.8,49.771,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,3792,10,10,0.6,0.8,50.7,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,3865,10,10,1,1,12.771,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,3865,10,10,1,1,20.911,0,runs
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,3865,10,10,1,1,49.422,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,3865,10,10,1,1,49.9,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,3874,10,10,1,1,13.235,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,3874,10,10,1,1,11.35,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,3874,10,10,0.3,0.6,49.383,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,3874,10,10,0.9,1,50.508,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,in,3934,10,10,1,1,13.038,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,in,3934,10,10,1,1,8.672,0,index
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,in,3934,10,10,1,1,49.068,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,in,3934,10,10,1,1,49.807,0,
+tree-1m-v2,flat,"physics, not astro, but galaxies",nested,0.457631,out,3958,10,10,1,1,12.559,0,runs
+tree-1m-v2,leaves,"physics, not astro, but galaxies",nested,0.457631,out,3958,10,10,1,1,14.667,0,runs
+tree-1m-v2,pdb@100,"physics, not astro, but galaxies",nested,0.457631,out,3958,10,10,1,1,49.321,0,
+tree-1m-v2,pdb@200,"physics, not astro, but galaxies",nested,0.457631,out,3958,10,10,1,1,49.695,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,71,10,10,1,1,4.332,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,71,10,10,1,1,4.545,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,71,10,10,1,1,8.196,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,71,10,10,1,1,10.485,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,96,10,10,1,1,4.279,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,96,10,10,1,1,4.529,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,96,10,10,0.9,1,4.622,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,96,10,10,0.9,1,5.888,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,170,10,10,1,1,4.202,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,170,10,10,1,1,4.542,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,170,10,10,1,1,4.423,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,170,10,10,1,1,6.646,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,403,10,10,1,1,4.435,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,403,10,10,1,1,4.725,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,403,10,10,1,1,4.428,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,403,10,10,1,1,5.542,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,576,10,10,1,1,4.4,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,576,10,10,1,1,4.419,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,576,10,10,0.9,1,4.839,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,576,10,10,1,1,6.165,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,595,10,10,0.8,1,4.296,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,595,10,10,0.8,1,4.163,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,595,10,10,0.4,0.9,5.385,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,595,10,10,0.4,1,7.909,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,675,10,10,1,1,4.266,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,675,10,10,1,1,4.253,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,675,10,10,1,1,4.521,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,675,10,10,1,1,6.013,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,729,10,10,1,1,4.671,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,729,10,10,1,1,4.548,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,729,10,10,0.6,1,5.99,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,729,10,10,1,1,8.445,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1143,10,10,1,1,3.973,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1143,10,10,1,1,4.405,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1143,10,10,1,1,4.43,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1143,10,10,1,1,6.386,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1201,10,10,1,1,4.28,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1201,10,10,1,1,4.487,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1201,10,10,0.6,1,5.579,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1201,10,10,0.7,1,7.965,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1259,10,10,1,1,4.144,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1259,10,10,1,1,3.874,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1259,10,10,1,1,5.702,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1259,10,10,1,1,7.707,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1363,10,10,1,1,3.99,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1363,10,10,1,1,4.447,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1363,10,10,0.9,1,5.183,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1363,10,10,1,1,7.208,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1369,10,10,1,1,4.42,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1369,10,10,1,1,4.397,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1369,10,10,1,1,5.024,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1369,10,10,1,1,5.858,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1479,10,10,1,1,4.389,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1479,10,10,1,1,4.33,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1479,10,10,0.9,1,5.039,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1479,10,10,1,1,6.855,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1563,10,10,1,1,4.39,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1563,10,10,1,1,4.092,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1563,10,10,0.6,1,4.919,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1563,10,10,0.8,1,7.343,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1578,10,10,1,1,4.367,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1578,10,10,1,1,4.585,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1578,10,10,1,1,8.356,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1578,10,10,1,1,12.244,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1627,10,10,1,1,4.57,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1627,10,10,1,1,4.361,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1627,10,10,1,1,4.953,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1627,10,10,1,1,6.805,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1628,10,10,1,1,4.684,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1628,10,10,1,1,4.659,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1628,10,10,0.8,1,5.434,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1628,10,10,0.8,1,8.031,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1758,10,10,1,1,4.646,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1758,10,10,1,1,4.478,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1758,10,10,1,1,4.412,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,1758,10,10,1,1,5.33,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1880,10,10,0.9,1,4.834,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1880,10,10,0.9,1,4.517,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1880,10,10,0.4,0.6,5.574,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,1880,10,10,0.6,0.8,8.252,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2005,10,10,0.9,1,4.416,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2005,10,10,0.9,1,4.175,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2005,10,10,0.9,1,5.73,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2005,10,10,0.9,1,7.762,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2035,10,10,0.8,1,4.43,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2035,10,10,0.8,1,4.216,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2035,10,10,0.3,0.9,5.293,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2035,10,10,0.5,1,7.695,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2037,10,10,1,1,4.384,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2037,10,10,1,1,4.179,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2037,10,10,0.5,0.6,5.047,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2037,10,10,0.8,0.9,6.834,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2117,10,10,1,1,4.272,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2117,10,10,1,1,4.19,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2117,10,10,1,1,5.989,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2117,10,10,1,1,7.636,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2387,10,10,1,1,4.32,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2387,10,10,1,1,4.443,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2387,10,10,1,1,4.425,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2387,10,10,1,1,5.853,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2505,10,10,1,1,4.645,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2505,10,10,1,1,4.557,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2505,10,10,1,1,6.922,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2505,10,10,1,1,9.188,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2633,10,10,1,1,4.496,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2633,10,10,1,1,4.969,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2633,10,10,0.9,1,4.813,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2633,10,10,0.9,1,6.346,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2776,10,10,1,1,4.467,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2776,10,10,1,1,4.493,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2776,10,10,1,1,4.107,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2776,10,10,1,1,5.485,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2817,10,10,1,1,4.352,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2817,10,10,1,1,4.546,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2817,10,10,0.6,0.8,4.944,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2817,10,10,0.8,1,7.221,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2914,10,10,1,1,4.317,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2914,10,10,1,1,4.453,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2914,10,10,1,1,5.596,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,2914,10,10,1,1,6.95,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2959,10,10,1,1,4.172,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2959,10,10,1,1,4.152,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2959,10,10,1,1,5.13,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,2959,10,10,1,1,6.277,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3205,10,10,0.8,1,4.029,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3205,10,10,0.8,1,4.162,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3205,10,10,0.5,1,5.511,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3205,10,10,0.6,1,7.68,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3437,10,10,0.9,1,4.477,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3437,10,10,0.9,1,4.49,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3437,10,10,1,1,5.474,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3437,10,10,1,1,8.138,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3441,10,10,1,1,4.32,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3441,10,10,1,1,4.438,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3441,10,10,1,1,4.476,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3441,10,10,1,1,5.786,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3513,10,10,1,1,4.51,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3513,10,10,1,1,4.47,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3513,10,10,0.9,1,4.903,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3513,10,10,1,1,6.1,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3519,10,10,1,1,4.12,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3519,10,10,1,1,4.386,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3519,10,10,1,1,4.624,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3519,10,10,1,1,5.964,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3611,10,10,0.9,1,4.509,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3611,10,10,0.9,1,4.201,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3611,10,10,0.9,1,5.625,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3611,10,10,0.9,1,8.365,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3688,10,10,1,1,4.159,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3688,10,10,1,1,4.579,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3688,10,10,1,1,4.733,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,in,3688,10,10,1,1,5.805,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3871,10,10,0.9,1,4.127,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3871,10,10,0.9,1,4.246,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3871,10,10,0.7,1,5.532,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3871,10,10,0.7,1,7.214,0,
+tree-1m-v2,flat,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3962,10,10,1,1,4.283,0,runs
+tree-1m-v2,leaves,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3962,10,10,1,1,4.353,0,runs
+tree-1m-v2,pdb@100,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3962,10,10,1,1,7.087,0,
+tree-1m-v2,pdb@200,"stat and q-bio less one, plus cs.LG",nested,0.054057,out,3962,10,10,1,1,9.913,0,

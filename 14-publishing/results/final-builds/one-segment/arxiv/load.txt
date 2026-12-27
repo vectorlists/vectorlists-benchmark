@@ -1,0 +1,15 @@
+lists:12000:200:2           1 clients   1941.6 questions/s  median   0.53 ms  95th   0.76  99th   0.84  found 0.985
+lists:16000:300:3           1 clients   1650.3 questions/s  median   0.62 ms  95th   0.91  99th   1.00  found 0.992
+qdrant:64:x2                1 clients    916.1 questions/s  median   1.00 ms  95th   1.29  99th   1.46  found 0.930
+qdrant:128:x2               1 clients    732.5 questions/s  median   1.31 ms  95th   1.76  99th   1.94  found 0.960
+qdrant:256:x2               1 clients    564.4 questions/s  median   1.78 ms  95th   2.53  99th   2.82  found 0.976
+lists:12000:200:2           4 clients   7814.3 questions/s  median   0.48 ms  95th   0.71  99th   0.78  found 0.985
+lists:16000:300:3           4 clients   6540.7 questions/s  median   0.58 ms  95th   0.87  99th   0.95  found 0.992
+qdrant:64:x2                4 clients   2650.9 questions/s  median   1.33 ms  95th   2.19  99th   2.68  found 0.933
+qdrant:128:x2               4 clients   2110.5 questions/s  median   1.69 ms  95th   2.91  99th   3.58  found 0.962
+qdrant:256:x2               4 clients   1605.2 questions/s  median   2.27 ms  95th   4.09  99th   5.11  found 0.977
+lists:12000:200:2           8 clients   7043.5 questions/s  median   1.04 ms  95th   1.68  99th   2.11  found 0.985
+lists:16000:300:3           8 clients   6125.1 questions/s  median   1.18 ms  95th   2.07  99th   2.54  found 0.992
+qdrant:64:x2                8 clients   3383.8 questions/s  median   2.07 ms  95th   3.95  99th   4.99  found 0.933
+qdrant:128:x2               8 clients   2753.2 questions/s  median   2.60 ms  95th   4.89  99th   6.12  found 0.962
+qdrant:256:x2               8 clients   2094.8 questions/s  median   3.45 ms  95th   6.73  99th   8.45  found 0.978

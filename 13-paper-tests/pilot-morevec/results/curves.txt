@@ -1,0 +1,15 @@
+411 questions 76 s
+stock 100                          mean   16.9 ms, 95th   64.6 | exact 0.855, lists at 0.95 or more  7 of 23, lowest list 0.745 | within 2% 0.9942, short 0
+stock 200                          mean   18.3 ms, 95th   68.8 | exact 0.881, lists at 0.95 or more  7 of 23, lowest list 0.805 | within 2% 0.9981, short 0
+stock 400                          mean   21.9 ms, 95th   67.5 | exact 0.909, lists at 0.95 or more  7 of 23, lowest list 0.825 | within 2% 0.9995, short 0
+stock 1000                         mean   31.7 ms, 95th   76.4 | exact 0.939, lists at 0.95 or more 12 of 23, lowest list 0.860 | within 2% 1.0000, short 0
+runs 300                           mean    7.4 ms, 95th   28.2 | exact 0.953, lists at 0.95 or more 14 of 23, lowest list 0.855 | within 2% 1.0000, short 0
+runs 600                           mean    8.9 ms, 95th   32.6 | exact 0.980, lists at 0.95 or more 21 of 23, lowest list 0.920 | within 2% 1.0000, short 0
+runs 1000                          mean   10.7 ms, 95th   33.3 | exact 0.989, lists at 0.95 or more 23 of 23, lowest list 0.955 | within 2% 1.0000, short 0
+runs 2000                          mean   16.1 ms, 95th   42.8 | exact 0.996, lists at 0.95 or more 23 of 23, lowest list 0.975 | within 2% 1.0000, short 0
+movie_runs 300                     mean   22.9 ms, 95th   72.6 | exact 0.952, lists at 0.95 or more 14 of 23, lowest list 0.855 | within 2% 1.0000, short 0
+movie_runs 1000                    mean   25.5 ms, 95th   76.0 | exact 0.989, lists at 0.95 or more 23 of 23, lowest list 0.955 | within 2% 1.0000, short 0
+runs 300, HNSW 400 above 300,000   mean    5.3 ms, 95th   14.5 | exact 0.951, lists at 0.95 or more 14 of 23, lowest list 0.855 | within 2% 1.0000, short 0
+runs 600, HNSW 400 above 300,000   mean    6.2 ms, 95th   14.6 | exact 0.967, lists at 0.95 or more 18 of 23, lowest list 0.855 | within 2% 1.0000, short 0
+runs 1000, HNSW 400 above 300,000  mean    7.4 ms, 95th   14.5 | exact 0.972, lists at 0.95 or more 18 of 23, lowest list 0.855 | within 2% 1.0000, short 0
+runs 2000, HNSW 400 above 300,000  mean   10.6 ms, 95th   16.8 | exact 0.975, lists at 0.95 or more 18 of 23, lowest list 0.855 | within 2% 1.0000, short 0

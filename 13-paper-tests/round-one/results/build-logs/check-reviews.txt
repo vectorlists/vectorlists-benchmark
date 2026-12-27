@@ -1,0 +1,12 @@
+the condition              23 of 23 lists agree with the truth 
+list_sizes                 23 of 23 lists agree with the truth 
+acl_int                    23 of 23 lists agree with the truth 
+packed runs                23 of 23 lists agree with the truth 
+packed runs with plain codes 23 of 23 lists agree with the truth 
+codes 12                   23 of 23 lists agree with the truth 
+coded ids                  23 of 23 lists agree with the truth 
+1-bit codes                23 of 23 lists agree with the truth 
+codes 24                   23 of 23 lists agree with the truth 
+codes 32                   23 of 23 lists agree with the truth 
+kit                        23 of 23 lists agree with the truth 
+parent                     23 of 23 lists agree with the truth 

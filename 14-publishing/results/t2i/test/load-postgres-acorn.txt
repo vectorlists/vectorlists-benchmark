@@ -1,0 +1,2 @@
+      3 s  rows loaded: 1000000 size 933462016
+      6 s  memberships loaded: 9968693 size 585416704

@@ -1,0 +1,22 @@
+t2i, 100 answers: 520 questions, 3 passes per system; fixed work 24.4 ms (22.4 to 25.9); answers that changed between passes: 0
+lists:16000:1000:2            0.86 ms  passes   0.85 to   0.92  first pass   0.86  found 0.947  lowest list 0.848
+lists:16000:1000:3            0.91 ms  passes   0.88 to   0.93  first pass   0.93  found 0.949  lowest list 0.848
+lists:16000:3000:2            1.18 ms  passes   1.09 to   1.22  first pass   1.22  found 0.978  lowest list 0.936
+lists:16000:3000:3            1.35 ms  passes   1.28 to   1.38  first pass   1.38  found 0.982  lowest list 0.939
+lists:32000:1000:2            1.03 ms  passes   1.03 to   1.05  first pass   1.03  found 0.946  lowest list 0.839
+lists:32000:1000:3            1.09 ms  passes   1.07 to   1.12  first pass   1.12  found 0.948  lowest list 0.839
+lists:32000:3000:2            1.35 ms  passes   1.28 to   1.45  first pass   1.45  found 0.983  lowest list 0.946
+lists:32000:3000:3            1.62 ms  passes   1.50 to   1.72  first pass   1.72  found 0.988  lowest list 0.949
+lists:64000:1000:2            1.33 ms  passes   1.33 to   1.35  first pass   1.33  found 0.943  lowest list 0.834
+lists:64000:1000:3            1.36 ms  passes   1.35 to   1.39  first pass   1.35  found 0.945  lowest list 0.834
+lists:64000:3000:2            1.69 ms  passes   1.64 to   1.77  first pass   1.71  found 0.984  lowest list 0.947
+lists:64000:3000:3            1.81 ms  passes   1.78 to   1.94  first pass   1.78  found 0.988  lowest list 0.950
+lists:128000:1000:2           1.64 ms  passes   1.62 to   1.69  first pass   1.67  found 0.941  lowest list 0.829
+lists:128000:1000:3           1.75 ms  passes   1.60 to   1.81  first pass   1.77  found 0.943  lowest list 0.829
+lists:128000:3000:2           2.10 ms  passes   2.03 to   2.17  first pass   2.17  found 0.983  lowest list 0.942
+lists:128000:3000:3           2.24 ms  passes   2.21 to   2.32  first pass   2.21  found 0.987  lowest list 0.944
+lists:64000:6000:3            2.31 ms  passes   2.25 to   2.36  first pass   2.36  found 0.995  lowest list 0.979
+lists:128000:6000:3           2.77 ms  passes   2.65 to   2.81  first pass   2.79  found 0.995  lowest list 0.979
+lists:128000:12000:3          3.18 ms  passes   3.11 to   3.23  first pass   3.23  found 0.999  lowest list 0.991
+lists:256000:12000:3          3.98 ms  passes   3.93 to   4.07  first pass   4.07  found 0.998  lowest list 0.991
+lists:256000:24000:3          5.06 ms  passes   4.92 to   5.18  first pass   5.18  found 0.999  lowest list 0.996

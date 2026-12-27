@@ -1,0 +1,12 @@
+arxiv, 1000 groups, 550 questions on lists of 10% of the rows and more (62 s)
+  members to read, same number for every question, to meet this share of the exact ten   0.95     0.97     0.99
+  ranked by group centre                 10 to 30%, inside     125 questions, list   173500:    16800    21883    43681
+  ranked by group centre                 10 to 30%, outside    125 questions, list   173500:    19370    29088    59256
+  ranked by group centre                 over 30%, inside      150 questions, list   601340:    32200    50361   113571
+  ranked by group centre                 over 30%, outside     150 questions, list   601340:    31552    48355   123193
+  ranked by group centre                 all                   550 questions, list   406868:    22791    39459    87194
+  ranked by mean of the list's members   10 to 30%, inside     125 questions, list   173500:    16462    26816    51396
+  ranked by mean of the list's members   10 to 30%, outside    125 questions, list   173500:    20173    34928    69721
+  ranked by mean of the list's members   over 30%, inside      150 questions, list   601340:    30917    55750   104701
+  ranked by mean of the list's members   over 30%, outside     150 questions, list   601340:    35645    60473   115904
+  ranked by mean of the list's members   all                   550 questions, list   406868:    24721    41941    85439

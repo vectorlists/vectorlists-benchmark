@@ -1,0 +1,9 @@
+step,n,ms,note
+"insert 2,000 rows, trigger on",2000,7687.659,ids 250000 to 251999
+"insert 2,000 rows, trigger off",2000,7360.031,ids 252000 to 253999
+"backfill loose rows for 2,000 table rows",9313,43.716,one statement
+"insert 16,000 rows, trigger on",16000,59518.104,ids 254000 to 269999
+fold,93262,619.353,loose rows packed
+"move rows to another folder, trigger on",2000,4576.305,"1,000 cs.LG to math.AG and 1,000 back"
+"delete rows, trigger on",2000,72.676,"from cs.CL, hep-th, astro-ph.GA"
+repack the touched values,9,851.498,values rebuilt from the main table

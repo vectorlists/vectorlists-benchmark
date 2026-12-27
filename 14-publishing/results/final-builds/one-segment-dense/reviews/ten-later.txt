@@ -1,0 +1,12 @@
+reviews, 10 answers: 640 questions, 5 passes per system; fixed work 24.6 ms (23.0 to 26.2); answers that changed between passes: 0
+lists:16000:200:2             0.70 ms  passes   0.67 to   0.76  first pass   0.69  found 0.965  lowest list 0.865
+lists:24000:300:2             0.83 ms  passes   0.77 to   0.88  first pass   0.77  found 0.975  lowest list 0.890
+lists:32000:300:3             0.92 ms  passes   0.89 to   0.97  first pass   0.89  found 0.986  lowest list 0.905
+lists:48000:400:3             1.14 ms  passes   1.07 to   1.18  first pass   1.07  found 0.991  lowest list 0.920
+lists:64000:500:3             1.28 ms  passes   1.22 to   1.32  first pass   1.22  found 0.994  lowest list 0.930
+qdrant:16:x2                  1.05 ms  passes   0.99 to   1.23  first pass   0.99  found 0.837  lowest list 0.520
+qdrant:32:x2                  1.20 ms  passes   1.14 to   1.30  first pass   1.14  found 0.880  lowest list 0.605
+qdrant:64:x2                  1.62 ms  passes   1.53 to   1.70  first pass   1.53  found 0.927  lowest list 0.690
+qdrant:128:x2                 2.45 ms  passes   2.19 to   2.67  first pass   2.19  found 0.958  lowest list 0.785
+qdrant:256:x2                 3.77 ms  passes   3.44 to   4.04  first pass   3.44  found 0.974  lowest list 0.870
+qdrant:512:x2                 5.88 ms  passes   5.54 to   6.21  first pass   5.54  found 0.985  lowest list 0.915

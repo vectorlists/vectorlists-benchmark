@@ -1,0 +1,16 @@
+list 10 allows 317263 reviews
+no policy: the join written in the query                          11.4 ms, 10 rows, not allowed 0; join scan: yes, its vector index: yes
+policy IN (list), plain question                                3452.8 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+policy EXISTS (list), plain question                            3698.2 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+policy IN (list), user number written out                       3069.5 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+policy = ANY (ARRAY(list)), plain question                        41.7 ms, 10 rows, not allowed 0; join scan: no, its vector index: yes
+policy EXISTS (list), and the join written in the query too     3422.8 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+policy EXISTS (list), packed runs per parent in the query         67.5 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+list 6 allows 40520 reviews
+no policy: the join written in the query                          17.2 ms, 10 rows, not allowed 0; join scan: yes, its vector index: yes
+policy IN (list), plain question                                3395.6 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+policy EXISTS (list), plain question                            2834.9 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+policy IN (list), user number written out                       2944.9 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+policy = ANY (ARRAY(list)), plain question                        14.6 ms, 10 rows, not allowed 0; join scan: no, its vector index: yes
+policy EXISTS (list), and the join written in the query too     3291.8 ms, 10 rows, not allowed 0; join scan: no, its vector index: no
+policy EXISTS (list), packed runs per parent in the query         11.1 ms, 10 rows, not allowed 0; join scan: no, its vector index: no

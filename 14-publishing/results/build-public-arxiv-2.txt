@@ -1,0 +1,19 @@
+-- arXiv, 1,000,000 rows, 384 dimensions, 29 lists, 5,064,613 memberships, four more rounds of training; Qdrant was re-indexing on 3 of the 4 cores
+WARNING:  packedlists: public.acl has no index that starts with doc_id; a changed vector will read the whole table to find its lists
+ create_index 
+--------------
+ 
+(1 row)
+
+Time: 352657.899 ms (05:52.658)
+  name   | row_table | list_table | key_column | metric | dims | groups | synced | auto_maintain | copy_upto | lists | members | folded | waiting |  size  
+---------+-----------+------------+------------+--------+------+--------+--------+---------------+-----------+-------+---------+--------+---------+--------
+ arx_acl | arxiv     | acl        | principal  | cosine |  384 |  15625 | t      | t             |      5000 |    29 | 5064613 |      0 |       0 | 909 MB
+(1 row)
+
+Time: 6.991 ms
+ wrong | moved 
+-------+-------
+     0 |     0
+(1 row)
+

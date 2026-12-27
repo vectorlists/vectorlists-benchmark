@@ -1,0 +1,15 @@
+--- 05-cellmap/extension/cellmap_am.c
++++ 05-cellmap/extension/cellmap_am.c
+@@ -46,7 +46,11 @@
+ 	if (vec->dim != m->dim)
+ 		ereport(ERROR, (errcode(ERRCODE_DATA_EXCEPTION),
+ 						errmsg("different vector dimensions %d and %d", vec->dim, m->dim)));
+-	memcpy(out, vec->x, sizeof(float) * m->dim);
++	if (VARSIZE_ANY_EXHDR(vec) == 2 * sizeof(int16) + sizeof(_Float16) * m->dim)	/* halfvec: same header, half floats */
++		for (int i = 0; i < m->dim; i++)
++			out[i] = ((_Float16 *) vec->x)[i];
++	else
++		memcpy(out, vec->x, sizeof(float) * m->dim);
+ 	if ((Pointer) vec != DatumGetPointer(v))
+ 		pfree(vec);
+ 	if (!m->cosine)

@@ -1,0 +1,4 @@
+384 dimensions, 40064 members in 313 pages of 128: one 0.305 ms (7.6 ns a member), block32 0.077 ms (1.9 ns), block64 0.067 ms (1.7 ns)   [19 61 -14]
+384 dimensions, 400000 members in 3125 pages of 128: one 3.447 ms (8.6 ns a member), block32 1.297 ms (3.2 ns), block64 1.184 ms (3.0 ns)   [57 9 -96]
+768 dimensions, 40000 members in 625 pages of 64: one 0.377 ms (9.4 ns a member), block32 0.177 ms (4.4 ns), block64 0.157 ms (3.9 ns)   [39 39 42]
+768 dimensions, 400000 members in 6250 pages of 64: one 7.900 ms (19.7 ns a member), block32 5.622 ms (14.1 ns), block64 5.175 ms (12.9 ns)   [93 39 34]

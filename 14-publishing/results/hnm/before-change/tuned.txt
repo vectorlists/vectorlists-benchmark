@@ -1,0 +1,94 @@
+inside  up to 1%   58 questions  0.90: ours   0.45 ms, Qdrant   0.71 ms, ratio  1.56   ours lists:32000:1000:2 | qdrant-int8 qdrant:16:x2
+inside  up to 1%   58 questions  0.95: ours   0.45 ms, Qdrant   0.71 ms, ratio  1.56   ours lists:32000:1000:2 | qdrant-int8 qdrant:16:x2
+inside  up to 1%   58 questions  0.99: ours   0.45 ms, Qdrant   0.71 ms, ratio  1.56   ours lists:32000:1000:2 | qdrant-int8 qdrant:16:x2
+inside  up to 1%   58 questions  0.99: ours   0.47 ms, Qdrant   0.71 ms, ratio  1.51   ours lists:16000:2000:3 | qdrant-int8 qdrant:16:x2
+inside  1-10%     254 questions  0.90: ours   1.04 ms, Qdrant   0.81 ms, ratio  0.78   ours lists:8000:2000:2 | qdrant-int8 qdrant:16:x2
+inside  1-10%     254 questions  0.95: ours   1.04 ms, Qdrant   0.81 ms, ratio  0.78   ours lists:8000:2000:2 | qdrant-int8 qdrant:16:x2
+inside  1-10%     254 questions  0.99: ours   1.10 ms, Qdrant   0.81 ms, ratio  0.74   ours lists:16000:2000:3 | qdrant-int8 qdrant:16:x2
+inside  1-10%     254 questions  0.99: ours   1.14 ms, Qdrant   0.81 ms, ratio  0.71   ours lists:16000:2000:3 | qdrant-int8 qdrant:16:x2
+inside  10-30%     90 questions  0.90: ours   2.21 ms, Qdrant   0.86 ms, ratio  0.39   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+inside  10-30%     90 questions  0.95: ours   2.21 ms, Qdrant   0.86 ms, ratio  0.39   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+inside  10-30%     90 questions  0.99: ours   2.34 ms, Qdrant   0.86 ms, ratio  0.37   ours lists:8000:300:3 | qdrant-int8 qdrant:16:x2
+inside  10-30%     90 questions  0.99: ours    nan ms, Qdrant   0.86 ms, ratio   nan   most: 0.993 (ours lists:8000:1000:3) | qdrant-int8 qdrant:16:x2
+inside  over 30%   30 questions  0.90: ours   2.26 ms, Qdrant   0.87 ms, ratio  0.38   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+inside  over 30%   30 questions  0.95: ours   2.26 ms, Qdrant   0.87 ms, ratio  0.38   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+inside  over 30%   30 questions  0.99: ours   2.37 ms, Qdrant   0.93 ms, ratio  0.39   ours lists:8000:300:3 | qdrant-int8 qdrant:32:x2
+inside  over 30%   30 questions  0.99: ours    nan ms, Qdrant   1.03 ms, ratio   nan   most: 0.990 (ours lists:8000:300:3) | qdrant-int8-0-64-800 qdrant:16:x2
+inside  all       432 questions  0.90: ours   1.30 ms, Qdrant   0.81 ms, ratio  0.62   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+inside  all       432 questions  0.95: ours   1.30 ms, Qdrant   0.81 ms, ratio  0.62   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+inside  all       432 questions  0.99: ours   1.36 ms, Qdrant   0.81 ms, ratio  0.60   ours lists:8000:300:3 | qdrant-int8 qdrant:16:x2
+inside  all       432 questions  0.99: ours   1.40 ms, Qdrant   0.81 ms, ratio  0.58   ours lists:8000:300:3 | qdrant-int8 qdrant:16:x2
+outside up to 1%  542 questions  0.90: ours   0.41 ms, Qdrant   0.67 ms, ratio  1.63   ours lists:8000:2000:2 | qdrant-int8 qdrant:16:x2
+outside up to 1%  542 questions  0.95: ours   0.41 ms, Qdrant   0.67 ms, ratio  1.63   ours lists:8000:2000:2 | qdrant-int8 qdrant:16:x2
+outside up to 1%  542 questions  0.99: ours    nan ms, Qdrant   0.67 ms, ratio   nan   most: 0.990 (ours lists:16000:2000:3) | qdrant-int8 qdrant:16:x2
+outside up to 1%  542 questions  0.99: ours    nan ms, Qdrant   0.67 ms, ratio   nan   most: 0.990 (ours lists:16000:2000:3) | qdrant-int8 qdrant:16:x2
+outside 1-10%     346 questions  0.90: ours   0.89 ms, Qdrant   0.84 ms, ratio  0.94   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+outside 1-10%     346 questions  0.95: ours   0.89 ms, Qdrant   0.84 ms, ratio  0.94   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+outside 1-10%     346 questions  0.99: ours    nan ms, Qdrant   1.02 ms, ratio   nan   most: 0.984 (ours lists:64000:300:3) | qdrant-int8-0-64-800 qdrant:32:x2
+outside 1-10%     346 questions  0.99: ours    nan ms, Qdrant   1.04 ms, ratio   nan   most: 0.984 (ours lists:64000:300:3) | qdrant-int8-0-64-800 qdrant:32:x2
+outside 10-30%     90 questions  0.90: ours   2.24 ms, Qdrant   0.92 ms, ratio  0.41   ours lists:8000:1000:2 | qdrant-int8 qdrant:32:x2
+outside 10-30%     90 questions  0.95: ours   2.24 ms, Qdrant   1.08 ms, ratio  0.48   ours lists:8000:1000:2 | qdrant-int8-0-64-800 qdrant:16:x2
+outside 10-30%     90 questions  0.99: ours    nan ms, Qdrant   1.29 ms, ratio   nan   most: 0.982 (ours lists:8000:300:3) | qdrant-int8-1-64-800 qdrant:32:x2
+outside 10-30%     90 questions  0.99: ours    nan ms, Qdrant   1.71 ms, ratio   nan   most: 0.982 (ours lists:8000:300:3) | qdrant-int8-1-64-800 qdrant:64:x2
+outside over 30%   30 questions  0.90: ours   2.27 ms, Qdrant   0.92 ms, ratio  0.41   ours lists:8000:1000:2 | qdrant-int8 qdrant:32:x2
+outside over 30%   30 questions  0.95: ours   2.27 ms, Qdrant   1.19 ms, ratio  0.52   ours lists:8000:1000:2 | qdrant-int8 qdrant:64:x2
+outside over 30%   30 questions  0.99: ours   2.27 ms, Qdrant   3.32 ms, ratio  1.46   ours lists:8000:1000:2 | qdrant-int8-0-64-800 qdrant:256:x2
+outside over 30%   30 questions  0.99: ours   2.56 ms, Qdrant   5.41 ms, ratio  2.11   ours lists:8000:1000:3 | qdrant-int8-0-64-800 qdrant:1024:x2
+outside all      1008 questions  0.90: ours   0.81 ms, Qdrant   0.75 ms, ratio  0.93   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+outside all      1008 questions  0.95: ours   0.81 ms, Qdrant   0.75 ms, ratio  0.93   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+outside all      1008 questions  0.99: ours    nan ms, Qdrant   0.85 ms, ratio   nan   most: 0.987 (ours lists:8000:1000:3) | qdrant-int8-0-64-800 qdrant:16:x2
+outside all      1008 questions  0.99: ours    nan ms, Qdrant   0.87 ms, ratio   nan   most: 0.987 (ours lists:8000:1000:3) | qdrant-int8-0-64-800 qdrant:32:x2
+both    up to 1%  600 questions  0.90: ours   0.41 ms, Qdrant   0.67 ms, ratio  1.62   ours lists:8000:2000:2 | qdrant-int8 qdrant:16:x2
+both    up to 1%  600 questions  0.95: ours   0.41 ms, Qdrant   0.67 ms, ratio  1.62   ours lists:8000:2000:2 | qdrant-int8 qdrant:16:x2
+both    up to 1%  600 questions  0.99: ours   0.46 ms, Qdrant   0.67 ms, ratio  1.44   ours lists:16000:2000:3 | qdrant-int8 qdrant:16:x2
+both    up to 1%  600 questions  0.99: ours    nan ms, Qdrant   0.67 ms, ratio   nan   most: 0.991 (ours lists:16000:2000:3) | qdrant-int8 qdrant:16:x2
+both    1-10%     600 questions  0.90: ours   0.96 ms, Qdrant   0.83 ms, ratio  0.86   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+both    1-10%     600 questions  0.95: ours   0.96 ms, Qdrant   0.83 ms, ratio  0.86   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+both    1-10%     600 questions  0.99: ours    nan ms, Qdrant   0.93 ms, ratio   nan   most: 0.989 (ours lists:8000:300:3) | qdrant-int8-0-64-800 qdrant:16:x2
+both    1-10%     600 questions  0.99: ours    nan ms, Qdrant   1.01 ms, ratio   nan   most: 0.989 (ours lists:8000:300:3) | qdrant-int8-0-64-800 qdrant:32:x2
+both    10-30%    180 questions  0.90: ours   2.23 ms, Qdrant   0.87 ms, ratio  0.39   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+both    10-30%    180 questions  0.95: ours   2.23 ms, Qdrant   0.91 ms, ratio  0.41   ours lists:8000:300:2 | qdrant-int8 qdrant:32:x2
+both    10-30%    180 questions  0.99: ours    nan ms, Qdrant   1.16 ms, ratio   nan   most: 0.988 (ours lists:8000:1000:3) | qdrant-int8-0-64-800 qdrant:32:x2
+both    10-30%    180 questions  0.99: ours    nan ms, Qdrant   1.27 ms, ratio   nan   most: 0.988 (ours lists:8000:1000:3) | qdrant-int8-1-64-800 qdrant:32:x2
+both    over 30%   60 questions  0.90: ours   2.28 ms, Qdrant   0.89 ms, ratio  0.39   ours lists:8000:1000:2 | qdrant-int8 qdrant:16:x2
+both    over 30%   60 questions  0.95: ours   2.28 ms, Qdrant   0.94 ms, ratio  0.41   ours lists:8000:1000:2 | qdrant-int8 qdrant:32:x2
+both    over 30%   60 questions  0.99: ours   2.41 ms, Qdrant   1.74 ms, ratio  0.72   ours lists:8000:300:3 | qdrant-int8-1-64-800 qdrant:64:x2
+both    over 30%   60 questions  0.99: ours    nan ms, Qdrant   3.11 ms, ratio   nan   most: 0.993 (ours lists:8000:1000:3) | qdrant-int8-0-64-800 qdrant:256:x2
+both    all      1440 questions  0.90: ours   0.95 ms, Qdrant   0.77 ms, ratio  0.81   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+both    all      1440 questions  0.95: ours   0.95 ms, Qdrant   0.77 ms, ratio  0.81   ours lists:8000:300:2 | qdrant-int8 qdrant:16:x2
+both    all      1440 questions  0.99: ours    nan ms, Qdrant   0.83 ms, ratio   nan   most: 0.990 (ours lists:8000:1000:3) | qdrant-int8-0-64-800 qdrant:16:x2
+both    all      1440 questions  0.99: ours    nan ms, Qdrant   0.90 ms, ratio   nan   most: 0.990 (ours lists:8000:1000:3) | qdrant-int8-0-64-800 qdrant:32:x2
+
+ours, all settings
+  ours lists:8000:300:2      0.974   0.95 ms
+  ours lists:16000:300:2     0.974   1.21 ms
+  ours lists:32000:300:2     0.974   1.53 ms
+  ours lists:64000:300:2     0.974   1.94 ms
+  ours lists:8000:1000:2     0.974   0.96 ms
+  ours lists:8000:2000:2     0.974   0.96 ms
+  ours lists:16000:1000:2    0.974   1.18 ms
+  ours lists:16000:2000:2    0.974   1.17 ms
+  ours lists:32000:1000:2    0.974   1.52 ms
+  ours lists:32000:2000:2    0.974   1.40 ms
+  ours lists:64000:1000:2    0.974   1.91 ms
+  ours lists:64000:2000:2    0.974   1.82 ms
+  ours lists:8000:300:3      0.990   1.05 ms
+  ours lists:16000:300:3     0.990   1.38 ms
+  ours lists:32000:300:3     0.990   1.68 ms
+  ours lists:64000:300:3     0.990   1.92 ms
+  ours lists:8000:1000:3     0.990   1.12 ms
+  ours lists:8000:2000:3     0.990   1.13 ms
+  ours lists:16000:1000:3    0.990   1.28 ms
+  ours lists:16000:2000:3    0.990   1.23 ms
+  ours lists:32000:1000:3    0.990   1.61 ms
+  ours lists:32000:2000:3    0.990   1.48 ms
+  ours lists:64000:1000:3    0.990   2.11 ms
+  ours lists:64000:2000:3    0.990   1.98 ms
+  ours lists:32000:4000:3    0.990   1.50 ms
+  ours lists:64000:4000:3    0.990   2.04 ms
+  ours lists:128000:2000:3   0.990   1.89 ms
+  ours lists:128000:4000:3   0.990   2.11 ms
+  ours lists:128000:8000:3   0.990   2.14 ms
+  ours lists:256000:8000:3   0.990   2.16 ms
+tune-ours.npz to the test: lists:8000:300:2 lists:8000:300:3 lists:8000:2000:3
+tune-ours-100.npz to the test: lists:16000:1000:2 lists:64000:6000:3

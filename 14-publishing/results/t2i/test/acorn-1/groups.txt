@@ -1,0 +1,29 @@
+
+acorn-1, ten: 520 questions, lists 26
+  lists:8000:300:2       found 0.926  0.68 ms | in  2.93  1.45  1.42  1.42  1.54 | out <2.75 <2.04  2.75  2.27  2.23 | both <2.79 <1.81  1.96  1.82  1.91  [1.75 to 2.18]
+  lists:8000:1000:3      found 0.974  0.89 ms | in  2.36  1.68  1.57  1.44  1.57 | out <2.17  2.08  6.93  2.61  3.02 | both <2.21  1.99  3.81  1.95  2.23  [1.90 to 2.87]
+  lists:16000:2000:3     found 0.991  1.15 ms | in  2.60  2.81  1.63  1.47  1.64 | out <2.29  2.78  8.62 >5.09 >4.69 | both <2.35  2.79  5.09  2.47  3.35  [2.12 to 4.72]
+  lists:32000:4000:3     found 0.997  1.68 ms | in  2.09  2.00  2.62  1.40  1.72 | out <1.92 >9.20  11.45 >3.34 >3.29 | both <1.96 >9.15  10.84 >3.10 >3.20  [2.73 to 8.74]
+  qdrant:32:x2           found 0.865  1.08 ms
+  qdrant:64:x2           found 0.925  1.29 ms
+  qdrant:128:x2          found 0.963  1.62 ms
+  qdrant:256:x2          found 0.983  2.27 ms
+  qdrant:512:x2          found 0.989  3.36 ms
+  qdrant:1024:x2         found 0.995  5.36 ms
+  qdrant:16:x2:acorn     found 0.888  2.83 ms
+  qdrant:32:x2:acorn     found 0.919  3.54 ms
+  qdrant:64:x2:acorn     found 0.953  5.03 ms
+  qdrant:128:x2:acorn    found 0.978  7.62 ms
+  qdrant:256:x2:acorn    found 0.991  12.07 ms
+
+acorn-1, hundred: 520 questions, lists 26
+  lists:16000:1000:2     found 0.926  1.04 ms | in <2.69 <1.84 <1.86 <1.74 <1.87 | out <2.37 <2.15  2.22 <1.81 <2.07 | both <2.43 <2.05 <1.92 <1.77 <1.99  [1.94 to 2.06]
+  lists:16000:3000:2     found 0.975  1.38 ms | in <2.38  1.63  1.50  1.48  1.62 | out <2.21  1.71  3.64  2.49  2.44 | both <2.24  1.68  2.85  1.88  2.11  [1.78 to 2.55]
+  lists:64000:6000:3     found 0.995  2.60 ms | in  2.04  1.79  1.19  1.24  1.37 | out <1.71  2.41  8.86 >2.78 >2.78 | both <1.78  2.51  3.82  1.95  2.38  [1.68 to 2.89]
+  qdrant:100:x2          found 0.955  2.07 ms
+  qdrant:400:x2          found 0.978  3.07 ms
+  qdrant:800:x2          found 0.992  4.47 ms
+  qdrant:1600:x2         found 0.996  7.17 ms
+  qdrant:100:x2:acorn    found 0.975  9.23 ms
+  qdrant:200:x2:acorn    found 0.975  8.92 ms
+  qdrant:400:x2:acorn    found 0.989  14.47 ms

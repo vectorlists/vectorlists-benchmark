@@ -1,0 +1,159 @@
+== weaviate arxiv 19:18
+    ...<2 lines>...
+        response_deserializer=health_weaviate_pb2.WeaviateHealthCheckResponse.FromString,
+    )(health_weaviate_pb2.WeaviateHealthCheckRequest(), timeout=self.timeout_config.init)
+    return _end_unary_response_blocking(state, call, False, None)
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:35421: Failed parsing HTTP/2 (Expected SETTINGS frame as the first frame, got frame type 80) (Trying to connect 
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:35421: Failed parsing HTTP/2 (Expected SETTINGS frame as the first frame, got frame type 
+>
+
+The above exception was the direct cause of the following exception:
+
+    E = {'milvus': Milvus, 'opensearch': OpenSearch, 'vespa': Vespa, 'qdrant': Qdrant, 'weaviate': Weaviate}[ENGINE]()
+    def __init__(self): import weaviate; self.w = weaviate.connect_to_local(); self.t = self.w.collections.get(T.capitalize()); self.pids = [int(subprocess.check_output(['pgrep', '-x', 'weaviate']))]
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    return __connect(
+        WeaviateClient(
+    ...<8 lines>...
+        )
+    )
+    raise e
+    client.connect()
+    ~~~~~~~~~~~~~~^^
+    return executor.execute(
+           ~~~~~~~~~~~~~~~~^
+        response_callback=lambda _: None,
+        method=self._connection.connect,
+    )
+    return cast(T, exception_callback(e))
+                   ~~~~~~~~~~~~~~~~~~^^^
+    raise e
+    call = method(*args, **kwargs)
+    raise e
+                    ~~~~~~~~~~~~~~~^^^^^^^^
+    self.__handle_ping_exception(e)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+    raise WeaviateGRPCUnavailableError(
+    ...<4 lines>...
+    ) from e
+weaviate.exceptions.WeaviateGRPCUnavailableError: 
+Weaviate v1.41.3 makes use of a high-speed gRPC API as well as a REST API.
+Unfortunately, the gRPC health check against Weaviate could not be completed.
+
+This error could be due to one of several reasons:
+- The gRPC traffic at the specified port is blocked by a firewall.
+- gRPC is not enabled or incorrectly configured on the server or the client.
+    - Please check that the server address and port (localhost:50051) are correct.
+- your connection is unstable or has a high latency. In this case you can:
+    - increase init-timeout in `weaviate.connect_to_local(additional_config=wvc.init.AdditionalConfig(timeout=wvc.init.Timeout(init=X)))`
+    - disable startup checks by connecting using `skip_init_checks=True`
+
+The gRPC call failed with: UNAVAILABLE - failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:35421: Failed parsing HTTP/2 (Expected SETTINGS frame as the first frame, got frame
+
+1 MB on disk at the end
+{"action":"restapi_management","build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","level":"info","msg":"Serving weaviate at http://127.0
+{"action":"leader_found","build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","leader_address":"127.0.0.1:8300","level":"info","msg":"curr
+{"build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","level":"info","msg":"starting migration from old schema","time":"2026-12-24T19:18:2
+{"build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","level":"info","msg":"legacy schema is empty, nothing to migrate","time":"2026-12-24
+{"build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","level":"info","msg":"migration from the old schema has been successfully completed"
+== weaviate reviews 19:18
+    ...<2 lines>...
+        response_deserializer=health_weaviate_pb2.WeaviateHealthCheckResponse.FromString,
+    )(health_weaviate_pb2.WeaviateHealthCheckRequest(), timeout=self.timeout_config.init)
+    return _end_unary_response_blocking(state, call, False, None)
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:35421: Failed parsing HTTP/2 (Expected SETTINGS frame as the first frame, got frame type 80) (Trying to connect 
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:35421: Failed parsing HTTP/2 (Expected SETTINGS frame as the first frame, got frame type 
+>
+
+The above exception was the direct cause of the following exception:
+
+    E = {'milvus': Milvus, 'opensearch': OpenSearch, 'vespa': Vespa, 'qdrant': Qdrant, 'weaviate': Weaviate}[ENGINE]()
+    def __init__(self): import weaviate; self.w = weaviate.connect_to_local(); self.t = self.w.collections.get(T.capitalize()); self.pids = [int(subprocess.check_output(['pgrep', '-x', 'weaviate']))]
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    return __connect(
+        WeaviateClient(
+    ...<8 lines>...
+        )
+    )
+    raise e
+    client.connect()
+    ~~~~~~~~~~~~~~^^
+    return executor.execute(
+           ~~~~~~~~~~~~~~~~^
+        response_callback=lambda _: None,
+        method=self._connection.connect,
+    )
+    return cast(T, exception_callback(e))
+                   ~~~~~~~~~~~~~~~~~~^^^
+    raise e
+    call = method(*args, **kwargs)
+    raise e
+                    ~~~~~~~~~~~~~~~^^^^^^^^
+    self.__handle_ping_exception(e)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+    raise WeaviateGRPCUnavailableError(
+    ...<4 lines>...
+    ) from e
+weaviate.exceptions.WeaviateGRPCUnavailableError: 
+Weaviate v1.41.3 makes use of a high-speed gRPC API as well as a REST API.
+Unfortunately, the gRPC health check against Weaviate could not be completed.
+
+This error could be due to one of several reasons:
+- The gRPC traffic at the specified port is blocked by a firewall.
+- gRPC is not enabled or incorrectly configured on the server or the client.
+    - Please check that the server address and port (localhost:50051) are correct.
+- your connection is unstable or has a high latency. In this case you can:
+    - increase init-timeout in `weaviate.connect_to_local(additional_config=wvc.init.AdditionalConfig(timeout=wvc.init.Timeout(init=X)))`
+    - disable startup checks by connecting using `skip_init_checks=True`
+
+The gRPC call failed with: UNAVAILABLE - failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:35421: Failed parsing HTTP/2 (Expected SETTINGS frame as the first frame, got frame
+
+1 MB on disk at the end
+{"action":"restapi_management","build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","level":"info","msg":"Serving weaviate at http://127.0
+{"action":"leader_found","build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","leader_address":"127.0.0.1:8300","level":"info","msg":"curr
+{"build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","level":"info","msg":"starting migration from old schema","time":"2026-12-24T19:18:2
+{"build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","level":"info","msg":"legacy schema is empty, nothing to migrate","time":"2026-12-24
+{"build_git_commit":"1f4003d","build_go_version":"go1.27.5","build_image_tag":"v1.41.3","build_wv_version":"1.41.3","level":"info","msg":"migration from the old schema has been successfully completed"
+finished
+== milvus arxiv 19:18
+    48 s  flushed
+    54 s  merged
+   584 s  indexed 1000000
+   587 s  loaded {'row_count': 1000000}
+   587 s  copied: 29 of 29 lists hold exactly the allowed rows 
+   592 s  sent: 29 of 29 lists hold exactly the allowed rows 
+     7 s  copied (32, '') 5.7 ms, processor 9.1 ms, short 0
+    22 s  copied (128, 'iterative_filter') 24.4 ms, processor 43.7 ms, short 0
+    26 s  copied (64, '') 6.5 ms, processor 10.5 ms, short 0
+    41 s  copied (512, 'iterative_filter') 26.1 ms, processor 48.0 ms, short 0
+    47 s  copied (512, '') 9.1 ms, processor 16.4 ms, short 0
+    52 s  copied (256, '') 7.7 ms, processor 13.2 ms, short 0
+    56 s  copied (128, '') 7.1 ms, processor 11.7 ms, short 0
+    63 s  copied (1024, '') 12.4 ms, processor 23.4 ms, short 0
+   211 s  sent (128, '') 211.0 ms, processor 281.7 ms, short 0
+4810 MB on disk seven minutes after the last question, when dropped segments are gone
+== milvus reviews 19:39
+    94 s  flushed
+   103 s  merged
+   968 s  indexed 1496493
+   972 s  loaded {'row_count': 1496493}
+   972 s  copied: 23 of 23 lists hold exactly the allowed rows 
+   973 s  sent: 23 of 23 lists hold exactly the allowed rows 
+    41 s  copied (512, 'iterative_filter') 84.4 ms, processor 241.9 ms, short 0
+    46 s  copied (512, '') 11.6 ms, processor 27.7 ms, short 0
+    49 s  copied (256, '') 8.7 ms, processor 20.6 ms, short 0
+    84 s  copied (128, 'iterative_filter') 78.3 ms, processor 225.3 ms, short 0
+    86 s  copied (32, '') 5.4 ms, processor 11.4 ms, short 0
+    94 s  copied (1024, '') 17.6 ms, processor 43.7 ms, short 0
+    97 s  copied (64, '') 6.4 ms, processor 13.5 ms, short 0
+   100 s  copied (128, '') 7.3 ms, processor 15.8 ms, short 0
+   119 s  sent (64, '') 22.1 ms, processor 42.1 ms, short 0
+   130 s  sent (256, '') 24.7 ms, processor 49.4 ms, short 0
+   141 s  sent (128, '') 24.5 ms, processor 47.7 ms, short 0
+   153 s  sent (512, '') 28.0 ms, processor 58.2 ms, short 0
+14415 MB on disk seven minutes after the last question, when dropped segments are gone
+finished

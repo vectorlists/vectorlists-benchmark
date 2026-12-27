@@ -1,0 +1,12 @@
+\begin{table*}[t]\centering\small\setlength{\tabcolsep}{3.5pt}
+\caption{Inside PostgreSQL: share of the exact ten found, by whether the question is about something on the list, and mean time. ``Under half'': questions for which fewer than five of the ten were found.}\label{tab:outside}
+\begin{tabular}{lrrrrrrrrrr}\toprule
+ & \multicolumn{5}{c}{arXiv} & \multicolumn{5}{c}{Reviews}\\
+ & \multicolumn{2}{c}{inside} & \multicolumn{2}{c}{outside} & & \multicolumn{2}{c}{inside} & \multicolumn{2}{c}{outside} &\\
+ & found & under half & found & under half & ms & found & under half & found & under half & ms\\\midrule
+Stock pgvector, untouched & 0.944 & 7 of 292 & 0.655 & 128 of 468 & 18.2 & 0.847 & 16 of 215 & 0.536 & 163 of 425 & 19.2\\
+Stock pgvector, tuned & 0.993 & 1 of 292 & 0.981 & 2 of 468 & 13.9 & 0.962 & 2 of 215 & 0.951 & 4 of 425 & 23.7\\
+Stock, tuned for every list & 0.991 & 1 of 292 & 0.989 & 1 of 468 & 31.6 & 0.981 & 1 of 215 & 0.974 & 1 of 425 & 29.3\\
+Exact, list joined and sorted & 1.000 & 0 of 292 & 1.000 & 0 of 468 & 169.5 & 1.000 & 0 of 215 & 1.000 & 0 of 425 & 254.8\\
+Packed lists & 0.997 & 0 of 292 & 0.991 & 0 of 468 & 0.7 & 0.988 & 1 of 215 & 0.992 & 0 of 425 & 1.6\\
+\bottomrule\end{tabular}\end{table*}

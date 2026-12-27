@@ -1,0 +1,11 @@
+t2i, 100 answers: 520 questions, 3 passes per system; fixed work 25.3 ms (23.6 to 27.7); answers that changed between passes: 0
+lists:16000:1000:2            1.03 ms  passes   1.03 to   1.04  first pass   1.04  found 0.926  lowest list 0.826
+lists:16000:3000:2            1.38 ms  passes   1.36 to   1.39  first pass   1.39  found 0.975  lowest list 0.926
+lists:64000:6000:3            2.55 ms  passes   2.51 to   2.58  first pass   2.57  found 0.995  lowest list 0.973
+qdrant:100:x2                 2.12 ms  passes   2.09 to   2.16  first pass   2.12  found 0.952  lowest list 0.830
+qdrant:400:x2                 2.84 ms  passes   2.82 to   2.89  first pass   2.82  found 0.980  lowest list 0.928
+qdrant:800:x2                 4.39 ms  passes   4.12 to   4.48  first pass   4.48  found 0.992  lowest list 0.963
+qdrant:1600:x2                7.27 ms  passes   7.16 to   7.35  first pass   7.31  found 0.997  lowest list 0.979
+qdrant:100:x2:acorn           9.63 ms  passes   9.49 to   9.87  first pass   9.63  found 0.974  lowest list 0.870
+qdrant:200:x2:acorn           9.16 ms  passes   7.77 to   9.55  first pass   7.77  found 0.974  lowest list 0.870
+qdrant:400:x2:acorn          15.06 ms  passes  13.49 to  15.96  first pass  13.49  found 0.989  lowest list 0.940

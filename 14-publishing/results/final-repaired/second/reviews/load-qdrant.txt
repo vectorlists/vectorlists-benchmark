@@ -1,0 +1,10 @@
+      2 s  sent 0
+     30 s  sent 200000
+     61 s  sent 400000
+     94 s  sent 600000
+    124 s  sent 800000
+    155 s  sent 1000000
+    189 s  sent 1200000
+    224 s  sent 1400000
+    500 s  indexed 1496493 in 6 segments
+    501 s  lists with a wrong size: 0 [] of 32

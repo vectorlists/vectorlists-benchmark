@@ -1,0 +1,1 @@
+-- 0.1 to 0.2: no SQL objects change. The index format does: run REINDEX on every cellmap index after updating.

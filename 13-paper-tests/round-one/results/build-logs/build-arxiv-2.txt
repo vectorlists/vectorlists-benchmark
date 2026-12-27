@@ -1,0 +1,35 @@
+    0.0 s  SET maintenance_work_mem = '1GB'; SET work_mem = '1GB'; SET max_parallel_workers_per_gather = 0
+   42.6 s  2000 cells, largest 2375, empty 0
+    0.0 s  CREATE TABLE arxiv_cells (cell int PRIMARY KEY, centre vector(384), n int)
+    0.0 s  CREATE UNLOGGED TABLE row_cell (id int, cell int)
+    0.3 s  ANALYZE row_cell
+    3.9 s  CREATE TABLE arxiv_kit AS SELECT a.id, a.archive, a.cat, a.ts, r.cell, b.b::bit(384) AS b FROM arxiv a JOIN row_cell r U
+    0.9 s  CREATE INDEX arxiv_kit_archive ON arxiv_kit (archive, cell) INCLUDE (id, ts, b)
+    1.3 s  CREATE INDEX arxiv_kit_cat ON arxiv_kit (cat, cell) INCLUDE (id, ts, b)
+    0.7 s  CREATE TABLE arxiv_kitt AS SELECT id, (ts / 2592000)::text AS tb, ts, cell, b FROM arxiv_kit
+    1.1 s  CREATE INDEX arxiv_kitt_key ON arxiv_kitt (tb, cell) INCLUDE (id, ts, b)
+    3.5 s  CREATE TABLE arxiv_kitl AS SELECT k.id, l.label, k.ts, k.cell, k.b FROM arxiv_kit k JOIN arxiv a USING (id), unnest(a.la
+    2.0 s  CREATE INDEX arxiv_kitl_key ON arxiv_kitl (label, cell) INCLUDE (id, ts, b)
+    2.3 s  CREATE TABLE arxiv_kit_n AS SELECT 'archive'::text AS col, archive AS val, cell, count(*)::int AS n FROM arxiv_kit GROUP
+    2.3 s  CREATE TABLE arxiv_bits AS SELECT a.id, a.archive, a.cat, a.labels, a.ts, b.b::bit(384) AS b FROM arxiv a JOIN bitcodes 
+    0.6 s  CREATE INDEX arxiv_bits_cat ON arxiv_bits (cat)
+    1.0 s  CREATE INDEX arxiv_bits_archive_ts ON arxiv_bits (archive, ts)
+    0.4 s  CREATE INDEX arxiv_bits_ts ON arxiv_bits (ts)
+    0.5 s  CREATE INDEX arxiv_bits_labels ON arxiv_bits USING gin (labels)
+    0.5 s  CREATE INDEX arxiv_kit_n_i ON arxiv_kit_n (col, val) INCLUDE (cell, n)
+    0.5 s  CREATE INDEX arxiv_kit_n_c ON arxiv_kit_n (col, cell) INCLUDE (val, n)
+    0.1 s  DROP TABLE row_cell
+    4.3 s  CREATE TABLE centre AS SELECT avg(emb)::vector(384) AS c FROM arxiv
+    3.5 s  CREATE UNLOGGED TABLE codes3 AS SELECT id, cat, ts, substring(bit_send(binary_quantize(z)) FROM 5) AS code, float4send(n
+    0.3 s  ANALYZE codes3
+    0.0 s  CREATE TABLE acl_r3 (principal int NOT NULL, chunk int NOT NULL, n int NOT NULL, ids bytea NOT NULL, codes bytea NOT NUL
+    0.0 s  ALTER TABLE acl_r3 ALTER ids SET STORAGE PLAIN, ALTER codes SET STORAGE PLAIN, ALTER corr SET STORAGE PLAIN
+   21.3 s  INSERT INTO acl_r3 SELECT part, chunk, count(*), string_agg(int4send(id), ''::bytea ORDER BY id), string_agg(code, ''::b
+    0.0 s  ALTER TABLE acl_r3 ADD PRIMARY KEY (principal, chunk)
+    0.0 s  CREATE TABLE cat_r3 (pcat text NOT NULL, chunk int NOT NULL, n int NOT NULL, ids bytea NOT NULL, codes bytea NOT NULL, c
+    0.0 s  ALTER TABLE cat_r3 ALTER ids SET STORAGE PLAIN, ALTER codes SET STORAGE PLAIN, ALTER corr SET STORAGE PLAIN, ALTER tss S
+    2.9 s  INSERT INTO cat_r3 SELECT part, chunk, count(*), string_agg(int4send(id), ''::bytea ORDER BY id), string_agg(code, ''::b
+    0.0 s  ALTER TABLE cat_r3 ADD PRIMARY KEY (pcat, chunk)
+    0.0 s  CREATE TABLE cat_lists (principal int, cat text, lo int, PRIMARY KEY (principal, cat))
+    0.2 s  DROP TABLE codes3
+built arxiv runs kit

@@ -1,0 +1,4 @@
+comment = 'score ids that carry a 96-bit code of their row''s vector'
+default_version = '0.1'
+module_pathname = '$libdir/idcode'
+relocatable = true

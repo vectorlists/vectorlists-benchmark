@@ -1,0 +1,6 @@
+results/glove/test-1, ten:  0.95: all 3.31   0.99: all -   lowest groups: 2.02 (0.99, outside, 1-10%), 2.19 (0.95, outside, 1-10%), 2.33 (0.99, outside, up to 1%)   groups not reached by one side: 4 of 16
+results/glove/test-1, hundred:  0.95: all 2.24   0.99: all -   lowest groups: 1.80 (0.95, outside, up to 1%), 1.80 (0.99, outside, up to 1%), 1.80 (0.95, inside, over 30%)   groups not reached by one side: 4 of 16
+results/glove/test-1, changed:  0.95: all 1.94   0.99: all -   lowest groups: 1.46 (0.95, outside, 1-10%), 1.46 (0.95, inside, 1-10%), 1.54 (0.95, outside, up to 1%)   groups not reached by one side: 4 of 16
+results/glove/test-2, ten:  0.95: all 3.66   0.99: all -   lowest groups: 2.07 (0.99, outside, up to 1%), 2.30 (0.95, inside, 1-10%), 2.38 (0.95, outside, 1-10%)   groups not reached by one side: 4 of 16
+results/glove/test-2, hundred:  0.95: all 2.54   0.99: all -   lowest groups: 1.74 (0.95, outside, up to 1%), 1.74 (0.99, outside, up to 1%), 1.94 (0.99, inside, 1-10%)   groups not reached by one side: 4 of 16
+results/glove/test-2, changed:  0.95: all 2.75   0.99: all -   lowest groups: 1.74 (0.95, outside, 1-10%), 1.79 (0.95, inside, 1-10%), 1.81 (0.95, outside, up to 1%)   groups not reached by one side: 5 of 16

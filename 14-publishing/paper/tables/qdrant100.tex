@@ -1,0 +1,17 @@
+\begin{table*}[t]\centering\small\setlength{\tabcolsep}{3.5pt}
+\caption{A hundred answers: ours, and Qdrant at the same accuracy. One client}\label{tab:qdrant100}
+\begin{tabular}{lrrrrrrrr}\toprule
+Setting & Found & Ours & Qdrant & \multicolumn{5}{c}{Qdrant's time / ours, by share of rows on the list}\\
+budget / pool & & ms & ms & up to 1\% & 1--10\% & 10--30\% & over 30\% & all\\\midrule
+\multicolumn{9}{l}{\emph{arXiv}}\\
+16,000 / 600 & 0.974 & 1.07 & 3.40 & $<$2.7 & 2.4 & $>$6.0 & 3.3 & 3.2\\
+16,000 / 1000 & 0.986 & 1.20 & 5.04 & $<$2.5 & 2.5 & $>$5.4 & 4.5 & 4.2\\
+32,000 / 1000 & 0.989 & 1.35 & $>$5.91 & $<$2.4 & 2.7 & $>$4.3 & $>$4.2 & $>$4.4\\
+48,000 / 1500 & 0.995 & 1.68 & $>$5.91 & $<$2.1 & 3.0 & $>$3.3 & $>$3.2 & $>$3.5\\
+64,000 / 2000 & 0.997 & 1.98 & $>$5.91 & $<$1.8 & 4.1 & $>$2.7 & $>$2.6 & $>$3.0\\
+\multicolumn{9}{l}{\emph{Reviews}}\\
+24,000 / 1000 & 0.963 & 1.41 & 4.30 & $<$2.7 & 2.8 & 4.0 & 2.8 & 3.0\\
+32,000 / 1000 & 0.972 & 1.50 & 5.18 & $<$2.8 & 3.1 & 4.2 & 3.1 & 3.5\\
+64,000 / 1500 & 0.988 & 2.04 & 8.40 & 2.6 & 4.0 & $>$4.3 & 3.1 & 4.1\\
+96,000 / 2000 & 0.994 & 2.63 & $>$10.04 & 2.4 & 5.0 & $>$3.2 & 3.2 & $>$3.8\\
+\bottomrule\end{tabular}\end{table*}

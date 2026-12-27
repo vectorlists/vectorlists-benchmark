@@ -1,0 +1,17 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\caption{Questions per second. The clients run on the same four cores as the server.}\label{tab:load}
+\begin{tabular}{lrrrr}\toprule
+ & Found & 1 client & 4 & 8\\\midrule
+\multicolumn{5}{l}{\emph{arXiv}}\\
+Qdrant 64 & 0.937 & 389 & 1,251 & 1,599\\
+Qdrant 128 & 0.960 & 318 & 856 & 1,211\\
+Qdrant 256 & 0.974 & 197 & 633 & 860\\
+Ours 12,000 / 200 & 0.988 & 968 & 2,998 & 3,766\\
+Ours 16,000 / 300 & 0.995 & 829 & 2,757 & 3,268\\
+\multicolumn{5}{l}{\emph{Reviews}}\\
+Qdrant 64 & 0.882 & 414 & 1,136 & 1,291\\
+Qdrant 128 & 0.926 & 303 & 735 & 893\\
+Qdrant 256 & 0.957 & 192 & 475 & 549\\
+Ours 24,000 / 300 & 0.981 & 663 & 2,362 & 2,305\\
+Ours 48,000 / 400 & 0.995 & 535 & 1,676 & 1,625\\
+\bottomrule\end{tabular}\end{table}

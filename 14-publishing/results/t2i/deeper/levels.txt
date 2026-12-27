@@ -1,0 +1,9 @@
+results/t2i/deeper/test-1, ten:  0.95: all 2.57   0.99: all 3.45   lowest groups: 1.39 (0.99, inside, over 30%), 1.66 (0.95, inside, over 30%), 1.86 (0.95, inside, 1-10%)   groups not reached by one side: 1 of 16
+results/t2i/deeper/test-1, hundred:  0.95: all 2.06   0.99: all 2.01   lowest groups: 1.15 (0.99, inside, over 30%), 1.26 (0.99, inside, 10-30%), 1.65 (0.99, outside, 1-10%)   groups not reached by one side: 0 of 16
+results/t2i/deeper/test-1, changed:  0.95: all 2.18   0.99: all -   lowest groups: 1.29 (0.95, inside, 1-10%), 1.31 (0.99, inside, over 30%), 1.47 (0.95, inside, 10-30%)   groups not reached by one side: 2 of 16
+results/t2i/deeper/test-2, ten:  0.95: all 2.12   0.99: all 2.84   lowest groups: 1.34 (0.95, inside, over 30%), 1.37 (0.99, inside, over 30%), 1.66 (0.95, inside, 1-10%)   groups not reached by one side: 1 of 16
+results/t2i/deeper/test-2, hundred:  0.95: all 1.88   0.99: all 2.10   lowest groups: 1.19 (0.99, inside, over 30%), 1.25 (0.99, inside, 10-30%), 1.58 (0.99, outside, 1-10%)   groups not reached by one side: 0 of 16
+results/t2i/deeper/test-2, changed:  0.95: all 1.71   0.99: all 8.13   lowest groups: 1.17 (0.95, inside, 1-10%), 1.29 (0.95, inside, over 30%), 1.39 (0.99, inside, 1-10%)   groups not reached by one side: 1 of 16
+results/t2i/deeper/test-3, ten:  0.95: all 2.57   0.99: all 3.62   lowest groups: 1.78 (0.95, inside, 1-10%), 1.81 (0.99, inside, over 30%), 1.90 (0.95, inside, 10-30%)   groups not reached by one side: 0 of 16
+results/t2i/deeper/test-3, hundred:  0.95: all 2.90   0.99: all 2.30   lowest groups: 1.47 (0.99, inside, 10-30%), 1.65 (0.99, inside, over 30%), 1.77 (0.99, outside, 1-10%)   groups not reached by one side: 0 of 16
+results/t2i/deeper/test-3, changed:  0.95: all 2.06   0.99: all 4.23   lowest groups: 1.56 (0.95, inside, over 30%), 1.68 (0.99, inside, over 30%), 1.75 (0.95, inside, 1-10%)   groups not reached by one side: 1 of 16

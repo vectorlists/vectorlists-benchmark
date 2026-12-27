@@ -1,0 +1,63 @@
+                                 reviews, average  reviews, every filter         arxiv, average    arxiv, every filter   MB reviews, arxiv
+bits and graph                    12.8 (9.1-16.3)          not met              10.1 (7.7-12.9)       13.1 (10.5-16.4)     4244   2640
+cellmap                          32.7 (18.2-50.3)       41.5 (24.4-61.8)          7.8 (6.6-9.1)         8.9 (7.6-10.3)      179     72
+code 12 in its own table            not met                not met             74.5 (54.9-95.4)          not met            515     88
+code 12 in the id                   not met                not met              10.2 (9.3-11.0)          not met            437    165
+code 12 in the list                 not met                not met              10.8 (9.9-11.7)       22.5 (18.7-26.0)      437    273
+code 24 in the list              23.7 (17.7-29.4)          not met             13.6 (12.5-14.7)       21.2 (16.8-25.7)      600    440
+code 32 in the list              20.0 (14.4-25.2)          not met               9.8 (8.6-10.8)       22.4 (17.6-27.3)      680    522
+default                             not met                not met                not met                not met           2922   1952
+exact                          212.5 (65.0-404.1)     212.5 (65.0-404.1)    226.9 (124.8-341.1)    226.9 (124.8-341.1)        0      0
+guard                               not met                not met             18.3 (15.7-20.8)          not met           3322   2129
+kit                              21.6 (19.7-23.1)          not met               9.7 (7.2-14.2)       23.0 (19.1-29.3)     4334   2851
+parent runs                      36.3 (19.7-55.7)       36.3 (19.7-55.7)       21.8 (14.6-30.3)       21.8 (14.6-30.3)      186     63
+parent runs and graph             11.8 (8.3-15.4)          not met              13.8 (8.1-21.1)        13.8 (8.1-21.1)     3108   2015
+runs                              11.0 (5.0-18.7)        11.1 (5.1-18.7)          5.7 (3.5-8.5)          6.1 (3.9-8.8)      523    301
+runs and graph                      4.5 (3.1-5.7)          not met                3.8 (3.1-4.5)          3.8 (3.1-4.5)     3445   2252
+runs with plain codes              9.6 (5.0-15.4)        13.0 (8.2-18.9)          5.6 (4.1-7.5)          7.5 (5.9-9.5)      484    310
+shift                               not met                not met             37.1 (26.4-50.7)          not met           2948   1960
+stock                            23.7 (15.3-32.2)          not met             40.4 (26.0-58.4)       49.2 (31.5-67.1)     2922   1952
+switch                         122.7 (57.1-219.0)          not met           147.1 (92.1-211.3)     152.4 (95.7-219.2)     2922   1952
+vector                              not met                not met                3.0 (2.8-3.3)          7.7 (7.2-8.2)     4972   2117
+
+times faster than tuned stock pgvector (where stock misses the target on every filter, its setting for the average is used)
+                                 reviews, average  reviews, every filter         arxiv, average    arxiv, every filter
+bits and graph                   1.85 (1.23-2.69)                not met       4.00 (2.55-6.16)       3.76 (2.68-4.96)
+cellmap                          0.72 (0.39-1.39)       0.57 (0.32-1.05)       5.16 (3.34-7.70)       5.55 (3.82-7.50)
+code 12 in its own table                  not met                not met       0.54 (0.31-0.90)                not met
+code 12 in the id                         not met                not met       3.95 (2.49-5.85)                not met
+code 12 in the list                       not met                not met       3.74 (2.36-5.51)       2.19 (1.32-3.26)
+code 24 in the list              1.00 (0.65-1.44)                not met       2.97 (1.87-4.41)       2.32 (1.36-3.61)
+code 32 in the list              1.18 (0.75-1.77)                not met       4.14 (2.58-6.21)       2.19 (1.28-3.45)
+default                                   not met                not met                not met                not met
+exact                            0.10 (0.04-0.32)       0.10 (0.04-0.32)       0.17 (0.07-0.42)       0.20 (0.09-0.44)
+guard                                     not met                not met       2.21 (1.53-3.04)                not met
+kit                              1.10 (0.75-1.44)                not met       4.18 (2.24-7.09)       2.14 (1.29-3.20)
+parent runs                      0.65 (0.35-1.29)       0.65 (0.35-1.29)       1.85 (1.03-3.30)       2.25 (1.23-4.06)
+parent runs and graph            2.00 (1.46-2.66)                not met       2.92 (1.68-5.73)       3.55 (1.93-6.83)
+runs                             2.16 (1.06-5.23)       2.13 (1.07-5.06)      7.04 (3.46-14.30)      8.10 (4.20-15.18)
+runs and graph                   5.33 (3.33-8.10)                not met     10.55 (6.31-16.54)     12.86 (7.69-19.39)
+runs with plain codes            2.46 (1.26-5.14)       1.83 (1.02-3.18)      7.16 (3.82-12.15)      6.53 (3.78-10.28)
+shift                                     not met                not met       1.09 (0.76-1.47)                not met
+stock                            1.00 (1.00-1.00)                not met       1.00 (1.00-1.00)       1.00 (1.00-1.00)
+switch                           0.19 (0.10-0.44)                not met       0.27 (0.15-0.52)       0.32 (0.18-0.56)
+vector                                    not met                not met     16.61 (8.10-31.34)      6.72 (3.67-10.00)
+
+out, and because of which design:
+bits and graph             out: parent runs and graph, runs, runs and graph, runs with plain codes
+cellmap                    goes on
+code 12 in its own table   out: cellmap, parent runs
+code 12 in the id          out: cellmap
+code 12 in the list        out: cellmap
+code 24 in the list        out: cellmap, runs, runs with plain codes
+code 32 in the list        out: runs, runs with plain codes
+guard                      out: cellmap, code 12 in the id, code 12 in the list, code 24 in the list, code 32 in the list, parent runs, parent runs and graph, runs, runs with plain codes
+kit                        out: bits and graph, cellmap, code 24 in the list, code 32 in the list, parent runs and graph, runs, runs and graph, runs with plain codes
+parent runs                goes on
+parent runs and graph      out: runs, runs with plain codes
+runs                       goes on
+runs and graph             goes on
+runs with plain codes      goes on
+shift                      out: cellmap, code 12 in the id, code 12 in the list, code 24 in the list, code 32 in the list, parent runs, runs, runs with plain codes, stock
+switch                     out: cellmap, code 24 in the list, code 32 in the list, parent runs, runs, runs with plain codes, stock
+vector                     out: parent runs, parent runs and graph, runs, runs with plain codes

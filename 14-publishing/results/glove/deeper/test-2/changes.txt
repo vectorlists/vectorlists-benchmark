@@ -1,0 +1,6 @@
+     5 s  Postgres: 44932 changes, 0.021 ms each
+    33 s  Qdrant: 44066 rows changed, 0.629 ms each
+   366 s  Qdrant: settled after 332 s
+     7 s  Postgres: 44932 changes, 0.145 ms each
+    32 s  Qdrant: 44066 rows changed, 0.569 ms each
+   553 s  Qdrant: settled after 520 s

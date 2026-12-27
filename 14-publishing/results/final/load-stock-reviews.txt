@@ -1,0 +1,1 @@
+    738 s  HNSW over the table built in 738 s, size 3063660544

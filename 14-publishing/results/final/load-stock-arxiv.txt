@@ -1,0 +1,29 @@
+    221 s  HNSW over the table built in 221 s, size 2046287872
+    227 s  list 6000: 57617 rows, own table and index in 6 s
+    228 s  list 6001: 14376 rows, own table and index in 2 s
+    230 s  list 6002: 19316 rows, own table and index in 2 s
+    232 s  list 6003: 11266 rows, own table and index in 1 s
+    232 s  list 6004: 6997 rows, own table and index in 1 s
+    233 s  list 6005: 3892 rows, own table and index in 1 s
+    234 s  list 6006: 4231 rows, own table and index in 1 s
+    235 s  list 6007: 5012 rows, own table and index in 1 s
+    236 s  list 6008: 8297 rows, own table and index in 1 s
+    236 s  list 6009: 2154 rows, own table and index in 0 s
+    237 s  list 6010: 4470 rows, own table and index in 1 s
+    238 s  list 6011: 5125 rows, own table and index in 1 s
+    241 s  list 6012: 30978 rows, own table and index in 3 s
+    243 s  list 6016: 21485 rows, own table and index in 2 s
+    252 s  list 6017: 72356 rows, own table and index in 9 s
+    268 s  list 6018: 118914 rows, own table and index in 16 s
+    268 s  list 6022: 1022 rows, own table and index in 0 s
+    269 s  list 6023: 3988 rows, own table and index in 1 s
+    270 s  list 6024: 7882 rows, own table and index in 1 s
+    275 s  list 6025: 50214 rows, own table and index in 6 s
+    276 s  list 6027: 2000 rows, own table and index in 0 s
+    276 s  list 6028: 6000 rows, own table and index in 1 s
+    277 s  list 6029: 9000 rows, own table and index in 1 s
+    284 s  list 6030: 60000 rows, own table and index in 7 s
+    285 s  list 6032: 6000 rows, own table and index in 1 s
+    296 s  list 6033: 95493 rows, own table and index in 12 s
+    304 s  list 6036: 68917 rows, own table and index in 8 s
+    304 s  one index per list, added storage: 2575949824

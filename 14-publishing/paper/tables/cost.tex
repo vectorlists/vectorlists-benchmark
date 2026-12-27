@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\caption{Storage, and time to build. Qdrant's figures include its copy of the vectors and the time to load them. Its size and both figures of the pgvector index come from an earlier run on the same data.}\label{tab:cost}
+\begin{tabular}{lrr}\toprule
+ & MB & Build, s\\\midrule
+\multicolumn{3}{l}{\emph{arXiv}, 5.8 million memberships}\\
+Table of rows & 1,584 & \\
+Packed lists, all parts & 1,035 & 368\\
+Stock pgvector index & 1,951 & 221\\
+Qdrant, everything on disk & 2,492 & 254\\
+\multicolumn{3}{l}{\emph{Reviews}, 7.4 million memberships}\\
+Table of rows & 2,371 & \\
+Packed lists, all parts & 1,975 & 1,284\\
+Stock pgvector index & 2,922 & 738\\
+Qdrant, everything on disk & 6,410 & 547\\
+\bottomrule\end{tabular}\end{table}

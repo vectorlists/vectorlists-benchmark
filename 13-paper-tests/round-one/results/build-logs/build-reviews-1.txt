@@ -1,0 +1,34 @@
+    0.0 s  SET maintenance_work_mem = '1GB'; SET work_mem = '1GB'; SET max_parallel_workers_per_gather = 0
+    1.9 s  CREATE TABLE list_sizes AS SELECT principal, count(*)::int AS n FROM acl_int GROUP BY 1
+    0.0 s  ALTER TABLE list_sizes ADD PRIMARY KEY (principal)
+   48.7 s  CREATE TABLE reviews_sample256 AS SELECT id, emb FROM reviews ORDER BY ((id::bigint * 2654435761) % 2147483647) LIMIT 25
+           switch.sql
+           guard.sql
+           cells.sql
+           filtervec.sql
+    9.4 s  CREATE TABLE centre AS SELECT avg(emb)::vector(768) AS c FROM reviews
+   18.3 s  CREATE UNLOGGED TABLE codes3 AS SELECT id, movie, substring(bit_send(binary_quantize(z)) FROM 5) AS code, float4send(n2:
+    0.4 s  ANALYZE codes3
+    0.0 s  CREATE TABLE acl_r3 (principal int NOT NULL, chunk int NOT NULL, n int NOT NULL, ids bytea NOT NULL, codes bytea NOT NUL
+    0.0 s  ALTER TABLE acl_r3 ALTER ids SET STORAGE PLAIN, ALTER codes SET STORAGE PLAIN, ALTER corr SET STORAGE PLAIN
+    9.2 s  INSERT INTO acl_r3 SELECT principal, chunk, count(*), string_agg(int4send(id), ''::bytea ORDER BY id), string_agg(code, 
+    0.1 s  ALTER TABLE acl_r3 ADD PRIMARY KEY (principal, chunk)
+    0.0 s  CREATE TABLE movie_r3 (pmovie int NOT NULL, chunk int NOT NULL, n int NOT NULL, ids bytea NOT NULL, codes bytea NOT NULL
+    0.0 s  ALTER TABLE movie_r3 ALTER ids SET STORAGE PLAIN, ALTER codes SET STORAGE PLAIN, ALTER corr SET STORAGE PLAIN
+Traceback (most recent call last):
+  File "<repository>/13-paper-tests/round-one/build.py", line 51, in <module>
+    if REV: pack('movie_r3', 'pmovie', 'int', '(SELECT movie AS pmovie, * FROM codes3) k', 74)
+            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>/13-paper-tests/round-one/build.py", line 48, in pack
+    do(f'''INSERT INTO {name} SELECT {key}, chunk, count(*), {", ".join(f"string_agg({agg[x]}, ''::bytea ORDER BY id)" for x in cols)}
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           FROM (SELECT {key}, k.*, (row_number() OVER (PARTITION BY {key} ORDER BY id) - 1) / {each} AS chunk FROM {source}) s GROUP BY {key}, chunk ORDER BY {key}, chunk'''); do(f'ALTER TABLE {name} ADD PRIMARY KEY ({key}, chunk)')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>/13-paper-tests/round-one/build.py", line 10, in do
+    def do(s): t = time.time(); c.execute(s); print(f'{time.time() - t:7.1f} s  {" ".join(s.split())[:120]}', flush=True)
+                                ~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/psycopg/connection.py", line 316, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousColumn: column reference "pmovie" is ambiguous
+LINE 1: INSERT INTO movie_r3 SELECT pmovie, chunk, count(*), string_...
+                                    ^

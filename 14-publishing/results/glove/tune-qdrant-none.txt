@@ -1,0 +1,8 @@
+glove, 10 answers: 520 questions, 3 passes per system; fixed work 26.6 ms (25.6 to 30.7); answers that changed between passes: 0
+qdrant:16                     1.26 ms  passes   1.24 to   1.30  first pass   1.30  found 0.718  lowest list 0.345
+qdrant:32                     1.46 ms  passes   1.35 to   1.53  first pass   1.50  found 0.783  lowest list 0.425
+qdrant:64                     1.76 ms  passes   1.68 to   1.98  first pass   1.68  found 0.846  lowest list 0.540
+qdrant:128                    2.28 ms  passes   2.20 to   2.41  first pass   2.28  found 0.895  lowest list 0.575
+qdrant:256                    3.25 ms  passes   2.89 to   3.61  first pass   3.61  found 0.935  lowest list 0.700
+qdrant:512                    5.34 ms  passes   5.25 to   5.58  first pass   5.28  found 0.965  lowest list 0.815
+qdrant:128:acorn             15.41 ms  passes  14.99 to  16.90  first pass  16.90  found 0.952  lowest list 0.760

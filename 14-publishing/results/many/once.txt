@@ -1,0 +1,3 @@
+many, 10 answers: 11000 questions, 1 passes per system; fixed work 24.1 ms (23.8 to 24.4); answers that changed between passes: 0
+lists:16000:300:3             0.23 ms  passes   0.23 to   0.23  first pass   0.23  found 1.000  lowest list 0.900
+qdrant:64:x2                  1.35 ms  passes   1.35 to   1.35  first pass   1.35  found 1.000  lowest list 0.700

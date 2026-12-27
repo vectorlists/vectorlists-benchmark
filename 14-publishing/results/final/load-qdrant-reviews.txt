@@ -1,0 +1,11 @@
+      1 s  sent 0
+     27 s  sent 200000
+     55 s  sent 400000
+     85 s  sent 600000
+    116 s  sent 800000
+    144 s  sent 1000000
+    173 s  sent 1200000
+    204 s  sent 1400000
+    515 s  indexed 1496493 in 5 segments
+    515 s  lists with a wrong size: 0 []
+6721307107	$WORK/qdrant_final/reviews/storage

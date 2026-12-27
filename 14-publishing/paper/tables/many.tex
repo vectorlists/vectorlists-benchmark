@@ -1,0 +1,19 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\caption{Many made-up permission lists on the reviews, one question each, in ms. \emph{First}: nobody had asked the list before. \emph{Later}: the median of further passes; the last two columns compare these at equal accuracy.}\label{tab:many}
+\begin{tabular}{lrrrrr}\toprule
+Setting & Found & First & Later & Qdrant & ratio\\\midrule
+\multicolumn{6}{l}{\emph{1,000 lists}}\\
+8,000 / 200 & 0.993 &  & 0.36 & 1.42 & 4.0\\
+16,000 / 300 & 1.000 & 0.50 & 0.40 & $>$2.24 & $>$5.7\\
+Qdrant 16 & 0.981 &  & 1.14 & & \\
+Qdrant 32 & 0.990 &  & 1.25 & & \\
+Qdrant 64 & 0.997 & 2.43 & 1.66 & & \\
+Qdrant 128 & 1.000 &  & 2.24 & & \\
+\multicolumn{6}{l}{\emph{10,000 lists}}\\
+8,000 / 200 & 0.994 &  & 0.15 & $<$0.65 & $<$4.2\\
+16,000 / 300 & 1.000 & 0.20 & 0.17 & $<$0.65 & $<$3.8\\
+Qdrant 16 & 1.000 &  & 0.67 & & \\
+Qdrant 32 & 1.000 &  & 0.65 & & \\
+Qdrant 64 & 1.000 & 1.24 & 0.68 & & \\
+Qdrant 128 & 1.000 &  & 0.68 & & \\
+\bottomrule\end{tabular}\end{table}

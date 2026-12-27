@@ -1,0 +1,6 @@
+arxiv, ten, lists:16000:300:3: 0 of 38 lists below 1x, 0 below 1.5x; lowest: 1.66 (list 6033, 95,493 rows, found 0.99); 1.79 (list 6036, 68,917 rows, found 1.00); 2.17 (list 6018, 118,914 rows, found 0.99)
+reviews, ten, lists:48000:400:3: 0 of 32 lists below 1x, 0 below 1.5x; lowest: 1.51 (list 6011, 229,733 rows, found 0.99); 1.66 (list 6031, 1,325,732 rows, found 0.92); 1.87 (list 6013, 202,105 rows, found 0.98)
+arxiv, hundred, lists:48000:1500:2.5: 0 of 38 lists below 1x, 0 below 1.5x; lowest: 1.53 (list 6015, 849,738 rows, found 0.99); <1.57 (list 6006, 4,231 rows, found 1.00); <1.70 (list 6005, 3,892 rows, found 1.00)
+reviews, hundred, lists:64000:1500:2.5: 0 of 32 lists below 1x, 2 below 1.5x; lowest: 1.47 (list 6031, 1,325,732 rows, found 0.91); 1.47 (list 6001, 151,518 rows, found 0.98); 1.64 (list 6022, 11,031 rows, found 1.00)
+arxiv, changed, lists:16000:300:3: 0 of 38 lists below 1x, 0 below 1.5x; lowest: 1.79 (list 6012, 30,978 rows, found 1.00); 1.89 (list 6015, 849,738 rows, found 1.00); 1.92 (list 6033, 95,493 rows, found 1.00)
+reviews, changed, lists:48000:400:3: 0 of 32 lists below 1x, 1 below 1.5x; lowest: 1.48 (list 6031, 1,325,732 rows, found 0.92); 1.65 (list 6013, 202,105 rows, found 0.98); >1.83 (list 6003, 57,905 rows, found 1.00)

@@ -1,0 +1,4 @@
+arxiv, rerank 50, 1415 questions
+  same ten rows in the same order: 1415 of 1415
+  candidates shared: 1.0000 on average, all shared on 0.999 of the questions
+  average time: prototype 4.65 ms, new extension 4.55 ms (median 1.95 and 2.11)

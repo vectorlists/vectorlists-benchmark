@@ -1,0 +1,17 @@
+    0.0 s  SET maintenance_work_mem = '1GB'; SET work_mem = '1GB'; SET max_parallel_workers_per_gather = 0
+    6.7 s  CREATE TABLE centre AS SELECT avg(emb)::vector(768) AS c FROM reviews
+   13.7 s  CREATE UNLOGGED TABLE codes3 AS SELECT id, movie, substring(bit_send(binary_quantize(z)) FROM 5) AS code, float4send(n2:
+    0.3 s  ANALYZE codes3
+    0.0 s  CREATE TABLE acl_r3 (principal int NOT NULL, chunk int NOT NULL, n int NOT NULL, ids bytea NOT NULL, codes bytea NOT NUL
+    0.0 s  ALTER TABLE acl_r3 ALTER ids SET STORAGE PLAIN, ALTER codes SET STORAGE PLAIN, ALTER corr SET STORAGE PLAIN
+    9.3 s  INSERT INTO acl_r3 SELECT part, chunk, count(*), string_agg(int4send(id), ''::bytea ORDER BY id), string_agg(code, ''::b
+    0.1 s  ALTER TABLE acl_r3 ADD PRIMARY KEY (principal, chunk)
+    0.0 s  CREATE TABLE movie_r3 (pmovie int NOT NULL, chunk int NOT NULL, n int NOT NULL, ids bytea NOT NULL, codes bytea NOT NULL
+    0.0 s  ALTER TABLE movie_r3 ALTER ids SET STORAGE PLAIN, ALTER codes SET STORAGE PLAIN, ALTER corr SET STORAGE PLAIN
+    1.8 s  INSERT INTO movie_r3 SELECT part, chunk, count(*), string_agg(int4send(id), ''::bytea ORDER BY id), string_agg(code, '':
+    0.1 s  ALTER TABLE movie_r3 ADD PRIMARY KEY (pmovie, chunk)
+    0.2 s  DROP TABLE codes3
+    0.0 s  CREATE EXTENSION IF NOT EXISTS cellmap
+    0.0 s  CREATE OPERATOR CLASS halfvec_cosine_ops FOR TYPE halfvec USING cellmap AS OPERATOR 1 <=> (halfvec, halfvec) FOR ORDER B
+  319.4 s  CREATE INDEX reviews_cellmap ON reviews USING cellmap (emb halfvec_cosine_ops)
+built reviews runs cellmap

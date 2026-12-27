@@ -1,0 +1,62 @@
+distinct ids 1496493 of 1496493
+rows loaded 18 s
+keys 20 s
+graph index built in 299 s
+[('lists', 330149, '12 MB'), ('lists_pkey', 330149, '7272 kB'), ('movies', 99560, '4352 kB'), ('movies_pkey', 99560, '2200 kB'), ('reviews', 1496540, '2339 MB'), ('reviews_hnsw', 1496540, '2922 MB'), ('reviews_movie', 1496540, '12 MB'), ('reviews_pkey', 1496540, '32 MB'), ('reviews_uid', 1496540, '45 MB')]
+Time: 0.465 ms
+Time: 3929.996 ms (00:03.930)
+Time: 885.498 ms
+Time: 1685.783 ms (00:01.686)
+Time: 143.571 ms
+Time: 221.419 ms
+Time: 0.432 ms
+Time: 0.481 ms
+Time: 0.378 ms
+Time: 0.943 ms
+Time: 0.157 ms
+Time: 0.295 ms
+Time: 1423.873 ms (00:01.424)
+Time: 1626.917 ms (00:01.627)
+Time: 541.773 ms
+Time: 489.253 ms
+Time: 980.850 ms
+Time: 3.105 ms
+Time: 0.142 ms
+Time: 1571.775 ms (00:01.572)
+Time: 52.030 ms
+Time: 7809.406 ms (00:07.809)
+Time: 66.487 ms
+Time: 8908.196 ms (00:08.908)
+Time: 6886.869 ms (00:06.887)
+Time: 2528.708 ms (00:02.529)
+Time: 2333.961 ms (00:02.334)
+Time: 3228.006 ms (00:03.228)
+Time: 1526.868 ms (00:01.527)
+acl_bit|4940669|666 MB|79443|85184
+acl_bit_key|4940669|657 MB|0|84036
+acl_code|4940611|246 MB|27964|31488
+acl_code_key|4940611|191 MB|0|24495
+acl_int|4940439|171 MB|21861|21861
+acl_int_pkey|4940439|106 MB|0|13549
+acl_runs|61767|483 MB|0|61761
+acl_runs_pkey|61767|1 MB|0|171
+acl_uid|4940281|246 MB|31468|31488
+acl_uid_pkey|4940281|191 MB|0|24495
+bitcodes|1496493|225 MB|0|28800
+child_bit|1496493|202 MB|25802|25856
+child_bit_key|1496493|199 MB|0|25457
+lists|330149|11 MB|1461|1461
+lists_pkey|330149|7 MB|0|909
+movie_runs|94535|155 MB|0|19807
+movie_runs_pkey|94535|2 MB|0|261
+movies|99560|4 MB|539|539
+movies_pkey|99560|2 MB|0|275
+rcode|1496493|75 MB|9532|9536
+rcode_by_cluster|1496493|58 MB|0|7411
+rcode_by_row|1496493|58 MB|0|7400
+reviews|1496495|2338 MB|299299|299299
+reviews_hnsw|1496495|2922 MB|0|373981
+reviews_movie|1496495|12 MB|0|1509
+reviews_pkey|1496495|32 MB|0|4106
+reviews_uid|1496495|45 MB|0|5765
+finished

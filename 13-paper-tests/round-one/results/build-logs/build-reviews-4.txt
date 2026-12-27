@@ -1,0 +1,5 @@
+    0.0 s  SET maintenance_work_mem = '1GB'; SET work_mem = '1GB'; SET max_parallel_workers_per_gather = 0
+    0.0 s  CREATE EXTENSION IF NOT EXISTS vchord
+   41.2 s  CREATE TABLE reviews_fv AS SELECT r.id, (r.emb::vector(768) || fv_tags(coalesce(t.tags, '{}'), (SELECT array_agg(princip
+  246.6 s  CREATE INDEX reviews_fv_v ON reviews_fv USING vchordrq (v halfvec_l2_ops) WITH (options = $o$ residual_quantization = tr
+built reviews vector

@@ -1,0 +1,12 @@
+results/glove/deeper/test-1, ten, 0.95: reached by both 8, only Qdrant 0, only ours 0, neither 0
+results/glove/deeper/test-1, ten, 0.99: reached by both 5, only Qdrant 0, only ours 3, neither 0
+results/glove/deeper/test-1, hundred, 0.95: reached by both 8, only Qdrant 0, only ours 0, neither 0
+results/glove/deeper/test-1, hundred, 0.99: reached by both 5, only Qdrant 0, only ours 3, neither 0
+results/glove/deeper/test-1, changed, 0.95: reached by both 7, only Qdrant 0, only ours 1, neither 0
+results/glove/deeper/test-1, changed, 0.99: reached by both 5, only Qdrant 0, only ours 3, neither 0
+results/glove/deeper/test-2, ten, 0.95: reached by both 8, only Qdrant 0, only ours 0, neither 0
+results/glove/deeper/test-2, ten, 0.99: reached by both 5, only Qdrant 0, only ours 3, neither 0
+results/glove/deeper/test-2, hundred, 0.95: reached by both 8, only Qdrant 0, only ours 0, neither 0
+results/glove/deeper/test-2, hundred, 0.99: reached by both 5, only Qdrant 0, only ours 3, neither 0
+results/glove/deeper/test-2, changed, 0.95: reached by both 7, only Qdrant 0, only ours 1, neither 0
+results/glove/deeper/test-2, changed, 0.99: reached by both 5, only Qdrant 0, only ours 3, neither 0

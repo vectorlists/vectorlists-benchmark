@@ -1,0 +1,256 @@
+{
+ "bits and graph": {
+  "average": [
+   300,
+   400,
+   200000
+  ],
+  "average met": true,
+  "every filter": [
+   1000,
+   1000,
+   800000
+  ],
+  "every filter met": false
+ },
+ "cellmap": {
+  "average": [
+   0.9
+  ],
+  "average met": true,
+  "every filter": [
+   0.99
+  ],
+  "every filter met": true
+ },
+ "code 12 in its own table": {
+  "average": [
+   12,
+   "table",
+   1000,
+   0
+  ],
+  "average met": false,
+  "every filter": [
+   12,
+   "table",
+   1000,
+   0
+  ],
+  "every filter met": false
+ },
+ "code 12 in the id": {
+  "average": [
+   12,
+   "id",
+   2000,
+   50000
+  ],
+  "average met": false,
+  "every filter": [
+   12,
+   "id",
+   2000,
+   50000
+  ],
+  "every filter met": false
+ },
+ "code 12 in the list": {
+  "average": [
+   12,
+   "column",
+   2000,
+   200000
+  ],
+  "average met": false,
+  "every filter": [
+   12,
+   "column",
+   2000,
+   200000
+  ],
+  "every filter met": false
+ },
+ "code 24 in the list": {
+  "average": [
+   24,
+   "column",
+   2000,
+   200000
+  ],
+  "average met": true,
+  "every filter": [
+   24,
+   "column",
+   2000,
+   200000
+  ],
+  "every filter met": false
+ },
+ "code 32 in the list": {
+  "average": [
+   32,
+   "column",
+   1000,
+   200000
+  ],
+  "average met": true,
+  "every filter": [
+   32,
+   "column",
+   2000,
+   200000
+  ],
+  "every filter met": false
+ },
+ "default": {
+  "average": [],
+  "average met": false,
+  "every filter": [],
+  "every filter met": false
+ },
+ "exact": {
+  "average": [],
+  "average met": true,
+  "every filter": [],
+  "every filter met": true
+ },
+ "guard": {
+  "average": [
+   1000,
+   1000
+  ],
+  "average met": false,
+  "every filter": [
+   1000,
+   0
+  ],
+  "every filter met": false
+ },
+ "kit": {
+  "average": [
+   40000,
+   1000,
+   400,
+   1000
+  ],
+  "average met": true,
+  "every filter": [
+   160000,
+   2000,
+   1000,
+   1000
+  ],
+  "every filter met": false
+ },
+ "parent runs": {
+  "average": [
+   100
+  ],
+  "average met": true,
+  "every filter": [
+   100
+  ],
+  "every filter met": true
+ },
+ "parent runs and graph": {
+  "average": [
+   100,
+   400,
+   75000
+  ],
+  "average met": true,
+  "every filter": [
+   100,
+   1000,
+   300000
+  ],
+  "every filter met": false
+ },
+ "runs": {
+  "average": [
+   3,
+   50
+  ],
+  "average met": true,
+  "every filter": [
+   3,
+   100
+  ],
+  "every filter met": true
+ },
+ "runs and graph": {
+  "average": [
+   100,
+   200,
+   300000
+  ],
+  "average met": true,
+  "every filter": [
+   100,
+   1000,
+   800000
+  ],
+  "every filter met": false
+ },
+ "runs with plain codes": {
+  "average": [
+   1,
+   300
+  ],
+  "average met": true,
+  "every filter": [
+   1,
+   1000
+  ],
+  "every filter met": true
+ },
+ "shift": {
+  "average": [
+   400,
+   1000,
+   25000
+  ],
+  "average met": false,
+  "every filter": [
+   400,
+   1000,
+   25000
+  ],
+  "every filter met": false
+ },
+ "stock": {
+  "average": [
+   400,
+   100000
+  ],
+  "average met": true,
+  "every filter": [
+   1000,
+   100000
+  ],
+  "every filter met": false
+ },
+ "switch": {
+  "average": [
+   400,
+   0.1
+  ],
+  "average met": true,
+  "every filter": [
+   1000,
+   0.05
+  ],
+  "every filter met": false
+ },
+ "vector": {
+  "average": [
+   320
+  ],
+  "average met": false,
+  "every filter": [
+   320
+  ],
+  "every filter met": false
+ }
+}

@@ -1,0 +1,5 @@
+Machine of round one, written down on 2026-12-24
+Intel(R) Xeon(R) Processor @ 2.30GHz
+4 shared cores, 16087 MB memory, kernel 6.18.44-fc-v5705
+Python 3.13.18 | numpy 2.5.3 | psycopg 3.3.11 | torch 2.16.0+cpu
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0

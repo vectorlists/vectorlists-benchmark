@@ -1,0 +1,8 @@
+      1 s  sent 0
+     19 s  sent 200000
+     39 s  sent 400000
+     60 s  sent 600000
+     79 s  sent 800000
+    293 s  indexed 1000000 in 3 segments
+    293 s  lists with a wrong size: 0 [] of 38
+2327953643	$WORK/qdrant_wide/arxiv-turbo2/storage

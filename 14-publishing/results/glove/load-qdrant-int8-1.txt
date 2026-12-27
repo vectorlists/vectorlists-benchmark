@@ -1,0 +1,9 @@
+      2 s  sent 0
+      7 s  sent 200000
+     12 s  sent 400000
+     18 s  sent 600000
+     23 s  sent 800000
+     29 s  sent 1000000
+    309 s  indexed 1183514 in 2 segments
+    310 s  lists with a wrong size: 0 []
+1591557948	$WORK/qdrant_wide/glove/storage

@@ -1,0 +1,4 @@
+    0.0 s  SET maintenance_work_mem = '1GB'; SET work_mem = '1GB'; SET max_parallel_workers_per_gather = 0
+    0.0 s  CREATE EXTENSION IF NOT EXISTS vchord
+  159.8 s  CREATE INDEX arxiv_fv ON arxiv USING vchordrq (((fv_row(emb, 32, 1.5::real, archive, cat))::vector(448)) vector_l2_ops) 
+built arxiv vector

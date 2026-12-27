@@ -1,0 +1,58 @@
+### conc_v1
+== writers
+number of clients: 6
+number of transactions actually processed: 32025
+number of failed transactions: 0 (0.000%)
+number of deadlock failures: 0 (0.000%)
+latency average = 11.242 ms
+tps = 533.733899 (without initial connection time)
+ - 15879 transactions (49.6% of total, tps = 264.642017)
+ - 8062 transactions (25.2% of total, tps = 134.362613)
+ - 3189 transactions (10.0% of total, tps = 53.148397)
+ - 1717 transactions (5.4% of total, tps = 28.615803)
+ - 3172 transactions (9.9% of total, tps = 52.865072)
+== checkers
+number of transactions actually processed: 2303
+number of failed transactions: 0 (0.000%)
+latency average = 52.150 ms
+tps = 38.350708 (without initial connection time)
+== folds: 54  fold errors: 0
+### conc_v2b
+== writers
+number of clients: 6
+number of transactions actually processed: 99750
+number of failed transactions: 0 (0.000%)
+number of deadlock failures: 0 (0.000%)
+latency average = 10.827 ms
+tps = 554.165928 (without initial connection time)
+ - 49929 transactions (50.1% of total, tps = 277.382963)
+ - 24939 transactions (25.0% of total, tps = 138.549815)
+ - 9811 transactions (9.8% of total, tps = 54.505483)
+ - 5094 transactions (5.1% of total, tps = 28.299962)
+ - 9969 transactions (10.0% of total, tps = 55.383259)
+== checkers
+number of transactions actually processed: 5549
+number of failed transactions: 0 (0.000%)
+latency average = 64.887 ms
+tps = 30.822640 (without initial connection time)
+== folds: 159  fold errors: 0
+### conc_v2c
+== writers
+number of clients: 6
+number of transactions actually processed: 45565
+number of failed transactions: 0 (0.000%)
+number of deadlock failures: 0 (0.000%)
+latency average = 11.852 ms
+tps = 506.233263 (without initial connection time)
+ - 22715 transactions (49.9% of total, tps = 252.366697)
+ - 11301 transactions (24.8% of total, tps = 125.555626)
+ - 4578 transactions (10.0% of total, tps = 50.862194)
+ - 2279 transactions (5.0% of total, tps = 25.319996)
+ - 4686 transactions (10.3% of total, tps = 52.062089)
+== checkers
+number of transactions actually processed: 2291
+number of failed transactions: 0 (0.000%)
+latency average = 78.594 ms
+tps = 25.447286 (without initial connection time)
+== repacks: 78
+== folds: 78  fold errors: 0

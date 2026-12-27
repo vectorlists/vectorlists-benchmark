@@ -1,0 +1,28 @@
+26 lists, 5785160 memberships; 12 s
+2001  random 0.1%                    1185 rows   0.10%  inside  0 other 20
+2002  random 0.1%                    1121 rows   0.09%  inside  0 other 20
+2003  random 1.0%                   11698 rows   0.99%  inside  0 other 20
+2004  random 1.0%                   11772 rows   0.99%  inside  0 other 20
+2005  random 10.0%                 118574 rows  10.02%  inside  4 other 16
+2006  random 10.0%                 118729 rows  10.03%  inside  3 other 17
+2007  random 50.0%                 590982 rows  49.93%  inside 10 other 10
+2008  random 50.0%                 591587 rows  49.99%  inside 10 other 10
+2009  one folder 0.1%                1183 rows   0.10%  inside  0 other 20
+2010  one folder 0.1%                1183 rows   0.10%  inside  0 other 20
+2011  one folder 1.0%               11835 rows   1.00%  inside 10 other 10
+2012  one folder 1.0%               11835 rows   1.00%  inside  5 other 15
+2013  one folder 5.0%               59175 rows   5.00%  inside 10 other 10
+2014  one folder 5.0%               59175 rows   5.00%  inside 10 other 10
+2015  one folder 20.0%             236702 rows  20.00%  inside 10 other 10
+2016  one folder 20.0%             236702 rows  20.00%  inside 10 other 10
+2017  ten folders 1.0%              11663 rows   0.99%  inside  6 other 14
+2018  ten folders 1.0%              11783 rows   1.00%  inside  9 other 11
+2019  ten folders 10.0%            111963 rows   9.46%  inside 10 other 10
+2020  ten folders 10.0%            108376 rows   9.16%  inside 10 other 10
+2021  ten folders 30.0%            290545 rows  24.55%  inside 10 other 10
+2022  ten folders 30.0%            280010 rows  23.66%  inside 10 other 10
+2023  ten folders 60.0%            483656 rows  40.87%  inside 10 other 10
+2024  ten folders 60.0%            530102 rows  44.79%  inside 10 other 10
+2025  all but one folder 20.0%     946812 rows  80.00%  inside 10 other 10
+2026  all but one folder 20.0%     946812 rows  80.00%  inside 10 other 10
+520 questions; 39 s

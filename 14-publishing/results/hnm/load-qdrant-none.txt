@@ -1,0 +1,4 @@
+      1 s  sent 0
+    196 s  indexed 100100 in 2 segments
+    196 s  lists with a wrong size: 0 []
+1062244594	$WORK/qdrant_wide/hnm/storage

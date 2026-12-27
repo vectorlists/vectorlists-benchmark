@@ -1,0 +1,25 @@
+NOTICE:  drop cascades to 20 other objects
+DETAIL:  drop cascades to table packedlists.bench_keys
+drop cascades to table packedlists.bench_lists
+drop cascades to table packedlists.bench_copy
+drop cascades to table packedlists.bench_changes
+drop cascades to table packedlists.bench_codes
+drop cascades to function packedlists.bench_search(integer,vector,integer,integer,integer,double precision)
+drop cascades to function packedlists.bench_search(integer[],vector,integer,integer,integer,double precision)
+drop cascades to function packedlists.bench_search_both(integer,integer,vector,integer,integer,integer,double precision)
+drop cascades to function packedlists.bench_on_insert()
+drop cascades to trigger packedlists_bench_insert on table acl
+drop cascades to function packedlists.bench_on_delete()
+drop cascades to trigger packedlists_bench_delete on table acl
+drop cascades to function packedlists.bench_on_move()
+drop cascades to trigger packedlists_bench_move on table acl
+drop cascades to function packedlists.bench_on_truncate()
+drop cascades to trigger packedlists_bench_truncate on table acl
+drop cascades to function packedlists.bench_on_vector()
+drop cascades to trigger packedlists_bench_a_vector on table docs
+drop cascades to function packedlists.bench_on_row()
+drop cascades to trigger packedlists_bench_a_row on table docs
+WARNING:  packedlists: public.acl has no index that starts with doc; a changed vector will read the whole table to find its lists
+
+512|15625|52|9968693|1709 MB
+1638039552

@@ -1,0 +1,72 @@
+
+arxiv, ten: lowest ratio at 0.95 / 0.99 / 0.995 found (Qdrant ms, ours ms, run)
+  inside  to 1%     n   72    3.91 (1.76, 0.45, int8)                 |  3.91 (1.76, 0.45, int8)                 |  3.91 (1.76, 0.45, int8)                
+  inside  1-10%     n   90    1.69 (1.54, 0.91, one-segment*)         |  1.72 (1.66, 0.97, int8)                 |  2.01 (1.95, 0.97, int8)                
+  inside  10-30%    n   50    1.72 (1.95, 1.13, int8)                 |  2.72 (2.83, 1.04, second)               |  3.21 (3.72, 1.16, first)               
+  inside  over 30%  n   80    1.61 (1.76, 1.09, int8)                 |  2.36 (2.57, 1.09, int8)                 |  3.19 (3.22, 1.01, second)              
+  outside to 1%     n  228    3.62 (1.61, 0.44, int8)                 |  3.62 (1.61, 0.44, int8)                 |  3.47 (1.61, 0.46, int8)                
+  outside 1-10%     n  130    1.72 (1.90, 1.10, int8)                 |  2.65 (2.93, 1.10, int8)                 |  3.03 (3.07, 1.01, one-segment-dense)   
+  outside 10-30%    n   50   only ours                                | neither                                  | neither                                 
+  outside over 30%  n   60    5.28 (6.06, 1.15, int8)                 | neither                                  | neither                                 
+  all               n  760    2.24 (1.91, 0.85, int8)                 |  6.35 (4.30, 0.68, first)                | only ours                               
+  lowest at our own accuracies: 2.18 inside 1-10% lists:8000:200:2 one-segment-dense*, found 0.9944, 0.75 ms, n 90; 2.27 inside over 30% lists:12000:200:2 int8, found 0.9900, 1.13 ms, n 80; 2.28 outside 1-10% lists:12000:200:2 second, found 0.9838, 0.95 ms, n 130; 2.31 inside 1-10% lists:12000:200:2 int8, found 0.9978, 1.00 ms, n 90
+
+arxiv, hundred: lowest ratio at 0.95 / 0.99 / 0.995 found (Qdrant ms, ours ms, run)
+  inside  to 1%     n   72    2.96 (2.08, 0.70, second)               |  2.96 (2.08, 0.70, second)               |  2.96 (2.08, 0.70, second)              
+  inside  1-10%     n   90    1.73 (2.79, 1.61, one-segment*)         |  2.07 (3.33, 1.61, one-segment*)         |  1.99 (2.79, 1.40, first)               
+  inside  10-30%    n   50    2.35 (3.07, 1.31, second)               |  3.47 (7.53, 2.17, second)               | only ours                               
+  inside  over 30%  n   80    1.81 (3.28, 1.81, one-segment*)         |  2.20 (5.37, 2.44, second)               | neither                                 
+  outside to 1%     n  228    2.62 (2.30, 0.88, one-segment)          |  2.49 (1.92, 0.77, second)               |  2.18 (1.99, 0.91, first)               
+  outside 1-10%     n  130    2.08 (3.78, 1.82, one-segment*)         |  2.46 (4.13, 1.68, first)                |  2.87 (5.27, 1.84, one-segment-dense*)  
+  outside 10-30%    n   50   only ours                                | only ours                                | neither                                 
+  outside over 30%  n   60    5.81 (8.04, 1.38, second)               | only ours                                | neither                                 
+  all               n  760    2.27 (3.34, 1.47, one-segment*)         | only ours                                | only ours                               
+  lowest at our own accuracies: 1.64 (<) outside to 1% lists:64000:2000:3 first, found 0.9998, 1.22 ms, n 228; 1.72 (<) outside to 1% lists:64000:2000:3 second, found 0.9998, 1.12 ms, n 228; 1.92 inside 1-10% lists:48000:1500:2.5 first, found 0.9993, 1.82 ms, n 90; 1.95 (<) outside to 1% lists:48000:1500:2.5 first, found 0.9981, 1.02 ms, n 228
+
+arxiv, changed: lowest ratio at 0.95 / 0.99 / 0.995 found (Qdrant ms, ours ms, run)
+  inside  to 1%     n   72    3.16 (1.32, 0.42, deeper)               |  3.16 (1.32, 0.42, deeper)               |  3.16 (1.32, 0.42, deeper)              
+  inside  1-10%     n   90    1.62 (1.31, 0.81, deeper)               |  1.62 (1.31, 0.81, deeper)               |  1.76 (1.43, 0.81, deeper)              
+  inside  10-30%    n   50    1.57 (1.44, 0.92, deeper)               |  1.88 (1.95, 1.04, deeper)               |  2.04 (2.40, 1.18, deeper)              
+  inside  over 30%  n   80    1.58 (1.41, 0.90, deeper)               |  2.73 (2.45, 0.90, deeper)               |  4.99 (5.06, 1.01, deeper)              
+  outside to 1%     n  228    3.09 (1.20, 0.39, deeper)               |  3.09 (1.20, 0.39, deeper)               |  3.09 (1.20, 0.39, deeper)              
+  outside 1-10%     n  130    1.53 (1.38, 0.90, deeper)               |  2.21 (2.03, 0.92, deeper)               |  2.48 (2.40, 0.97, deeper)              
+  outside 10-30%    n   50   only ours                                | only ours                                | only ours                               
+  outside over 30%  n   60    6.19 (5.60, 0.91, first)                | only ours                                | only ours                               
+  all               n  760    2.01 (1.41, 0.70, deeper)               |  6.41 (4.49, 0.70, deeper)               | only ours                               
+  lowest at our own accuracies: 1.89 inside 10-30% lists:16000:300:3 deeper, found 0.9900, 1.04 ms, n 50; 2.00 inside 1-10% lists:12000:200:2 deeper, found 0.9967, 0.81 ms, n 90; 2.10 inside 10-30% lists:12000:200:2 deeper, found 0.9860, 0.91 ms, n 50; 2.11 inside 10-30% lists:24000:300:3 deeper, found 0.9960, 1.21 ms, n 50
+
+reviews, ten: lowest ratio at 0.95 / 0.99 / 0.995 found (Qdrant ms, ours ms, run)
+  inside  to 1%     n    5    2.80 (1.21, 0.43, int8)                 |  2.80 (1.21, 0.43, int8)                 |  2.80 (1.21, 0.43, int8)                
+  inside  1-10%     n   84    1.14 (1.51, 1.33, one-segment)          |  1.22 (1.77, 1.45, int8)                 |  1.47 (2.22, 1.51, int8)                
+  inside  10-30%    n   60    1.66 (2.35, 1.41, int8)                 |  2.30 (4.59, 1.99, int8)                 |  2.48 (5.96, 2.40, first)               
+  inside  over 30%  n   66    2.00 (3.24, 1.61, turbo2)               |  1.53 (6.58, 4.30, second)               |  1.03 (6.91, 6.72, second)              
+  outside to 1%     n  195    2.71 (1.19, 0.44, turbo1)               |  2.73 (1.20, 0.44, turbo1)               |  2.68 (1.22, 0.45, int8)                
+  outside 1-10%     n  116    1.69 (2.48, 1.46, turbo2)               |  2.79 (4.12, 1.47, turbo2)               |  3.17 (5.13, 1.62, turbo2)              
+  outside 10-30%    n   60    4.44 (6.71, 1.51, int8)                 | only ours                                | only ours                               
+  outside over 30%  n   54    4.74 (6.73, 1.42, int8)                 | only ours                                | only ours                               
+  all               n  640    2.08 (2.32, 1.11, int8)                 |  4.46 (6.25, 1.40, turbo2)               | only ours                               
+  lowest at our own accuracies: 1.03 (>) inside over 30% lists:256000:2000:3 one-segment, found 0.9970, 7.47 ms, n 66; 1.06 (>) inside over 30% lists:256000:2000:3 one-segment*, found 0.9970, 7.45 ms, n 66; 1.07 inside over 30% lists:256000:2000:3 second, found 0.9970, 7.80 ms, n 66; 1.08 (>) inside 10-30% lists:256000:2000:3 one-segment, found 1.0000, 7.29 ms, n 60
+
+reviews, hundred: lowest ratio at 0.95 / 0.99 / 0.995 found (Qdrant ms, ours ms, run)
+  inside  to 1%     n    5    2.93 (2.26, 0.77, second)               |  2.41 (1.94, 0.80, deeper)               |  2.41 (1.94, 0.80, deeper)              
+  inside  1-10%     n   84    2.05 (4.31, 2.10, one-segment*)         |  1.93 (5.18, 2.69, deeper)               |  2.27 (6.11, 2.69, deeper)              
+  inside  10-30%    n   60    2.83 (4.95, 1.75, first)                |  2.83 (10.80, 3.81, deeper)              |  3.10 (14.02, 4.53, deeper)             
+  inside  over 30%  n   66    2.40 (6.57, 2.74, first)                |  2.01 (16.03, 7.98, deeper)              | only Qdrant (21.03, deeper)             
+  outside to 1%     n  195    2.75 (1.84, 0.67, first)                |  2.19 (1.81, 0.83, deeper)               |  2.19 (1.81, 0.83, deeper)              
+  outside 1-10%     n  116    2.15 (3.69, 1.72, first)                |  2.66 (6.69, 2.51, deeper)               |  3.19 (8.03, 2.51, deeper)              
+  outside 10-30%    n   60    4.92 (11.67, 2.37, second)              | only ours                                | only ours                               
+  outside over 30%  n   54    4.06 (11.10, 2.73, first)               | only ours                                | only ours                               
+  all               n  640    2.62 (3.69, 1.41, first)                |  3.82 (9.58, 2.51, deeper)               |  4.74 (15.01, 3.17, deeper)             
+  lowest at our own accuracies: 1.95 inside to 1% lists:256000:8000:3 deeper, found 1.0000, 0.99 ms, n 5; 2.09 inside to 1% lists:128000:4000:3 deeper, found 1.0000, 0.93 ms, n 5; 2.11 inside over 30% lists:128000:4000:3 deeper, found 0.9835, 5.72 ms, n 66; 2.11 inside to 1% lists:96000:2000:3 deeper, found 1.0000, 0.92 ms, n 5
+
+reviews, changed: lowest ratio at 0.95 / 0.99 / 0.995 found (Qdrant ms, ours ms, run)
+  inside  to 1%     n    5    3.12 (1.40, 0.45, first)                |  3.12 (1.40, 0.45, first)                |  3.12 (1.40, 0.45, first)               
+  inside  1-10%     n   84    1.37 (1.93, 1.41, first)                |  1.59 (2.25, 1.41, first)                |  1.63 (2.53, 1.55, first)               
+  inside  10-30%    n   60    1.98 (2.70, 1.36, first)                |  2.51 (5.08, 2.02, first)                |  2.18 (6.41, 2.94, first)               
+  inside  over 30%  n   66    2.46 (4.04, 1.65, second)               |  1.55 (6.36, 4.09, second)               |  1.32 (8.30, 6.31, second)              
+  outside to 1%     n  195    2.94 (1.39, 0.47, first)                |  2.94 (1.39, 0.47, first)                |  2.94 (1.39, 0.47, first)               
+  outside 1-10%     n  116    1.92 (2.59, 1.35, first)                |  3.12 (4.45, 1.42, first)                |  3.54 (5.49, 1.55, first)               
+  outside 10-30%    n   60    5.37 (8.53, 1.59, second)               | only ours                                | only ours                               
+  outside over 30%  n   54    5.81 (8.69, 1.49, second)               | only ours                                | only ours                               
+  all               n  640    2.43 (2.88, 1.19, second)               |  4.65 (6.68, 1.44, second)               | only ours                               
+  lowest at our own accuracies: 1.17 (>) outside 10-30% lists:256000:2000:3 first, found 1.0000, 7.47 ms, n 60; 1.18 (>) inside 10-30% lists:256000:2000:3 first, found 1.0000, 7.15 ms, n 60; 1.20 (>) inside over 30% lists:256000:2000:3 first, found 0.9970, 7.12 ms, n 66; 1.21 (>) outside over 30% lists:256000:2000:3 first, found 1.0000, 7.38 ms, n 54

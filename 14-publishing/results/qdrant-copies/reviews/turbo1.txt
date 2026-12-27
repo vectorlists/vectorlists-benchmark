@@ -1,0 +1,18 @@
+reviews, 10 answers: 640 questions, 5 passes per system; fixed work 26.9 ms (24.4 to 32.5); answers that changed between passes: 0
+lists:24000:300:2             1.12 ms  passes   1.09 to   1.16  first pass   1.09  found 0.980  lowest list 0.890
+lists:48000:400:3             1.49 ms  passes   1.46 to   1.56  first pass   1.50  found 0.994  lowest list 0.955
+qdrant:32:x2                  1.82 ms  passes   1.72 to   1.93  first pass   1.72  found 0.854  lowest list 0.575
+qdrant:32:x4                  1.90 ms  passes   1.67 to   2.00  first pass   1.67  found 0.883  lowest list 0.585
+qdrant:32:x8                  2.48 ms  passes   2.34 to   2.68  first pass   2.34  found 0.931  lowest list 0.720
+qdrant:64:x2                  2.21 ms  passes   2.13 to   2.57  first pass   2.13  found 0.894  lowest list 0.700
+qdrant:64:x4                  2.22 ms  passes   2.07 to   2.35  first pass   2.07  found 0.912  lowest list 0.700
+qdrant:64:x8                  2.41 ms  passes   2.25 to   2.65  first pass   2.29  found 0.931  lowest list 0.720
+qdrant:128:x2                 3.11 ms  passes   2.84 to   3.36  first pass   2.84  found 0.921  lowest list 0.765
+qdrant:128:x4                 3.01 ms  passes   2.89 to   3.25  first pass   2.89  found 0.942  lowest list 0.765
+qdrant:128:x8                 3.03 ms  passes   2.85 to   3.26  first pass   2.85  found 0.950  lowest list 0.780
+qdrant:256:x2                 4.32 ms  passes   3.81 to   4.67  first pass   4.67  found 0.940  lowest list 0.860
+qdrant:256:x4                 4.51 ms  passes   4.10 to   5.15  first pass   4.21  found 0.962  lowest list 0.865
+qdrant:256:x8                 4.46 ms  passes   3.97 to   4.94  first pass   4.25  found 0.971  lowest list 0.880
+qdrant:512:x2                 6.45 ms  passes   6.08 to   7.38  first pass   6.08  found 0.948  lowest list 0.885
+qdrant:512:x4                 6.86 ms  passes   6.16 to   7.25  first pass   6.98  found 0.971  lowest list 0.905
+qdrant:512:x8                 6.86 ms  passes   6.44 to   7.45  first pass   6.44  found 0.982  lowest list 0.925

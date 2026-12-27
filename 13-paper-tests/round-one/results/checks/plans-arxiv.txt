@@ -1,0 +1,323 @@
+== default () list 27, 65170 rows
+  ->  Index Scan using arxiv_hnsw on arxiv d  (cost=229.27..568456.72 rows=61427 width=12) (actual rows=10 loops=1)
+        Filter: ((ts >= 1567555200) AND (archive = 'math'::text))
+        Rows Removed by Filter: 18
+== default () list 19, 622018 rows
+  ->  Index Scan using arxiv_hnsw on arxiv d  (cost=229.52..569865.34 rows=624774 width=12) (actual rows=10 loops=1)
+        Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-ph,con
+== exact () list 27, 65170 rows
+        Sort Key: (((emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Bitmap Heap Scan on arxiv d  (cost=702.65..59440.51 rows=61427 width=12) (actual rows=65170 loops=1)
+              ->  Bitmap Index Scan on arxiv_archive_ts  (cost=0.00..687.29 rows=61427 width=0) (actual rows=65170 loops=1)
+== exact () list 19, 622018 rows
+        Sort Key: (((emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Seq Scan on arxiv d  (cost=0.25..264517.42 rows=624774 width=12) (actual rows=622018 loops=1)
+              Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-
+              Rows Removed by Filter: 377982
+== stock (1000, 100000) list 27, 65170 rows
+  Filter: (principal = '27'::smallint)
+  Rows Removed by Filter: 28
+        Sort Key: (((emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Bitmap Heap Scan on arxiv d  (cost=702.65..59440.51 rows=61427 width=12) (actual rows=65170 loops=1)
+              ->  Bitmap Index Scan on arxiv_archive_ts  (cost=0.00..687.29 rows=61427 width=0) (actual rows=65170 loops=1)
+== stock (1000, 100000) list 19, 622018 rows
+  Filter: (principal = '19'::smallint)
+  Rows Removed by Filter: 28
+  ->  Index Scan using arxiv_hnsw on arxiv d  (cost=3149.09..569865.34 rows=624774 width=12) (actual rows=10 loops=1)
+        Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-ph,con
+== switch (1000, 0.1) list 27, 65170 rows
+Index Scan using pg_class_oid_index on pg_class c  (cost=0.28..2.49 rows=1 width=4) (actual rows=1 loops=1)
+Aggregate  (cost=1455.13..1455.14 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Index Only Scan using arxiv_archive_ts on arxiv  (cost=0.42..1301.56 rows=61427 width=0) (actual rows=65170 loops=1)
+        Heap Fetches: 0
+Aggregate  (cost=60768.08..60768.09 rows=1 width=32) (actual rows=1 loops=1)
+              Sort Key: (((arxiv.emb <=> '[..]'::vector) + '0'::double precision))
+              ->  Bitmap Heap Scan on arxiv  (cost=702.65..59440.51 rows=61427 width=12) (actual rows=65170 loops=1)
+                    ->  Bitmap Index Scan on arxiv_archive_ts  (cost=0.00..687.29 rows=61427 width=0) (actual rows=65170 loops=1)
+Function Scan on unnest x  (cost=0.00..0.10 rows=10 width=36) (actual rows=10 loops=1)
+Function Scan on knn_switch  (cost=0.25..10.25 rows=1000 width=4) (actual rows=10 loops=1)
+== switch (1000, 0.1) list 19, 622018 rows
+Index Scan using pg_class_oid_index on pg_class c  (cost=0.28..2.49 rows=1 width=4) (actual rows=1 loops=1)
+Aggregate  (cost=13027.67..13027.68 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Index Only Scan using arxiv_cat on arxiv  (cost=0.42..11465.74 rows=624774 width=0) (actual rows=622018 loops=1)
+        Heap Fetches: 0
+Aggregate  (cost=3158.29..3158.30 rows=1 width=32) (actual rows=1 loops=1)
+        ->  Index Scan using arxiv_hnsw on arxiv  (cost=3149.09..569865.34 rows=624774 width=12) (actual rows=10 loops=1)
+              Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-
+Function Scan on unnest x  (cost=0.00..0.10 rows=10 width=36) (actual rows=10 loops=1)
+Function Scan on knn_switch  (cost=0.25..10.25 rows=1000 width=4) (actual rows=10 loops=1)
+== guard (1000, 1000) list 27, 65170 rows
+Index Only Scan using arxiv_bits_archive_ts on arxiv_bits  (cost=0.42..1310.54 rows=59637 width=4)
+Aggregate  (cost=3240.95..3240.96 rows=1 width=64) (actual rows=1 loops=1)
+        ->  Index Scan using arxiv_hnsw on arxiv  (cost=3148.84..568610.29 rows=61427 width=16) (actual rows=10 loops=1)
+              Filter: ((ts >= 1567555200) AND (archive = 'math'::text))
+              Rows Removed by Filter: 19
+Function Scan on x  (cost=0.01..0.11 rows=10 width=48) (actual rows=10 loops=1)
+Function Scan on knn_guard  (cost=0.25..10.25 rows=1000 width=8) (actual rows=10 loops=1)
+== guard (1000, 1000) list 19, 622018 rows
+Index Only Scan using arxiv_bits_cat on arxiv_bits  (cost=0.42..11570.63 rows=628058 width=4)
+Aggregate  (cost=3158.24..3158.25 rows=1 width=64) (actual rows=1 loops=1)
+        ->  Index Scan using arxiv_hnsw on arxiv  (cost=3149.09..571427.28 rows=624774 width=16) (actual rows=10 loops=1)
+              Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-
+Function Scan on x  (cost=0.01..0.11 rows=10 width=48) (actual rows=10 loops=1)
+Function Scan on knn_guard  (cost=0.25..10.25 rows=1000 width=8) (actual rows=10 loops=1)
+== kit (160000, 2000, 1000, 1000) list 27, 65170 rows
+Aggregate  (cost=465.14..465.15 rows=1 width=40) (actual rows=1 loops=1)
+              Sort Key: ((arxiv_cells.centre <-> '[..]'::vector))
+              ->  Seq Scan on arxiv_cells  (cost=0.00..425.00 rows=2000 width=16) (actual rows=2000 loops=1)
+Aggregate  (cost=4.08..4.09 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Index Only Scan using arxiv_kit_n_i on arxiv_kit_n  (cost=0.42..4.07 rows=1 width=4) (actual rows=8 loops=1)
+        Filter: (cell = ANY ('{857,433,153,706,1669,622,953,1383}'::integer[]))
+        Rows Removed by Filter: 1594
+        Heap Fetches: 0
+Aggregate  (cost=3240.95..3240.96 rows=1 width=64) (actual rows=1 loops=1)
+        ->  Index Scan using arxiv_hnsw on arxiv  (cost=3148.84..568610.29 rows=61427 width=16) (actual rows=10 loops=1)
+              Filter: ((ts >= 1567555200) AND (archive = 'math'::text))
+              Rows Removed by Filter: 19
+Function Scan on x  (cost=0.01..0.11 rows=10 width=48) (actual rows=10 loops=1)
+Function Scan on knn_routed  (cost=0.25..10.25 rows=1000 width=8) (actual rows=10 loops=1)
+== kit (160000, 2000, 1000, 1000) list 19, 622018 rows
+Aggregate  (cost=465.14..465.15 rows=1 width=40) (actual rows=1 loops=1)
+              Sort Key: ((arxiv_cells.centre <-> '[..]'::vector))
+              ->  Seq Scan on arxiv_cells  (cost=0.00..425.00 rows=2000 width=16) (actual rows=2000 loops=1)
+Aggregate  (cost=19.22..19.23 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Index Only Scan using arxiv_kit_n_c on arxiv_kit_n  (cost=0.67..19.05 rows=70 width=4) (actual rows=117 loops=1)
+        Filter: (val = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-ph,con
+        Rows Removed by Filter: 87
+        Heap Fetches: 0
+Aggregate  (cost=3158.24..3158.25 rows=1 width=64) (actual rows=1 loops=1)
+        ->  Index Scan using arxiv_hnsw on arxiv  (cost=3149.09..571427.28 rows=624774 width=16) (actual rows=10 loops=1)
+              Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-
+Function Scan on x  (cost=0.01..0.11 rows=10 width=48) (actual rows=10 loops=1)
+Function Scan on knn_routed  (cost=0.25..10.25 rows=1000 width=8) (actual rows=10 loops=1)
+== cellmap (0.999,) list 27, 65170 rows
+  ->  Custom Scan (CellMapScan) on arxiv d  (cost=1031.47..1799.31 rows=61427 width=12) (actual rows=10 loops=1)
+        Filter: ((ts >= 1567555200) AND (archive = 'math'::text))
+        ->  Bitmap Index Scan on arxiv_archive_ts  (cost=0.00..687.29 rows=61427 width=0) (actual rows=65170 loops=1)
+== cellmap (0.999,) list 19, 622018 rows
+  ->  Custom Scan (CellMapScan) on arxiv d  (cost=7111.38..14921.05 rows=624774 width=12) (actual rows=10 loops=1)
+        Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-ph,con
+        ->  Bitmap Index Scan on arxiv_cat  (cost=0.00..5218.00 rows=624774 width=0) (never executed)
+== vector (320,) list 0, 14884 rows
+Subquery Scan on s  (cost=161.98..170.04 rows=1 width=4) (actual rows=10 loops=1)
+  Filter: (s.cat = 'math.AG'::text)
+        ->  Index Scan using arxiv_fv on arxiv  (cost=161.98..793647.44 rows=999887 width=121) (actual rows=10 loops=1)
+== vector (320,) list 8, 175509 rows
+Subquery Scan on s  (cost=161.98..170.04 rows=2 width=4) (actual rows=10 loops=1)
+  Filter: (s.archive = 'cs'::text)
+        ->  Index Scan using arxiv_fv on arxiv  (cost=161.98..793647.44 rows=999887 width=118) (actual rows=10 loops=1)
+== shift (400, 1000, 25000) list 27, 65170 rows
+  Filter: (principal = '27'::smallint)
+  Rows Removed by Filter: 28
+  ->  Index Scan using arxiv_hnsw on arxiv d  (cost=1434.50..568456.73 rows=61427 width=12) (actual rows=10 loops=1)
+        Filter: ((ts >= 1567555200) AND (archive = 'math'::text))
+        Rows Removed by Filter: 18
+== shift (400, 1000, 25000) list 19, 622018 rows
+  Filter: (principal = '19'::smallint)
+  Rows Removed by Filter: 28
+  ->  Index Scan using arxiv_hnsw on arxiv d  (cost=1434.75..569865.34 rows=624774 width=12) (actual rows=10 loops=1)
+        Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-ph,con
+== runs (3, 1000) list 27, 65170 rows
+    ->  Aggregate  (cost=545.20..545.21 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_r3_pkey on acl_r3  (cost=0.29..542.90 rows=510 width=7928) (actual rows=494 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.86..35.16 rows=1 width=12) (actual rows=1000 loops=1)
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.53 rows=10 width=1548) (actual rows=1000 loops=1)
+              ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..1.66 rows=1 width=4) (actual rows=1 loops=1000)
+                    Heap Fetches: 0
+== runs (3, 1000) list 19, 622018 rows
+    ->  Aggregate  (cost=4913.25..4913.26 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_r3_pkey on acl_r3  (cost=0.29..4900.41 rows=4727 width=7928) (actual rows=4713 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.86..35.18 rows=6 width=12) (actual rows=1000 loops=1)
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.53 rows=10 width=1548) (actual rows=1000 loops=1)
+              ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..1.66 rows=1 width=4) (actual rows=1 loops=1000)
+                    Heap Fetches: 0
+== runs with plain codes (1, 2000) list 27, 65170 rows
+    ->  Aggregate  (cost=538.86..538.87 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_runs_pkey on acl_runs  (cost=0.29..537.60 rows=505 width=6660) (actual rows=510 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.86..35.16 rows=1 width=12) (actual rows=2000 loops=1)
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.53 rows=10 width=1548) (actual rows=2000 loops=1)
+              ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..1.66 rows=1 width=4) (actual rows=1 loops=2000)
+                    Heap Fetches: 0
+== runs with plain codes (1, 2000) list 19, 622018 rows
+    ->  Aggregate  (cost=5074.37..5074.38 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_runs_pkey on acl_runs  (cost=0.29..5062.15 rows=4885 width=6660) (actual rows=4860 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.86..35.18 rows=6 width=12) (actual rows=2000 loops=1)
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.53 rows=10 width=1548) (actual rows=2000 loops=1)
+              ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..1.66 rows=1 width=4) (actual rows=1 loops=2000)
+                    Heap Fetches: 0
+== runs and graph (300, 1000, 800000) list 27, 65170 rows
+  Filter: (principal = '27'::smallint)
+  Rows Removed by Filter: 28
+    ->  Aggregate  (cost=545.20..545.21 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_r3_pkey on acl_r3  (cost=0.29..542.90 rows=510 width=7928) (actual rows=494 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.86..35.16 rows=1 width=12) (actual rows=300 loops=1)
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.53 rows=10 width=1548) (actual rows=300 loops=1)
+              ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..1.66 rows=1 width=4) (actual rows=1 loops=300)
+                    Heap Fetches: 0
+== runs and graph (300, 1000, 800000) list 19, 622018 rows
+  Filter: (principal = '19'::smallint)
+  Rows Removed by Filter: 28
+    ->  Aggregate  (cost=4913.25..4913.26 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Index Scan using acl_r3_pkey on acl_r3  (cost=0.29..4900.41 rows=4727 width=7928) (actual rows=4713 loops=1)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=0.86..35.18 rows=6 width=12) (actual rows=300 loops=1)
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.53 rows=10 width=1548) (actual rows=300 loops=1)
+              ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..1.66 rows=1 width=4) (actual rows=1 loops=300)
+                    Heap Fetches: 0
+== parent runs (300,) list 27, 65170 rows
+    ->  Aggregate  (cost=1417.61..1417.62 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Nested Loop  (cost=0.57..1413.14 rows=1378 width=7867) (actual rows=1656 loops=1)
+                ->  Index Scan using cat_lists_pkey on cat_lists l  (cost=0.28..6.85 rows=30 width=13) (actual rows=30 loops=1)
+                ->  Memoize  (cost=0.29..49.48 rows=47 width=7872) (actual rows=55 loops=30)
+                      ->  Index Scan using cat_r3_pkey on cat_r3 m  (cost=0.28..49.47 rows=47 width=7872) (actual rows=55 loops=30)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.58 rows=10 width=12) (actual rows=300 loops=1)
+== parent runs (300,) list 19, 622018 rows
+    ->  Aggregate  (cost=3325.70..3325.71 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Nested Loop  (cost=0.57..3313.20 rows=4592 width=7369) (actual rows=5070 loops=1)
+                ->  Index Only Scan using cat_lists_pkey on cat_lists l  (cost=0.28..3.13 rows=100 width=9) (actual rows=100 loops=1)
+                      Heap Fetches: 0
+                ->  Memoize  (cost=0.29..41.56 rows=47 width=7378) (actual rows=51 loops=100)
+                      ->  Index Scan using cat_r3_pkey on cat_r3 m  (cost=0.28..41.55 rows=47 width=7378) (actual rows=51 loops=100)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.58 rows=10 width=12) (actual rows=300 loops=1)
+== parent runs and graph (300, 1000, 300000) list 27, 65170 rows
+  Filter: (principal = '27'::smallint)
+  Rows Removed by Filter: 28
+    ->  Aggregate  (cost=1417.61..1417.62 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Seq Scan on centre  (cost=0.00..1.02 rows=1 width=32) (actual rows=1 loops=1)
+          ->  Nested Loop  (cost=0.57..1413.14 rows=1378 width=7867) (actual rows=1656 loops=1)
+                ->  Index Scan using cat_lists_pkey on cat_lists l  (cost=0.28..6.85 rows=30 width=13) (actual rows=30 loops=1)
+                ->  Memoize  (cost=0.29..49.48 rows=47 width=7872) (actual rows=55 loops=30)
+                      ->  Index Scan using cat_r3_pkey on cat_r3 m  (cost=0.28..49.47 rows=47 width=7872) (actual rows=55 loops=30)
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..18.58 rows=10 width=12) (actual rows=300 loops=1)
+== parent runs and graph (300, 1000, 300000) list 19, 622018 rows
+  Filter: (principal = '19'::smallint)
+  Rows Removed by Filter: 28
+  ->  Index Scan using arxiv_hnsw on arxiv d  (cost=3149.09..569865.34 rows=624774 width=12) (actual rows=10 loops=1)
+        Filter: (cat = ANY ('{physics.bio-ph,nlin.PS,math.CA,cs.DC,math.ST,q-bio.BM,cs.ET,hep-ex,math.DG,atom-ph,hep-ph,cond-mat.dis-nn,math.HO,math.RT,physics.pop-ph,con
+== bits and graph (1000, 1000, 800000) list 27, 65170 rows
+  Filter: (principal = '27'::smallint)
+  Rows Removed by Filter: 28
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=5979.65..6436.41 rows=1000 width=12) (actual rows=1000 loops=1)
+                          Sort Key: ((acl_bit.code <~> '011011100111001100011000010110000101111101100111001101001000010011110101001101000001000011110010111110001100011101
+                          ->  Index Only Scan using acl_bit_key on acl_bit  (cost=0.43..2193.50 rows=69046 width=12) (actual rows=65170 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.48 rows=1 width=1548) (actual rows=1 loops=1000)
+                    ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.47 rows=1 width=1548) (actual rows=1 loops=1000)
+== bits and graph (1000, 1000, 800000) list 19, 622018 rows
+  Filter: (principal = '19'::smallint)
+  Rows Removed by Filter: 28
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=55088.16..55544.91 rows=1000 width=12) (actual rows=1000 loops=1)
+                          Sort Key: ((acl_bit.code <~> '001010011000001100100001100010100001010011001000001001001011010011001101010100000010101010110111011110100101111000
+                          ->  Index Only Scan using acl_bit_key on acl_bit  (cost=0.43..20118.55 rows=637787 width=12) (actual rows=622018 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.48 rows=1 width=1548) (actual rows=1 loops=1000)
+                    ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.47 rows=1 width=1548) (actual rows=1 loops=1000)
+== code 12 in its own table (12, 'table', 1000, 0) list 27, 65170 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=28747.58..29194.46 rows=1000 width=12) (actual rows=1000 loops=1)
+                          Sort Key: (id_similarity(k.id, '\xec30ea3d6e1e1d3e08fb5e3e90b30d3d15bb033e48ee00bd6098143e04ef1cbc62c4a83c10b5a33d04409d3da07d413e2a2e3cbc2c3b4b
+                          ->  Merge Join  (cost=3.95..25229.76 rows=64152 width=8) (actual rows=65170 loops=1)
+                                ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..1325.49 rows=64152 width=4) (actual rows=65170 loops=1)
+                                      Heap Fetches: 0
+                                ->  Index Only Scan using idmap_by_row on idmap k  (cost=0.42..20442.12 rows=1000000 width=20) (actual rows=999984 loops=1)
+                                      Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.48 rows=1 width=1548) (actual rows=1 loops=1000)
+                    ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.47 rows=1 width=1548) (actual rows=1 loops=1000)
+== code 12 in its own table (12, 'table', 1000, 0) list 19, 622018 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=79735.67..80182.55 rows=1000 width=12) (actual rows=1000 loops=1)
+                          Sort Key: (id_similarity(k.id, '\xfe62803d51adaf3c60e7b2ba5dfc6f3e6805733d30c4463bfa14a33c8657293e2045eaba97dd603ee2264fbdc047e33d64251cbd0832e3
+                          ->  Merge Join  (cost=3.95..45274.27 rows=628518 width=8) (actual rows=622018 loops=1)
+                                ->  Index Only Scan using acl_int_pkey on acl_int x  (cost=0.43..12905.82 rows=628518 width=4) (actual rows=622018 loops=1)
+                                      Heap Fetches: 0
+                                ->  Index Only Scan using idmap_by_row on idmap k  (cost=0.42..20442.12 rows=1000000 width=20) (actual rows=1000000 loops=1)
+                                      Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.48 rows=1 width=1548) (actual rows=1 loops=1000)
+                    ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.47 rows=1 width=1548) (actual rows=1 loops=1000)
+== code 12 in the list (12, 'column', 2000, 200000) list 27, 65170 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=5362.43..6231.98 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (id_similarity(acl_code.code, '\xec30ea3d6e1e1d3e08fb5e3e90b30d3d15bb033e48ee00bd6098143e04ef1cbc62c4a83c10b5a33d04409d3da07d413e2a2e3
+                          ->  Index Only Scan using acl_code_key on acl_code  (cost=0.43..1604.62 rows=62802 width=8) (actual rows=65170 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.35 rows=1 width=1548) (actual rows=1 loops=2000)
+                    ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.34 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 12 in the list (12, 'column', 2000, 200000) list 19, 622018 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=501616.92..506340.30 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (id_similarity(acl_code.code, '\xfe62803d51adaf3c60e7b2ba5dfc6f3e6805733d30c4463bfa14a33c8657293e2045eaba97dd603ee2264fbdc047e33d64251
+                          ->  Nested Loop  (cost=0.44..196834.51 rows=5094225 width=8) (actual rows=200313 loops=1)
+                                ->  Function Scan on r  (cost=0.01..0.76 rows=75 width=32) (actual rows=75 loops=1)
+                                ->  Index Only Scan using acl_code_key on acl_code  (cost=0.43..1775.41 rows=67923 width=20) (actual rows=2671 loops=75)
+                                      Heap Fetches: 0
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.34 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 12 in the id (12, 'id', 2000, 50000) list 27, 65170 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=92391.30..93302.41 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (id_similarity(acl.doc_id, '\xec30ea3d6e1e1d3e08fb5e3e90b30d3d15bb033e48ee00bd6098143e04ef1cbc62c4a83c10b5a33d04409d3da07d413e2a2e3cbc
+                          ->  Nested Loop  (cost=0.44..37089.32 rows=924328 width=20) (actual rows=50380 loops=1)
+                                ->  Function Scan on r  (cost=0.01..1.29 rows=129 width=32) (actual rows=129 loops=1)
+                                ->  Index Only Scan using acl_pkey on acl  (cost=0.43..197.94 rows=7165 width=16) (actual rows=391 loops=129)
+                                      Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.42 rows=1 width=1564) (actual rows=1 loops=2000)
+                    ->  Index Scan using docs_pkey on docs d  (cost=0.42..2.41 rows=1 width=1564) (actual rows=1 loops=2000)
+== code 12 in the id (12, 'id', 2000, 50000) list 19, 622018 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=101090.49..102001.60 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (id_similarity(acl.doc_id, '\xfe62803d51adaf3c60e7b2ba5dfc6f3e6805733d30c4463bfa14a33c8657293e2045eaba97dd603ee2264fbdc047e33d64251cbd
+                          ->  Nested Loop  (cost=0.44..40489.16 rows=1012903 width=20) (actual rows=51400 loops=1)
+                                ->  Function Scan on r  (cost=0.01..0.15 rows=15 width=32) (actual rows=15 loops=1)
+                                ->  Index Only Scan using acl_pkey on acl  (cost=0.43..1855.18 rows=67527 width=16) (actual rows=3427 loops=15)
+                                      Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.42 rows=1 width=1564) (actual rows=1 loops=2000)
+                    ->  Index Scan using docs_pkey on docs d  (cost=0.42..2.41 rows=1 width=1564) (actual rows=1 loops=2000)
+== code 24 in the list (24, 'column', 2000, 200000) list 27, 65170 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=6091.43..6963.31 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (code_similarity(acl_code24.code, '\x852f633d14df293e7654183e18c2203eb1a2223e4762703e0f8d2b3e9f23033eaffabd3d44155bbc4d08293eac948a3cb
+                          ->  Index Only Scan using acl_code24_key on acl_code24  (cost=0.56..1949.45 rows=69223 width=8) (actual rows=65170 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.35 rows=1 width=1548) (actual rows=1 loops=2000)
+                    ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.34 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 24 in the list (24, 'column', 2000, 200000) list 19, 622018 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=610376.84..615100.21 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (code_similarity(acl_code24.code, '\x9c788bbd2001763ef2fa243d4e172abbcb9e673db47d143e1a159e3da57e253e6d61533ec61f8cbda547d03dfc50a83b3
+                          ->  Nested Loop  (cost=0.56..244407.09 rows=6116930 width=8) (actual rows=202292 loops=1)
+                                ->  Function Scan on r  (cost=0.01..0.91 rows=90 width=64) (actual rows=90 loops=1)
+                                ->  Index Only Scan using acl_code24_key on acl_code24  (cost=0.56..1866.05 rows=67966 width=29) (actual rows=2248 loops=90)
+                                      Heap Fetches: 0
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.34 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 32 in the list (32, 'column', 2000, 200000) list 27, 65170 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=5162.53..6029.73 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (code_similarity(acl_code32.code, '\x852f633d14df293e7654183e18c2203eb1a2223e4762703e0f8d2b3e9f23033eaffabd3d44155bbc4d08293eac948a3cb
+                          ->  Index Only Scan using acl_code32_key on acl_code32  (cost=0.56..1697.46 rows=57909 width=8) (actual rows=65170 loops=1)
+                                Heap Fetches: 0
+              ->  Memoize  (cost=0.43..2.35 rows=1 width=1548) (actual rows=1 loops=2000)
+                    ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.34 rows=1 width=1548) (actual rows=1 loops=2000)
+== code 32 in the list (32, 'column', 2000, 200000) list 19, 622018 rows
+        Sort Key: (((d.emb <=> '[..]'::vector(384)) + '0'::double precision))
+        ->  Nested Loop  (cost=622813.53..627536.91 rows=2000 width=12) (actual rows=2000 loops=1)
+                          Sort Key: (code_similarity(acl_code32.code, '\x9c788bbd2001763ef2fa243d4e172abbcb9e673db47d143e1a159e3da57e253e6d61533ec61f8cbda547d03dfc50a83b3
+                          ->  Nested Loop  (cost=0.56..252004.22 rows=6197820 width=8) (actual rows=202292 loops=1)
+                                ->  Function Scan on r  (cost=0.01..0.91 rows=90 width=64) (actual rows=90 loops=1)
+                                ->  Index Only Scan using acl_code32_key on acl_code32  (cost=0.56..1939.23 rows=68865 width=37) (actual rows=2248 loops=90)
+                                      Heap Fetches: 0
+              ->  Index Scan using arxiv_id on arxiv d  (cost=0.42..2.34 rows=1 width=1548) (actual rows=1 loops=2000)

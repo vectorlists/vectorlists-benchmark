@@ -1,0 +1,13 @@
+glove, 10 answers: 520 questions, 3 passes per system; fixed work 27.1 ms (26.0 to 29.4); answers that changed between passes: 0
+qdrant:32:x1                  1.53 ms  passes   1.49 to   1.67  first pass   1.53  found 0.723  lowest list 0.335
+qdrant:64:x1                  1.80 ms  passes   1.76 to   1.87  first pass   1.82  found 0.772  lowest list 0.475
+qdrant:128:x1                 2.30 ms  passes   2.24 to   2.46  first pass   2.46  found 0.813  lowest list 0.580
+qdrant:32:x2                  1.45 ms  passes   1.40 to   1.53  first pass   1.53  found 0.789  lowest list 0.355
+qdrant:64:x2                  1.77 ms  passes   1.77 to   1.83  first pass   1.83  found 0.846  lowest list 0.500
+qdrant:128:x2                 2.39 ms  passes   2.34 to   2.49  first pass   2.34  found 0.899  lowest list 0.615
+qdrant:256:x2                 3.28 ms  passes   3.21 to   3.41  first pass   3.41  found 0.934  lowest list 0.710
+qdrant:512:x2                 5.08 ms  passes   4.95 to   5.23  first pass   5.23  found 0.961  lowest list 0.810
+qdrant:64:x4                  1.78 ms  passes   1.77 to   1.82  first pass   1.82  found 0.847  lowest list 0.500
+qdrant:128:x4                 2.35 ms  passes   2.34 to   2.44  first pass   2.44  found 0.901  lowest list 0.615
+qdrant:256:x4                 3.31 ms  passes   3.26 to   3.41  first pass   3.41  found 0.937  lowest list 0.715
+qdrant:128:x2:acorn          15.31 ms  passes  14.98 to  16.02  first pass  16.02  found 0.952  lowest list 0.800

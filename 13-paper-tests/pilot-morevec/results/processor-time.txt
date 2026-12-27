@@ -1,0 +1,8 @@
+idle server: 0.002 cores
+Qdrant, copied                                   waiting   2.88 ms, processor time in the server   5.38 ms, cores in use 1.87
+Qdrant, copied, ef 256                           waiting   4.20 ms, processor time in the server   9.54 ms, cores in use 2.27
+Qdrant, sent                                     waiting  10.78 ms, processor time in the server  18.73 ms, cores in use 1.74
+Packed runs 600, HNSW 200 above 300,000          waiting   4.23 ms, processor time in the server   4.06 ms, cores in use 0.96
+Packed runs 1000 to 800,000, HNSW 1000 above     waiting   9.34 ms, processor time in the server   9.20 ms, cores in use 0.98
+Packed runs 1000 per movie to 100,000, HNSW 400  waiting   8.89 ms, processor time in the server   8.69 ms, cores in use 0.98
+Stock: exact to 100,000, HNSW 400 above          waiting  17.35 ms, processor time in the server  17.08 ms, cores in use 0.98

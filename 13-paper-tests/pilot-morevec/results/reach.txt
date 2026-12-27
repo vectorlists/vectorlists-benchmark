@@ -1,0 +1,9 @@
+stock pgvector: exact join up to a size, HNSW above
+   0.95 on average        17.3 ms, 95th   53.9, exact 0.958, within 2% 1.0000   [exact to 100000, stock 400]
+   0.95 on every list     44.0 ms, 95th  110.6, exact 0.994, within 2% 1.0000   [exact to 400000, stock 1000]
+(d) packed runs per list, HNSW above a size
+   0.95 on average         4.9 ms, 95th    8.4, exact 0.955, within 2% 1.0000   [runs 600 to 300000, stock 200]
+   0.95 on every list     10.2 ms, 95th   30.2, exact 0.990, within 2% 1.0000   [runs 1000 to 800000, stock 1000]
+(f) packed runs per movie, HNSW above a size
+   0.95 on average         9.4 ms, 95th   15.3, exact 0.955, within 2% 1.0000   [movie_runs 1000 to 100000, stock 400]
+   0.95 on every list     25.5 ms, 95th   76.0, exact 0.989, within 2% 1.0000   [movie_runs 1000 to 1000000000, stock 100]

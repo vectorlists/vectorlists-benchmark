@@ -1,0 +1,8 @@
+      1 s  sent 0
+     10 s  sent 200000
+     20 s  sent 400000
+     29 s  sent 600000
+     39 s  sent 800000
+    565 s  indexed 1000000 in 2 segments
+    565 s  lists with a wrong size: 0 []
+2604451860	$WORK/qdrant_builds/arxiv-one-segment-dense/storage
